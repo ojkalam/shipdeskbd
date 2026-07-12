@@ -25,6 +25,7 @@ use Spatie\Activitylog\Support\LogOptions;
  * @property int $total_paisa
  * @property int $cod_amount_paisa
  * @property Carbon|null $approved_at
+ * @property Carbon|null $delivered_at
  */
 class Order extends Model
 {
@@ -59,6 +60,7 @@ class Order extends Model
         'source_ip',
         'notes',
         'approved_at',
+        'delivered_at',
     ];
 
     /**
@@ -76,6 +78,7 @@ class Order extends Model
             'total_paisa' => 'integer',
             'cod_amount_paisa' => 'integer',
             'approved_at' => 'datetime',
+            'delivered_at' => 'datetime',
         ];
     }
 

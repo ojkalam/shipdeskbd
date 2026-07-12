@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Actions\Orders\TransitionOrderStatus
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-78aed51e41d9f43435266ab8438433112929f821126a04cfe52afbbda64ee471',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-d9985a188a48a1bec6e598ed032c7635e02fb8f85dec2f577efb81aff60d7a48',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 14,
-    'endLine' => 91,
+    'endLine' => 92,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -325,7 +325,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  * @throws InsufficientStockException
  */',
         'startLine' => 28,
-        'endLine' => 66,
+        'endLine' => 67,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => true,
@@ -363,8 +363,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 71,
-            'endLine' => 71,
+            'startLine' => 72,
+            'endLine' => 72,
             'startColumn' => 34,
             'endColumn' => 45,
             'parameterIndex' => 0,
@@ -389,8 +389,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 71,
-            'endLine' => 71,
+            'startLine' => 72,
+            'endLine' => 72,
             'startColumn' => 48,
             'endColumn' => 61,
             'parameterIndex' => 1,
@@ -415,8 +415,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 71,
-            'endLine' => 71,
+            'startLine' => 72,
+            'endLine' => 72,
             'startColumn' => 64,
             'endColumn' => 86,
             'parameterIndex' => 2,
@@ -441,8 +441,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 71,
-            'endLine' => 71,
+            'startLine' => 72,
+            'endLine' => 72,
             'startColumn' => 89,
             'endColumn' => 108,
             'parameterIndex' => 3,
@@ -486,8 +486,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 71,
-            'endLine' => 71,
+            'startLine' => 72,
+            'endLine' => 72,
             'startColumn' => 111,
             'endColumn' => 122,
             'parameterIndex' => 4,
@@ -510,8 +510,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * Apply a signed multiple of every stocked line item to a warehouse.
  */',
-        'startLine' => 71,
-        'endLine' => 90,
+        'startLine' => 72,
+        'endLine' => 91,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

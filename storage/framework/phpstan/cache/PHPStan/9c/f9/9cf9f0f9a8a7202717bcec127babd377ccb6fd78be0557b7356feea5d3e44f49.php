@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\Shipment
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-5e74eab936c940387b04f76a2220da8f9a5ce32b3ccfbb3ffe078a72acf5e47f',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-16d0be19ddbe6e153dd7a97eabef65197515a99a761ae2677f7795a7985c68ca',
    'data' => 
   array (
     'locatedSource' => 
@@ -33,8 +33,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 21,
-    'endLine' => 75,
+    'startLine' => 22,
+    'endLine' => 84,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Database\\Eloquent\\Model',
@@ -63,20 +63,20 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '[\'tenant_id\', \'order_id\', \'courier_account_id\', \'courier\', \'status\', \'consignment_id\', \'tracking_id\', \'courier_status\', \'delivery_fee_paisa\', \'cod_amount_paisa\', \'cod_collected_at\', \'last_synced_at\', \'error_message\', \'meta\']',
           'attributes' => 
           array (
-            'startLine' => 28,
-            'endLine' => 43,
-            'startTokenPos' => 72,
-            'startFilePos' => 720,
-            'endTokenPos' => 116,
-            'endFilePos' => 1062,
+            'startLine' => 29,
+            'endLine' => 44,
+            'startTokenPos' => 77,
+            'startFilePos' => 778,
+            'endTokenPos' => 121,
+            'endFilePos' => 1120,
           ),
         ),
         'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 28,
-        'endLine' => 43,
+        'startLine' => 29,
+        'endLine' => 44,
         'startColumn' => 5,
         'endColumn' => 6,
         'isPromoted' => false,
@@ -111,8 +111,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return array<string, string>
  */',
-        'startLine' => 48,
-        'endLine' => 58,
+        'startLine' => 49,
+        'endLine' => 59,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -148,8 +148,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return BelongsTo<Order, $this>
  */',
-        'startLine' => 63,
-        'endLine' => 66,
+        'startLine' => 64,
+        'endLine' => 67,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -185,8 +185,45 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return BelongsTo<CourierAccount, $this>
  */',
-        'startLine' => 71,
-        'endLine' => 74,
+        'startLine' => 72,
+        'endLine' => 75,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'App\\Models',
+        'declaringClassName' => 'App\\Models\\Shipment',
+        'implementingClassName' => 'App\\Models\\Shipment',
+        'currentClassName' => 'App\\Models\\Shipment',
+        'aliasName' => NULL,
+      ),
+      'codSettlements' => 
+      array (
+        'name' => 'codSettlements',
+        'parameters' => 
+        array (
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+            'isIdentifier' => false,
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => '/**
+ * @return BelongsToMany<CodSettlement, $this>
+ */',
+        'startLine' => 80,
+        'endLine' => 83,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

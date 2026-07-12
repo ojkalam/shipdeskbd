@@ -41,6 +41,11 @@
                             {{ __('Fraud') }}
                         </x-nav-link>
                     @endcan
+                    @can('accounting.manage')
+                        <x-nav-link :href="route('settlements.index')" :active="request()->routeIs('settlements.*') || request()->routeIs('expenses.*') || request()->routeIs('reports.*')">
+                            {{ __('Accounting') }}
+                        </x-nav-link>
+                    @endcan
                     @can('viewAny', \App\Models\User::class)
                         <x-nav-link :href="route('members.index')" :active="request()->routeIs('members.*')">
                             {{ __('Members') }}

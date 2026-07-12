@@ -66,7 +66,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 'fed28b9a1e19a068f746f7ca34a08cb7a5b3bf70c7946793ccd1fc6c1c1901af',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 'e39e5616e1b771cb754c879b56f234e9f02fb0e2c76856cd245389a5f9a96c52',
     ),
   ),
 ));

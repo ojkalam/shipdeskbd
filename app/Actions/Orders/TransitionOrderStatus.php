@@ -59,6 +59,7 @@ class TransitionOrderStatus
             $order->update([
                 'status' => $target,
                 ...($target === OrderStatus::Approved ? ['approved_at' => now()] : []),
+                ...($target === OrderStatus::Delivered ? ['delivered_at' => now()] : []),
             ]);
 
             return $order;

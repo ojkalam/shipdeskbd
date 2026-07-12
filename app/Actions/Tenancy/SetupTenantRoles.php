@@ -31,6 +31,7 @@ class SetupTenantRoles
         'shipments.manage' => ['owner', 'admin', 'staff'],
         'channels.manage' => ['owner', 'admin'],
         'fraud.manage' => ['owner', 'admin'],
+        'accounting.manage' => ['owner', 'admin'],
     ];
 
     /**

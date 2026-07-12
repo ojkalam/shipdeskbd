@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\Order
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-d4177fb70e25b6313ef26855935a754543c0b5d3f40066e97f5cfa20f1c5c2a9',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-6df01a9d43551361dc29c6b042fed23e6f5785633e796bb71bab1a1f2a54b120',
    'data' => 
   array (
     'locatedSource' => 
@@ -32,12 +32,13 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  * @property int $total_paisa
  * @property int $cod_amount_paisa
  * @property Carbon|null $approved_at
+ * @property Carbon|null $delivered_at
  */',
     'attributes' => 
     array (
     ),
-    'startLine' => 29,
-    'endLine' => 140,
+    'startLine' => 30,
+    'endLine' => 143,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Database\\Eloquent\\Model',
@@ -64,23 +65,23 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'type' => NULL,
         'default' => 
         array (
-          'code' => '[\'tenant_id\', \'customer_id\', \'warehouse_id\', \'assignee_id\', \'order_number\', \'channel\', \'external_ref\', \'status\', \'payment_method\', \'subtotal_paisa\', \'delivery_charge_paisa\', \'discount_paisa\', \'total_paisa\', \'cod_amount_paisa\', \'ship_name\', \'ship_phone\', \'ship_address\', \'ship_city\', \'ship_zone\', \'ship_area\', \'source_ip\', \'notes\', \'approved_at\']',
+          'code' => '[\'tenant_id\', \'customer_id\', \'warehouse_id\', \'assignee_id\', \'order_number\', \'channel\', \'external_ref\', \'status\', \'payment_method\', \'subtotal_paisa\', \'delivery_charge_paisa\', \'discount_paisa\', \'total_paisa\', \'cod_amount_paisa\', \'ship_name\', \'ship_phone\', \'ship_address\', \'ship_city\', \'ship_zone\', \'ship_area\', \'source_ip\', \'notes\', \'approved_at\', \'delivered_at\']',
           'attributes' => 
           array (
-            'startLine' => 38,
-            'endLine' => 62,
+            'startLine' => 39,
+            'endLine' => 64,
             'startTokenPos' => 102,
-            'startFilePos' => 1014,
-            'endTokenPos' => 173,
-            'endFilePos' => 1549,
+            'startFilePos' => 1053,
+            'endTokenPos' => 176,
+            'endFilePos' => 1612,
           ),
         ),
         'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 38,
-        'endLine' => 62,
+        'startLine' => 39,
+        'endLine' => 64,
         'startColumn' => 5,
         'endColumn' => 6,
         'isPromoted' => false,
@@ -115,8 +116,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return array<string, string>
  */',
-        'startLine' => 67,
-        'endLine' => 80,
+        'startLine' => 69,
+        'endLine' => 83,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -150,8 +151,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 82,
-        'endLine' => 89,
+        'startLine' => 85,
+        'endLine' => 92,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -187,8 +188,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return BelongsTo<Customer, $this>
  */',
-        'startLine' => 94,
-        'endLine' => 97,
+        'startLine' => 97,
+        'endLine' => 100,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -224,8 +225,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return BelongsTo<Warehouse, $this>
  */',
-        'startLine' => 102,
-        'endLine' => 105,
+        'startLine' => 105,
+        'endLine' => 108,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -261,8 +262,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return BelongsTo<User, $this>
  */',
-        'startLine' => 110,
-        'endLine' => 113,
+        'startLine' => 113,
+        'endLine' => 116,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -298,8 +299,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return HasMany<OrderItem, $this>
  */',
-        'startLine' => 118,
-        'endLine' => 121,
+        'startLine' => 121,
+        'endLine' => 124,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -335,8 +336,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return HasMany<Shipment, $this>
  */',
-        'startLine' => 126,
-        'endLine' => 129,
+        'startLine' => 129,
+        'endLine' => 132,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -370,8 +371,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 131,
-        'endLine' => 139,
+        'startLine' => 134,
+        'endLine' => 142,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

@@ -18,6 +18,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
           'carbon' => 'Illuminate\\Support\\Carbon',
         ),
          'className' => 'App\\Models\\Shipment',
@@ -435,6 +436,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
           'carbon' => 'Illuminate\\Support\\Carbon',
         ),
          'className' => 'App\\Models\\Shipment',
@@ -453,6 +455,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
             'model' => 'Illuminate\\Database\\Eloquent\\Model',
             'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+            'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
             'carbon' => 'Illuminate\\Support\\Carbon',
           ),
            'className' => 'App\\Models\\Shipment',
@@ -492,6 +495,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
           'carbon' => 'Illuminate\\Support\\Carbon',
         ),
          'className' => 'App\\Models\\Shipment',
@@ -510,6 +514,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
             'model' => 'Illuminate\\Database\\Eloquent\\Model',
             'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+            'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
             'carbon' => 'Illuminate\\Support\\Carbon',
           ),
            'className' => 'App\\Models\\Shipment',
@@ -549,6 +554,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
           'carbon' => 'Illuminate\\Support\\Carbon',
         ),
          'className' => 'App\\Models\\Shipment',
@@ -567,6 +573,66 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
             'model' => 'Illuminate\\Database\\Eloquent\\Model',
             'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+            'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+            'carbon' => 'Illuminate\\Support\\Carbon',
+          ),
+           'className' => 'App\\Models\\Shipment',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => NULL,
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => NULL,
+         'traitData' => NULL,
+      )),
+      'f7737d6f1dcc62496c8f4db617c63f5d' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'shipmentfactory' => 'Database\\Factories\\ShipmentFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+          'carbon' => 'Illuminate\\Support\\Carbon',
+        ),
+         'className' => 'App\\Models\\Shipment',
+         'functionName' => 'codSettlements',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'App\\Models',
+           'uses' => 
+          array (
+            'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+            'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+            'shipmentfactory' => 'Database\\Factories\\ShipmentFactory',
+            'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+            'model' => 'Illuminate\\Database\\Eloquent\\Model',
+            'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+            'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
             'carbon' => 'Illuminate\\Support\\Carbon',
           ),
            'className' => 'App\\Models\\Shipment',
@@ -598,7 +664,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => '5e74eab936c940387b04f76a2220da8f9a5ce32b3ccfbb3ffe078a72acf5e47f',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => '16d0be19ddbe6e153dd7a97eabef65197515a99a761ae2677f7795a7985c68ca',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Concerns/BelongsToTenant.php' => '1d8048002c2a5eda30eca550a0aadd4c6d15304fe3deb41523e094157056479a',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/vendor/composer/../laravel/framework/src/Illuminate/Database/Eloquent/Factories/HasFactory.php' => 'b6cb2b164e90168e80963a5549541f5f3188a3ec8cfd368bf3611bd94fbd46a7',
     ),

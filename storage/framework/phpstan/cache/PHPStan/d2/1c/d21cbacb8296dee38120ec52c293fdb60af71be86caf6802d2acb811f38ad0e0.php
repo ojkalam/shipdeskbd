@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => 'fed28b9a1e19a068f746f7ca34a08cb7a5b3bf70c7946793ccd1fc6c1c1901af',
+      0 => 'e39e5616e1b771cb754c879b56f234e9f02fb0e2c76856cd245389a5f9a96c52',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -1724,7 +1724,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php' => 
     array (
-      0 => '78aed51e41d9f43435266ab8438433112929f821126a04cfe52afbbda64ee471',
+      0 => 'd9985a188a48a1bec6e598ed032c7635e02fb8f85dec2f577efb81aff60d7a48',
       1 => 
       array (
         0 => 'app\\actions\\orders\\transitionorderstatus',
@@ -1857,7 +1857,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php' => 
     array (
-      0 => 'd4177fb70e25b6313ef26855935a754543c0b5d3f40066e97f5cfa20f1c5c2a9',
+      0 => '6df01a9d43551361dc29c6b042fed23e6f5785633e796bb71bab1a1f2a54b120',
       1 => 
       array (
         0 => 'app\\models\\order',
@@ -2179,7 +2179,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => 
     array (
-      0 => '5e74eab936c940387b04f76a2220da8f9a5ce32b3ccfbb3ffe078a72acf5e47f',
+      0 => '16d0be19ddbe6e153dd7a97eabef65197515a99a761ae2677f7795a7985c68ca',
       1 => 
       array (
         0 => 'app\\models\\shipment',
@@ -2189,6 +2189,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         0 => 'app\\models\\casts',
         1 => 'app\\models\\order',
         2 => 'app\\models\\courieraccount',
+        3 => 'app\\models\\codsettlements',
       ),
       3 => 
       array (
@@ -2811,6 +2812,119 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       2 => 
       array (
         0 => 'app\\services\\fraud\\history',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php' => 
+    array (
+      0 => 'c5816b13e3816c1a2b6eaaa81b60285368e058dc7a9ffd7cacc08b8efefc860c',
+      1 => 
+      array (
+        0 => 'app\\actions\\accounting\\reconcilecodsettlement',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\accounting\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php' => 
+    array (
+      0 => '09ecbd803c24bc66866877281acb312fb6bf01164502d0b43119964e6ac5898c',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\accounting\\codsettlementcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\accounting\\index',
+        1 => 'app\\http\\controllers\\accounting\\create',
+        2 => 'app\\http\\controllers\\accounting\\store',
+        3 => 'app\\http\\controllers\\accounting\\show',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php' => 
+    array (
+      0 => '7f518145b6013ebc0fe0cf9521760be74eabcdc65f7fb12d028a2b5e65e8f439',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\accounting\\expensecontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\accounting\\index',
+        1 => 'app\\http\\controllers\\accounting\\store',
+        2 => 'app\\http\\controllers\\accounting\\destroy',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ProfitabilityController.php' => 
+    array (
+      0 => 'a819d77b929928b578ddedc1ba2c099457fcce7cf71ef71c2b269a1e95a2251d',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\accounting\\profitabilitycontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\accounting\\__invoke',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php' => 
+    array (
+      0 => '5cc860597aa0ce45fe0236e7086ef6ce40337620c3cc305a0e7e7292e2d3387f',
+      1 => 
+      array (
+        0 => 'app\\models\\codsettlement',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\shipments',
+        2 => 'app\\models\\courieraccount',
+        3 => 'app\\models\\expectedforshipment',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php' => 
+    array (
+      0 => 'd95ed3bfa23852a7d3dd374b214dd427ca45d9c72643c72d3bed15e68fa3d6c4',
+      1 => 
+      array (
+        0 => 'app\\models\\expense',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php' => 
+    array (
+      0 => 'b84cea37ebf6e5f7648abe3073e0befadf493b8793cc9f34936f8bc2bddbe01c',
+      1 => 
+      array (
+        0 => 'app\\services\\accounting\\profitabilityreport',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\accounting\\formonth',
       ),
       3 => 
       array (

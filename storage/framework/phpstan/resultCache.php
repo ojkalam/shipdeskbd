@@ -2505,21 +2505,21 @@ return [
         0 => 'App\\Actions\\Inventory\\AdjustStock',
         1 => 'handle',
         2 => 'reference',
-        3 => 85,
+        3 => 86,
       ),
       1 => 
       array (
         0 => 'App\\Actions\\Inventory\\AdjustStock',
         1 => 'handle',
         2 => 'note',
-        3 => 86,
+        3 => 87,
       ),
       2 => 
       array (
         0 => 'App\\Actions\\Inventory\\AdjustStock',
         1 => 'handle',
         2 => 'userId',
-        3 => 87,
+        3 => 88,
       ),
     ),
   ),
@@ -2710,6 +2710,92 @@ return [
         3 => 
         array (
         ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php' => 
+  array (
+    'Larastan\\Larastan\\Collectors\\UsedViewFunctionCollector' => 
+    array (
+      0 => 'accounting.settlements.index',
+      1 => 'accounting.settlements.create',
+      2 => 'accounting.settlements.show',
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 22,
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 35,
+      ),
+      2 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 51,
+      ),
+      3 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 86,
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php' => 
+  array (
+    'Larastan\\Larastan\\Collectors\\UsedViewFunctionCollector' => 
+    array (
+      0 => 'accounting.expenses.index',
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 19,
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 36,
+      ),
+      2 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Builder',
+        1 => 'create',
+        2 => 46,
+      ),
+      3 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 60,
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ProfitabilityController.php' => 
+  array (
+    'Larastan\\Larastan\\Collectors\\UsedViewFunctionCollector' => 
+    array (
+      0 => 'accounting.profitability',
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 16,
       ),
     ),
   ),
@@ -3979,6 +4065,149 @@ return [
       ),
     ),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php' => 
+  array (
+    'PHPStan\\Rules\\Comparison\\ConstantConditionInTraitCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeStaticMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'static::addGlobalScope(new \\App\\Models\\Scopes\\TenantScope()):15',
+        3 => NULL,
+      ),
+      1 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeStaticMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'static::creating(function (\\Illuminate\\Database\\Eloquent\\Model $model): void {
+    $context = app(\\App\\Support\\Tenancy\\TenantContext::class);
+    if ($model->getAttribute(\'tenant_id\') === null && $context->check()) {
+        $model->setAttribute(\'tenant_id\', $context->id());
+    }
+}):17',
+        3 => NULL,
+      ),
+      2 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeFunctionCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'app(\\App\\Support\\Tenancy\\TenantContext::class):18',
+        3 => NULL,
+      ),
+      3 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\IfConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null && $context->check():20',
+        3 => NULL,
+      ),
+      4 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\'):20',
+        3 => NULL,
+      ),
+      5 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\StrictComparisonOfDifferentTypesRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null:20',
+        3 => NULL,
+      ),
+      6 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->check():20',
+        3 => NULL,
+      ),
+      7 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null:20',
+        3 => NULL,
+      ),
+      8 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->check():20',
+        3 => NULL,
+      ),
+      9 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null && $context->check():20',
+        3 => NULL,
+      ),
+      10 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->setAttribute(\'tenant_id\', $context->id()):21',
+        3 => NULL,
+      ),
+      11 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->id():21',
+        3 => NULL,
+      ),
+      12 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$this->belongsTo(\\App\\Models\\Tenant::class):31',
+        3 => NULL,
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\CodSettlement',
+        1 => 'expectedForShipment',
+        2 => 'App\\Models\\CodSettlement',
+        3 => 
+        array (
+        ),
+      ),
+      1 => 
+      array (
+        0 => 'App\\Models\\CodSettlement',
+        1 => 'casts',
+        2 => 'App\\Models\\CodSettlement',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Model',
+        1 => 'addGlobalScope',
+        2 => 15,
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\Concerns\\BelongsToTenant',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Concerns/BelongsToTenant.php' => 
   array (
     'PHPStan\\Rules\\Traits\\TraitDeclarationCollector' => 
@@ -4266,6 +4495,140 @@ return [
         3 => 
         array (
           0 => 'f' . "\0" . 'array_filter',
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Model',
+        1 => 'addGlobalScope',
+        2 => 15,
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\Concerns\\BelongsToTenant',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php' => 
+  array (
+    'PHPStan\\Rules\\Comparison\\ConstantConditionInTraitCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeStaticMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'static::addGlobalScope(new \\App\\Models\\Scopes\\TenantScope()):15',
+        3 => NULL,
+      ),
+      1 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeStaticMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'static::creating(function (\\Illuminate\\Database\\Eloquent\\Model $model): void {
+    $context = app(\\App\\Support\\Tenancy\\TenantContext::class);
+    if ($model->getAttribute(\'tenant_id\') === null && $context->check()) {
+        $model->setAttribute(\'tenant_id\', $context->id());
+    }
+}):17',
+        3 => NULL,
+      ),
+      2 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeFunctionCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'app(\\App\\Support\\Tenancy\\TenantContext::class):18',
+        3 => NULL,
+      ),
+      3 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\IfConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null && $context->check():20',
+        3 => NULL,
+      ),
+      4 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\'):20',
+        3 => NULL,
+      ),
+      5 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\StrictComparisonOfDifferentTypesRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null:20',
+        3 => NULL,
+      ),
+      6 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->check():20',
+        3 => NULL,
+      ),
+      7 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null:20',
+        3 => NULL,
+      ),
+      8 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->check():20',
+        3 => NULL,
+      ),
+      9 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null && $context->check():20',
+        3 => NULL,
+      ),
+      10 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->setAttribute(\'tenant_id\', $context->id()):21',
+        3 => NULL,
+      ),
+      11 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->id():21',
+        3 => NULL,
+      ),
+      12 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$this->belongsTo(\\App\\Models\\Tenant::class):31',
+        3 => NULL,
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\Expense',
+        1 => 'casts',
+        2 => 'App\\Models\\Expense',
+        3 => 
+        array (
         ),
       ),
     ),
@@ -7224,6 +7587,14 @@ return [
   ),
 ); },
 	'dependencies' => array (
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php' => 
+  array (
+    'fileHash' => 'c5816b13e3816c1a2b6eaaa81b60285368e058dc7a9ffd7cacc08b8efefc860c',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php',
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/ActivateSubscription.php' => 
   array (
     'fileHash' => '4569cfbfb7e125db729d0171af921eea7226e7adc0f766a6d6ae12ef23236f60',
@@ -7336,7 +7707,7 @@ return [
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php' => 
   array (
-    'fileHash' => '78aed51e41d9f43435266ab8438433112929f821126a04cfe52afbbda64ee471',
+    'fileHash' => 'd9985a188a48a1bec6e598ed032c7635e02fb8f85dec2f577efb81aff60d7a48',
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
@@ -7404,7 +7775,7 @@ return [
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
   array (
-    'fileHash' => 'fed28b9a1e19a068f746f7ca34a08cb7a5b3bf70c7946793ccd1fc6c1c1901af',
+    'fileHash' => 'e39e5616e1b771cb754c879b56f234e9f02fb0e2c76856cd245389a5f9a96c52',
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php',
@@ -7437,26 +7808,28 @@ return [
       2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
       3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
       4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/IngestChannelOrder.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncChannelOrders.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/IngestChannelOrder.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncChannelOrders.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/OrderStatus.php' => 
@@ -7486,10 +7859,11 @@ return [
       19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
       20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
       21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Orders/InvalidOrderTransitionException.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Orders/InvalidOrderTransitionException.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/PaymentMethod.php' => 
@@ -7519,9 +7893,10 @@ return [
       19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
       20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
       21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/PaymentStatus.php' => 
@@ -7559,24 +7934,28 @@ return [
     'fileHash' => '3746d55d8e69e6a87f67334e4801fd3b5e98fb0e31fee9be024ac1b4944394f4',
     'dependentFiles' => 
     array (
-      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
-      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/ShipmentStatusResult.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/ShipmentStatusResult.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/StockMovementType.php' => 
@@ -7619,6 +7998,27 @@ return [
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php',
       2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
       3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php' => 
+  array (
+    'fileHash' => '09ecbd803c24bc66866877281acb312fb6bf01164502d0b43119964e6ac5898c',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php' => 
+  array (
+    'fileHash' => '7f518145b6013ebc0fe0cf9521760be74eabcdc65f7fb12d028a2b5e65e8f439',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ProfitabilityController.php' => 
+  array (
+    'fileHash' => 'a819d77b929928b578ddedc1ba2c099457fcce7cf71ef71c2b269a1e95a2251d',
+    'dependentFiles' => 
+    array (
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/AuthenticatedSessionController.php' => 
@@ -7703,40 +8103,43 @@ return [
     'fileHash' => '25d1c1ef8e6cc8a376553faacfba2b07d9dfaee9bdbb84f14f77517580e9deb1',
     'dependentFiles' => 
     array (
-      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/AuthenticatedSessionController.php',
-      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationPromptController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/NewPasswordController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordController.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordResetLinkController.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/VerifyEmailController.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BkashCallbackController.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/SslcommerzCallbackController.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Channels/ChannelConnectionController.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Fraud/IpBlockController.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
-      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
-      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
-      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
-      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
-      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
-      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/ChannelWebhookController.php',
-      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ProfitabilityController.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/AuthenticatedSessionController.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationPromptController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/NewPasswordController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordController.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordResetLinkController.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/VerifyEmailController.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BkashCallbackController.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/SslcommerzCallbackController.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Channels/ChannelConnectionController.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Fraud/IpBlockController.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
+      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
+      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
+      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
+      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/ChannelWebhookController.php',
+      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php' => 
@@ -8139,156 +8542,174 @@ return [
       12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/WooCommerceConnector.php',
     ),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php' => 
+  array (
+    'fileHash' => '5cc860597aa0ce45fe0236e7086ef6ce40337620c3cc305a0e7e7292e2d3387f',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Concerns/BelongsToTenant.php' => 
   array (
     'fileHash' => '1d8048002c2a5eda30eca550a0aadd4c6d15304fe3deb41523e094157056479a',
     'dependentFiles' => 
     array (
-      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/ActivateSubscription.php',
-      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/CompleteInvoicePayment.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/StartCheckout.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/StartTrial.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Channels/UpsertChannelOrder.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/FindOrCreateCustomer.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/MergeCustomers.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/AdjustStock.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/CreatePurchaseOrder.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/RecalculateStock.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/ReceivePurchaseOrder.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/TransferStock.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/CreateProduct.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/UpdateProduct.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/AcceptInvitation.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationPromptController.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/NewPasswordController.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordController.php',
-      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php',
-      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/VerifyEmailController.php',
-      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php',
-      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
-      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/SslcommerzCallbackController.php',
-      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Channels/ChannelConnectionController.php',
-      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
-      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
-      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Fraud/IpBlockController.php',
-      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
-      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
-      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php',
-      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
-      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
-      41 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
-      42 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      43 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      44 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
-      45 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
-      46 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
-      47 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
-      48 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
-      49 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
-      50 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/ChannelWebhookController.php',
-      51 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
-      52 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php',
-      53 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
-      54 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Auth/RegisterRequest.php',
-      55 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php',
-      56 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Channels/StoreChannelConnectionRequest.php',
-      57 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
-      58 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
-      59 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
-      60 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php',
-      61 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php',
-      62 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php',
-      63 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php',
-      64 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
-      65 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      66 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      67 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php',
-      68 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php',
-      69 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/ProfileUpdateRequest.php',
-      70 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
-      71 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
-      72 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/IngestChannelOrder.php',
-      73 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
-      74 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PushStockLevel.php',
-      75 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncChannelOrders.php',
-      76 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
-      77 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Mail/TenantInvitationMail.php',
-      78 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
-      79 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ChannelConnection.php',
-      80 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
-      81 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      82 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      83 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      84 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      85 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Plan.php',
-      86 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      87 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      88 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      89 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrderItem.php',
-      90 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
-      91 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      92 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      93 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      94 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      95 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php',
-      96 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      97 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      98 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
-      99 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Observers/StockLevelObserver.php',
-      100 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ChannelConnectionPolicy.php',
-      101 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
-      102 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
-      103 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      104 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php',
-      105 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
-      106 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
-      107 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/TenantInvitationPolicy.php',
-      108 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
-      109 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
-      110 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      111 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php',
-      112 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/ChannelManager.php',
-      113 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/Contracts/ChannelConnector.php',
-      114 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/ShopifyConnector.php',
-      115 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/WooCommerceConnector.php',
-      116 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
-      117 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
-      118 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
-      119 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
-      120 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
-      121 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/BkashGateway.php',
-      122 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/Contracts/PaymentGateway.php',
-      123 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/ActivateSubscription.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/CompleteInvoicePayment.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/StartCheckout.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/StartTrial.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Channels/UpsertChannelOrder.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/FindOrCreateCustomer.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/MergeCustomers.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/AdjustStock.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/CreatePurchaseOrder.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/RecalculateStock.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/ReceivePurchaseOrder.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/TransferStock.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/CreateProduct.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/UpdateProduct.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/AcceptInvitation.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationPromptController.php',
+      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/NewPasswordController.php',
+      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordController.php',
+      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php',
+      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/VerifyEmailController.php',
+      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php',
+      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
+      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/SslcommerzCallbackController.php',
+      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Channels/ChannelConnectionController.php',
+      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
+      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Fraud/IpBlockController.php',
+      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
+      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
+      41 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php',
+      42 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
+      43 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
+      44 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
+      45 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      46 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      47 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
+      48 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
+      49 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
+      50 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      51 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      52 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      53 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/ChannelWebhookController.php',
+      54 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      55 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php',
+      56 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
+      57 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Auth/RegisterRequest.php',
+      58 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php',
+      59 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Channels/StoreChannelConnectionRequest.php',
+      60 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
+      61 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
+      62 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
+      63 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php',
+      64 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php',
+      65 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php',
+      66 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php',
+      67 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
+      68 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      69 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      70 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php',
+      71 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php',
+      72 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/ProfileUpdateRequest.php',
+      73 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
+      74 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      75 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/IngestChannelOrder.php',
+      76 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      77 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PushStockLevel.php',
+      78 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncChannelOrders.php',
+      79 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
+      80 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Mail/TenantInvitationMail.php',
+      81 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
+      82 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ChannelConnection.php',
+      83 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php',
+      84 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      85 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      86 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php',
+      87 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      88 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      89 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      90 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Plan.php',
+      91 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      92 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      93 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      94 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrderItem.php',
+      95 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      96 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      97 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      98 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      99 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      100 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php',
+      101 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      102 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      103 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      104 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Observers/StockLevelObserver.php',
+      105 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ChannelConnectionPolicy.php',
+      106 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
+      107 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
+      108 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      109 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php',
+      110 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
+      111 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
+      112 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/TenantInvitationPolicy.php',
+      113 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
+      114 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
+      115 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      116 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+      117 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php',
+      118 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/ChannelManager.php',
+      119 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/Contracts/ChannelConnector.php',
+      120 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/ShopifyConnector.php',
+      121 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/WooCommerceConnector.php',
+      122 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      123 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
+      124 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      125 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      126 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      127 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/BkashGateway.php',
+      128 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/Contracts/PaymentGateway.php',
+      129 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
     ),
     'usedTraitDependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ChannelConnection.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php' => 
@@ -8297,18 +8718,20 @@ return [
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
-      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierArea.php' => 
@@ -8339,6 +8762,15 @@ return [
       10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
     ),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php' => 
+  array (
+    'fileHash' => 'd95ed3bfa23852a7d3dd374b214dd427ca45d9c72643c72d3bed15e68fa3d6c4',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/IpBlock.php' => 
   array (
     'fileHash' => '3f48075fadd321f40bbb2f240bd9537de5841c0619b728a0b8a3847760a90f1f',
@@ -8350,7 +8782,7 @@ return [
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php' => 
   array (
-    'fileHash' => 'd4177fb70e25b6313ef26855935a754543c0b5d3f40066e97f5cfa20f1c5c2a9',
+    'fileHash' => '6df01a9d43551361dc29c6b042fed23e6f5785633e796bb71bab1a1f2a54b120',
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Channels/UpsertChannelOrder.php',
@@ -8374,9 +8806,10 @@ return [
       18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
       19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
       20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php' => 
@@ -8387,7 +8820,8 @@ return [
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
       2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php' => 
@@ -8502,45 +8936,51 @@ return [
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ChannelConnection.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => 
   array (
-    'fileHash' => '5e74eab936c940387b04f76a2220da8f9a5ce32b3ccfbb3ffe078a72acf5e47f',
+    'fileHash' => '16d0be19ddbe6e153dd7a97eabef65197515a99a761ae2677f7795a7985c68ca',
     'dependentFiles' => 
     array (
-      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
-      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php' => 
@@ -8625,26 +9065,28 @@ return [
       16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Mail/TenantInvitationMail.php',
       17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
       18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ChannelConnection.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
-      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
-      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php',
-      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
-      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Support/Tenancy/TenantContext.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php',
+      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
+      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Support/Tenancy/TenantContext.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php' => 
@@ -8669,67 +9111,70 @@ return [
     'fileHash' => '86fbf7b1b8a4857b965eeff6854298664246662eb990ba4e9cf75898d846858e',
     'dependentFiles' => 
     array (
-      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/CreatePurchaseOrder.php',
-      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/CreateProduct.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/UpdateProduct.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/AcceptInvitation.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationPromptController.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/NewPasswordController.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordController.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/VerifyEmailController.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Fraud/IpBlockController.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
-      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
-      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php',
-      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
-      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Auth/RegisterRequest.php',
-      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php',
-      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Channels/StoreChannelConnectionRequest.php',
-      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
-      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
-      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
-      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php',
-      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php',
-      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php',
-      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php',
-      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
-      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      41 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      42 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php',
-      43 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php',
-      44 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/ProfileUpdateRequest.php',
-      45 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
-      46 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      47 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php',
-      48 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      49 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ChannelConnectionPolicy.php',
-      50 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
-      51 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
-      52 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      53 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php',
-      54 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
-      55 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
-      56 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/TenantInvitationPolicy.php',
-      57 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
-      58 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
-      59 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      60 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/CreatePurchaseOrder.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/CreateProduct.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/UpdateProduct.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/AcceptInvitation.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationPromptController.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/NewPasswordController.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordController.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/VerifyEmailController.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Fraud/IpBlockController.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
+      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
+      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
+      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php',
+      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
+      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Auth/RegisterRequest.php',
+      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php',
+      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Channels/StoreChannelConnectionRequest.php',
+      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
+      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
+      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
+      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php',
+      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php',
+      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php',
+      41 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php',
+      42 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
+      43 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      44 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      45 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php',
+      46 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php',
+      47 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/ProfileUpdateRequest.php',
+      48 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
+      49 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      50 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php',
+      51 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      52 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ChannelConnectionPolicy.php',
+      53 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
+      54 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
+      55 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      56 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php',
+      57 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
+      58 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
+      59 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/TenantInvitationPolicy.php',
+      60 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
+      61 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
+      62 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      63 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php' => 
@@ -8866,6 +9311,14 @@ return [
       3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
       4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
       5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Fraud/FraudScoreService.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php' => 
+  array (
+    'fileHash' => 'b84cea37ebf6e5f7648abe3073e0befadf493b8793cc9f34936f8bc2bddbe01c',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ProfitabilityController.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/PlanLimitExceededException.php' => 
@@ -9210,24 +9663,26 @@ return [
       4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
       5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
       6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ChannelConnection.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Scopes/TenantScope.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Scopes/TenantScope.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/View/Components/AppLayout.php' => 
@@ -10096,8 +10551,152 @@ return [
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Fraud/NullFraudCheckDriver.php' => 
   array (
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'spatie/laravel-permission',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'spatie/laravel-permission',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'nesbot/carbon',
+    3 => 'spatie/laravel-permission',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ProfitabilityController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'nesbot/carbon',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php' => 
+  array (
+    0 => 'laravel/framework',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php' => 
+  array (
+    0 => 'laravel/framework',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'nesbot/carbon',
+    2 => 'spatie/laravel-activitylog',
+  ),
 ),
 	'exportedNodesCallback' => static function (): array { return array (
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Actions\\Accounting\\ReconcileCodSettlement',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Record a courier payout against a set of delivered COD shipments and
+     * compute the variance between the payout and the expected sum of
+     * (cod_amount − delivery_fee) per shipment.
+     *
+     * @param  array{reference: string, payout_date: string, payout_amount_paisa: int, courier_account_id?: ?int, notes?: ?string}  $data
+     * @param  array<int, int>  $shipmentIds
+     */',
+             'namespace' => 'App\\Actions\\Accounting',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'codsettlement' => 'App\\Models\\CodSettlement',
+              'shipment' => 'App\\Models\\Shipment',
+              'user' => 'App\\Models\\User',
+              'db' => 'Illuminate\\Support\\Facades\\DB',
+              'invalidargumentexception' => 'InvalidArgumentException',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Models\\CodSettlement',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'user',
+               'type' => 'App\\Models\\User',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'data',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipmentIds',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/ActivateSubscription.php' => 
   array (
     0 => 
@@ -13185,7 +13784,7 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedClassConstantNode::__set_state(array(
                'name' => 'PERMISSIONS',
-               'value' => '[\'members.manage\' => [\'owner\', \'admin\'], \'billing.manage\' => [\'owner\'], \'products.manage\' => [\'owner\', \'admin\'], \'inventory.manage\' => [\'owner\', \'admin\', \'staff\'], \'purchase_orders.manage\' => [\'owner\', \'admin\'], \'customers.manage\' => [\'owner\', \'admin\', \'staff\'], \'customers.merge\' => [\'owner\', \'admin\'], \'orders.manage\' => [\'owner\', \'admin\', \'staff\'], \'orders.approve\' => [\'owner\', \'admin\'], \'orders.assign\' => [\'owner\', \'admin\'], \'couriers.manage\' => [\'owner\', \'admin\'], \'shipments.manage\' => [\'owner\', \'admin\', \'staff\'], \'channels.manage\' => [\'owner\', \'admin\'], \'fraud.manage\' => [\'owner\', \'admin\']]',
+               'value' => '[\'members.manage\' => [\'owner\', \'admin\'], \'billing.manage\' => [\'owner\'], \'products.manage\' => [\'owner\', \'admin\'], \'inventory.manage\' => [\'owner\', \'admin\', \'staff\'], \'purchase_orders.manage\' => [\'owner\', \'admin\'], \'customers.manage\' => [\'owner\', \'admin\', \'staff\'], \'customers.merge\' => [\'owner\', \'admin\'], \'orders.manage\' => [\'owner\', \'admin\', \'staff\'], \'orders.approve\' => [\'owner\', \'admin\'], \'orders.assign\' => [\'owner\', \'admin\'], \'couriers.manage\' => [\'owner\', \'admin\'], \'shipments.manage\' => [\'owner\', \'admin\', \'staff\'], \'channels.manage\' => [\'owner\', \'admin\'], \'fraud.manage\' => [\'owner\', \'admin\'], \'accounting.manage\' => [\'owner\', \'admin\']]',
                'attributes' => 
               array (
               ),
@@ -13923,6 +14522,332 @@ return [
            'returnType' => 'array',
            'parameters' => 
           array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/CodSettlementController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Accounting\\CodSettlementController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'index',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\View\\View',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'create',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\View\\View',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'store',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'reconcile',
+               'type' => 'App\\Actions\\Accounting\\ReconcileCodSettlement',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'show',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\View\\View',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'settlement',
+               'type' => 'App\\Models\\CodSettlement',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ExpenseController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Accounting\\ExpenseController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'index',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\View\\View',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'store',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'destroy',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'expense',
+               'type' => 'App\\Models\\Expense',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Accounting/ProfitabilityController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Accounting\\ProfitabilityController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__invoke',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\View\\View',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'report',
+               'type' => 'App\\Services\\Accounting\\ProfitabilityReport',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
           ),
            'attributes' => 
           array (
@@ -21732,6 +22657,242 @@ return [
       ),
     )),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CodSettlement.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Models\\CodSettlement',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * @property int $payout_amount_paisa
+ * @property int $expected_amount_paisa
+ * @property int $variance_paisa
+ * @property Carbon $payout_date
+ */',
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'codsettlementfactory' => 'Database\\Factories\\CodSettlementFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+          'carbon' => 'Illuminate\\Support\\Carbon',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Database\\Eloquent\\Model',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'App\\Models\\Concerns\\BelongsToTenant',
+        1 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'fillable',
+          ),
+           'phpDoc' => NULL,
+           'type' => NULL,
+           'public' => false,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'casts',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<string, string>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'codsettlementfactory' => 'Database\\Factories\\CodSettlementFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'shipments',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return BelongsToMany<Shipment, $this>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'codsettlementfactory' => 'Database\\Factories\\CodSettlementFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'courierAccount',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return BelongsTo<CourierAccount, $this>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'codsettlementfactory' => 'Database\\Factories\\CodSettlementFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'expectedForShipment',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Expected payout for one shipment: COD collected minus the courier\'s fee.
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'codsettlementfactory' => 'Database\\Factories\\CodSettlementFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => true,
+           'returnType' => 'int',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Concerns/BelongsToTenant.php' => 
   array (
     0 => 
@@ -22312,6 +23473,112 @@ return [
       ),
     )),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Expense.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Models\\Expense',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * @property int $amount_paisa
+ * @property Carbon $spent_on
+ */',
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'expensefactory' => 'Database\\Factories\\ExpenseFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'carbon' => 'Illuminate\\Support\\Carbon',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Database\\Eloquent\\Model',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'App\\Models\\Concerns\\BelongsToTenant',
+        1 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'fillable',
+          ),
+           'phpDoc' => NULL,
+           'type' => NULL,
+           'public' => false,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'casts',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<string, string>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'expensefactory' => 'Database\\Factories\\ExpenseFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/IpBlock.php' => 
   array (
     0 => 
@@ -22442,6 +23709,7 @@ return [
  * @property int $total_paisa
  * @property int $cod_amount_paisa
  * @property Carbon|null $approved_at
+ * @property Carbon|null $delivered_at
  */',
          'namespace' => 'App\\Models',
          'uses' => 
@@ -24414,6 +25682,7 @@ return [
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
           'carbon' => 'Illuminate\\Support\\Carbon',
         ),
          'constUses' => 
@@ -24478,6 +25747,7 @@ return [
               'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
               'model' => 'Illuminate\\Database\\Eloquent\\Model',
               'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
               'carbon' => 'Illuminate\\Support\\Carbon',
             ),
              'constUses' => 
@@ -24515,6 +25785,7 @@ return [
               'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
               'model' => 'Illuminate\\Database\\Eloquent\\Model',
               'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
               'carbon' => 'Illuminate\\Support\\Carbon',
             ),
              'constUses' => 
@@ -24552,6 +25823,7 @@ return [
               'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
               'model' => 'Illuminate\\Database\\Eloquent\\Model',
               'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
               'carbon' => 'Illuminate\\Support\\Carbon',
             ),
              'constUses' => 
@@ -24565,6 +25837,44 @@ return [
            'final' => false,
            'static' => false,
            'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'codSettlements',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return BelongsToMany<CodSettlement, $this>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'shipmentfactory' => 'Database\\Factories\\ShipmentFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'belongstomany' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsToMany',
            'parameters' => 
           array (
           ),
@@ -28353,6 +29663,85 @@ return [
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'value',
                'type' => '?string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Accounting/ProfitabilityReport.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Accounting\\ProfitabilityReport',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'forMonth',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Per-channel P&L for a month:
+     * revenue (delivered orders) − COGS (variant cost price) − delivery fees − expenses.
+     *
+     * @return array{channels: array<string, array<string, int>>, general_expenses_paisa: int, totals: array<string, int>}
+     */',
+             'namespace' => 'App\\Services\\Accounting',
+             'uses' => 
+            array (
+              'orderchannel' => 'App\\Enums\\OrderChannel',
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'expense' => 'App\\Models\\Expense',
+              'order' => 'App\\Models\\Order',
+              'orderitem' => 'App\\Models\\OrderItem',
+              'shipment' => 'App\\Models\\Shipment',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'month',
+               'type' => 'Illuminate\\Support\\Carbon',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,

@@ -8,6 +8,7 @@ use Database\Factories\ShipmentFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Support\Carbon;
 
 /**
@@ -71,5 +72,13 @@ class Shipment extends Model
     public function courierAccount(): BelongsTo
     {
         return $this->belongsTo(CourierAccount::class);
+    }
+
+    /**
+     * @return BelongsToMany<CodSettlement, $this>
+     */
+    public function codSettlements(): BelongsToMany
+    {
+        return $this->belongsToMany(CodSettlement::class, 'cod_settlement_shipment');
     }
 }

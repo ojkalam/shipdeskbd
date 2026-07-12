@@ -1,5 +1,8 @@
 <?php
 
+use App\Http\Controllers\Accounting\CodSettlementController;
+use App\Http\Controllers\Accounting\ExpenseController;
+use App\Http\Controllers\Accounting\ProfitabilityController;
 use App\Http\Controllers\Billing\BillingController;
 use App\Http\Controllers\Billing\BkashCallbackController;
 use App\Http\Controllers\Billing\CheckoutController;
@@ -79,6 +82,15 @@ Route::middleware('auth')->group(function () {
     Route::post('/couriers', [CourierAccountController::class, 'store'])->name('couriers.store');
     Route::patch('/couriers/{account}/toggle', [CourierAccountController::class, 'toggle'])->name('couriers.toggle');
     Route::post('/couriers/{account}/sync-areas', [CourierAccountController::class, 'syncAreas'])->name('couriers.sync-areas');
+
+    Route::get('/settlements', [CodSettlementController::class, 'index'])->name('settlements.index');
+    Route::get('/settlements/create', [CodSettlementController::class, 'create'])->name('settlements.create');
+    Route::post('/settlements', [CodSettlementController::class, 'store'])->name('settlements.store');
+    Route::get('/settlements/{settlement}', [CodSettlementController::class, 'show'])->name('settlements.show');
+    Route::get('/expenses', [ExpenseController::class, 'index'])->name('expenses.index');
+    Route::post('/expenses', [ExpenseController::class, 'store'])->name('expenses.store');
+    Route::delete('/expenses/{expense}', [ExpenseController::class, 'destroy'])->name('expenses.destroy');
+    Route::get('/reports/profitability', ProfitabilityController::class)->name('reports.profitability');
 
     Route::get('/fraud', [IpBlockController::class, 'index'])->name('fraud.index');
     Route::post('/fraud/ip-blocks', [IpBlockController::class, 'store'])->name('fraud.ip-blocks.store');

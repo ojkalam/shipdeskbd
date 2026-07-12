@@ -1,13 +1,18 @@
 # PROGRESS
 
-## Current milestone: M9 — COD Reconciliation & Accounting
+## Current milestone: M10 — Notifications (SMS + Email)
 
-- [ ] M9.1 `cod_settlements` + shipment pivot; payout matching + variance report
-- [ ] M9.2 `expenses` CRUD
-- [ ] M9.3 Per-channel profitability report (revenue − COGS − delivery fees − expenses)
-- [ ] M9.4 Tests: settlement math, variance detection, report fixtures
+- [ ] M10.1 SmsGateway contract + config-driven HTTP driver + log driver
+- [ ] M10.2 Events: order confirmed/shipped/delivered; per-tenant toggle + template editor
+- [ ] M10.3 Queued sending with per-tenant SMS credit counter
+- [ ] M10.4 Tests: template rendering, toggle respected, queue dispatch assertions
 
 ### Done
+
+- [x] M9.1 cod_settlements + shipment pivot (settle-once unique), ReconcileCodSettlement with expected = Σ(cod − fee), variance = payout − expected
+- [x] M9.2 expenses CRUD (category, channel, month filter)
+- [x] M9.3 Per-channel P&L (delivered_at-based revenue − COGS from cost price − courier fees − expenses; general expenses separate)
+- [x] M9.4 Tests: 10-shipment fixture reconciles to the planted −৳50 variance; settle-once; eligibility; hand-computed P&L
 
 - [x] M8.1 ip_blocks (global + tenant) + ip.block middleware on webhook ingest; buyer IP captured from Woo/Shopify payloads
 - [x] M8.2 FraudScoreService: pluggable checker driver (null/http), phone_risk_cache w/ TTL, stale-cache fallback, green/yellow/red bands
