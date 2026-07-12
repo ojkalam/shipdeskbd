@@ -12,10 +12,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Models',
          'uses' => 
         array (
+          'orderstatus' => 'App\\Enums\\OrderStatus',
           'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
           'customerfactory' => 'Database\\Factories\\CustomerFactory',
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
         ),
          'className' => 'App\\Models\\Customer',
          'functionName' => NULL,
@@ -426,10 +428,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Models',
          'uses' => 
         array (
+          'orderstatus' => 'App\\Enums\\OrderStatus',
           'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
           'customerfactory' => 'Database\\Factories\\CustomerFactory',
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
         ),
          'className' => 'App\\Models\\Customer',
          'functionName' => 'casts',
@@ -441,10 +445,177 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
            'namespace' => 'App\\Models',
            'uses' => 
           array (
+            'orderstatus' => 'App\\Enums\\OrderStatus',
             'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
             'customerfactory' => 'Database\\Factories\\CustomerFactory',
             'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
             'model' => 'Illuminate\\Database\\Eloquent\\Model',
+            'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+          ),
+           'className' => 'App\\Models\\Customer',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => NULL,
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => NULL,
+         'traitData' => NULL,
+      )),
+      'a18d67b6819370633c880eecec45e950' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'orderstatus' => 'App\\Enums\\OrderStatus',
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'customerfactory' => 'Database\\Factories\\CustomerFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+        ),
+         'className' => 'App\\Models\\Customer',
+         'functionName' => 'orders',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'App\\Models',
+           'uses' => 
+          array (
+            'orderstatus' => 'App\\Enums\\OrderStatus',
+            'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+            'customerfactory' => 'Database\\Factories\\CustomerFactory',
+            'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+            'model' => 'Illuminate\\Database\\Eloquent\\Model',
+            'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+          ),
+           'className' => 'App\\Models\\Customer',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => NULL,
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => NULL,
+         'traitData' => NULL,
+      )),
+      '03024f430339102ca8d83bd8d34cf858' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'orderstatus' => 'App\\Enums\\OrderStatus',
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'customerfactory' => 'Database\\Factories\\CustomerFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+        ),
+         'className' => 'App\\Models\\Customer',
+         'functionName' => 'lifetimeValuePaisa',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'App\\Models',
+           'uses' => 
+          array (
+            'orderstatus' => 'App\\Enums\\OrderStatus',
+            'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+            'customerfactory' => 'Database\\Factories\\CustomerFactory',
+            'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+            'model' => 'Illuminate\\Database\\Eloquent\\Model',
+            'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+          ),
+           'className' => 'App\\Models\\Customer',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => NULL,
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => NULL,
+         'traitData' => NULL,
+      )),
+      '7eb3a7ad10b7a746efb3837ab0444e8a' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'orderstatus' => 'App\\Enums\\OrderStatus',
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'customerfactory' => 'Database\\Factories\\CustomerFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+        ),
+         'className' => 'App\\Models\\Customer',
+         'functionName' => 'returnRate',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'App\\Models',
+           'uses' => 
+          array (
+            'orderstatus' => 'App\\Enums\\OrderStatus',
+            'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+            'customerfactory' => 'Database\\Factories\\CustomerFactory',
+            'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+            'model' => 'Illuminate\\Database\\Eloquent\\Model',
+            'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
           ),
            'className' => 'App\\Models\\Customer',
            'functionName' => NULL,
@@ -477,10 +648,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Models',
          'uses' => 
         array (
+          'orderstatus' => 'App\\Enums\\OrderStatus',
           'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
           'customerfactory' => 'Database\\Factories\\CustomerFactory',
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
         ),
          'className' => 'App\\Models\\Customer',
          'functionName' => 'fullAddress',
@@ -492,10 +665,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
            'namespace' => 'App\\Models',
            'uses' => 
           array (
+            'orderstatus' => 'App\\Enums\\OrderStatus',
             'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
             'customerfactory' => 'Database\\Factories\\CustomerFactory',
             'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
             'model' => 'Illuminate\\Database\\Eloquent\\Model',
+            'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
           ),
            'className' => 'App\\Models\\Customer',
            'functionName' => NULL,
@@ -526,7 +701,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php' => '2ae8c27f02e3ea09f2c39b4aeb97ac216104ca2a6e4659ec2475635e8d724647',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php' => 'd486db8090cca101484969925b59b4d6eb04da30814b7480da61b03555cbad0c',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Concerns/BelongsToTenant.php' => '1d8048002c2a5eda30eca550a0aadd4c6d15304fe3deb41523e094157056479a',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/vendor/composer/../laravel/framework/src/Illuminate/Database/Eloquent/Factories/HasFactory.php' => 'b6cb2b164e90168e80963a5549541f5f3188a3ec8cfd368bf3611bd94fbd46a7',
     ),

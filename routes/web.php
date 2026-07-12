@@ -12,6 +12,8 @@ use App\Http\Controllers\Inventory\WarehouseController;
 use App\Http\Controllers\Members\AcceptInvitationController;
 use App\Http\Controllers\Members\InvitationController;
 use App\Http\Controllers\Members\MemberController;
+use App\Http\Controllers\Orders\OrderController;
+use App\Http\Controllers\Orders\OrderDocumentController;
 use App\Http\Controllers\Products\CategoryController;
 use App\Http\Controllers\Products\ProductController;
 use App\Http\Controllers\ProfileController;
@@ -52,6 +54,15 @@ Route::middleware('auth')->group(function () {
 
     Route::get('/warehouses', [WarehouseController::class, 'index'])->name('warehouses.index');
     Route::post('/warehouses', [WarehouseController::class, 'store'])->name('warehouses.store');
+
+    Route::get('/orders', [OrderController::class, 'index'])->name('orders.index');
+    Route::get('/orders/create', [OrderController::class, 'create'])->name('orders.create');
+    Route::post('/orders', [OrderController::class, 'store'])->name('orders.store');
+    Route::get('/orders/{order}', [OrderController::class, 'show'])->name('orders.show');
+    Route::post('/orders/{order}/transition', [OrderController::class, 'transition'])->name('orders.transition');
+    Route::patch('/orders/{order}/assign', [OrderController::class, 'assign'])->name('orders.assign');
+    Route::get('/orders/{order}/invoice', [OrderDocumentController::class, 'invoice'])->name('orders.invoice');
+    Route::get('/orders/{order}/packing-slip', [OrderDocumentController::class, 'packingSlip'])->name('orders.packing-slip');
 
     Route::get('/customers', [CustomerController::class, 'index'])->name('customers.index');
     Route::get('/customers/create', [CustomerController::class, 'create'])->name('customers.create');

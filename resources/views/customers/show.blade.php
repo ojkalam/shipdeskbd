@@ -51,6 +51,54 @@
                 @endif
             </div>
 
+            <div class="grid grid-cols-3 gap-6">
+                <div class="bg-white shadow-sm sm:rounded-lg p-6 text-center">
+                    <p class="text-sm text-gray-500">{{ __('Orders') }}</p>
+                    <p class="text-2xl font-bold">{{ $orderCount }}</p>
+                </div>
+                <div class="bg-white shadow-sm sm:rounded-lg p-6 text-center">
+                    <p class="text-sm text-gray-500">{{ __('Lifetime value') }}</p>
+                    <p class="text-2xl font-bold">৳{{ number_format($customer->lifetimeValuePaisa() / 100) }}</p>
+                </div>
+                <div class="bg-white shadow-sm sm:rounded-lg p-6 text-center">
+                    <p class="text-sm text-gray-500">{{ __('Return rate') }}</p>
+                    <p class="text-2xl font-bold">
+                        {{ $customer->returnRate() !== null ? number_format($customer->returnRate() * 100, 1).'%' : '—' }}
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-sm sm:rounded-lg p-6">
+                <h3 class="text-lg font-medium text-gray-900 mb-4">{{ __('Order history') }}</h3>
+                @if ($orders->isEmpty())
+                    <p class="text-sm text-gray-500">{{ __('No orders yet.') }}</p>
+                @else
+                    <table class="min-w-full divide-y divide-gray-200 text-sm">
+                        <thead>
+                            <tr class="text-left text-xs font-medium text-gray-500 uppercase">
+                                <th class="py-2">{{ __('Order #') }}</th>
+                                <th class="py-2 text-right">{{ __('Total') }}</th>
+                                <th class="py-2">{{ __('Status') }}</th>
+                                <th class="py-2">{{ __('Date') }}</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-200">
+                            @foreach ($orders as $order)
+                                <tr>
+                                    <td class="py-2">
+                                        <a href="{{ route('orders.show', $order) }}" class="text-indigo-600 hover:underline font-mono text-xs">{{ $order->order_number }}</a>
+                                    </td>
+                                    <td class="py-2 text-right">৳{{ number_format($order->total_paisa / 100, 2) }}</td>
+                                    <td class="py-2"><x-order-status :status="$order->status" /></td>
+                                    <td class="py-2">{{ $order->created_at->format('d M Y') }}</td>
+                                </tr>
+                            @endforeach
+                        </tbody>
+                    </table>
+                    <div class="mt-4">{{ $orders->links() }}</div>
+                @endif
+            </div>
+
             @can('merge', $customer)
                 <div class="bg-white shadow-sm sm:rounded-lg p-6">
                     <h3 class="text-lg font-medium text-gray-900 mb-2">{{ __('Merge a duplicate into this customer') }}</h3>

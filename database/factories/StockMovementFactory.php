@@ -19,9 +19,9 @@ class StockMovementFactory extends Factory
     public function definition(): array
     {
         return [
+            'warehouse_id' => Warehouse::factory(),
             'tenant_id' => fn (array $attributes) => Warehouse::withoutGlobalScopes()
                 ->findOrFail($attributes['warehouse_id'])->tenant_id,
-            'warehouse_id' => Warehouse::factory(),
             'product_variant_id' => ProductVariant::factory(),
             'type' => StockMovementType::Adjustment,
             'quantity' => fake()->numberBetween(1, 20),

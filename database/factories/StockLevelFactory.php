@@ -18,9 +18,9 @@ class StockLevelFactory extends Factory
     public function definition(): array
     {
         return [
+            'warehouse_id' => Warehouse::factory(),
             'tenant_id' => fn (array $attributes) => Warehouse::withoutGlobalScopes()
                 ->findOrFail($attributes['warehouse_id'])->tenant_id,
-            'warehouse_id' => Warehouse::factory(),
             'product_variant_id' => ProductVariant::factory(),
             'quantity' => 0,
         ];

@@ -65,8 +65,12 @@ class CustomerController extends Controller
     {
         Gate::authorize('view', $customer);
 
+        $orders = $customer->orders()->latest()->paginate(10);
+
         return view('customers.show', [
             'customer' => $customer,
+            'orders' => $orders,
+            'orderCount' => $customer->orders()->count(),
             'duplicateCandidates' => Customer::query()
                 ->whereKeyNot($customer->id)
                 ->where('name', 'ilike', $customer->name)

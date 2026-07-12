@@ -67,6 +67,6 @@ class MergeCustomers
      */
     protected function customerOwnedTables(): array
     {
-        return [];
+        return ['orders'];
     }
 }

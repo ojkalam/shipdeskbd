@@ -18,9 +18,9 @@ class ProductVariantFactory extends Factory
     public function definition(): array
     {
         return [
+            'product_id' => Product::factory(),
             'tenant_id' => fn (array $attributes) => Product::withoutGlobalScopes()
                 ->findOrFail($attributes['product_id'])->tenant_id,
-            'product_id' => Product::factory(),
             'sku' => 'SKU-'.Str::upper(Str::random(8)),
             'name' => null,
             'cost_price_paisa' => fake()->numberBetween(100, 5000) * 100,

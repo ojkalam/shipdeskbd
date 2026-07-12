@@ -1,17 +1,26 @@
 # PROGRESS
 
-## Current milestone: M5 — Orders Core
+## Current milestone: M6 — Courier Aggregation Layer
 
-- [ ] M5.1 `orders`, `order_items`; status state machine; channel enum; payment_method + cod_amount
-- [ ] M5.2 Manual order creation UI (customer by phone, line items, charges, stock reserved on approval)
-- [ ] M5.3 Order list filters: status, channel, assignee, delivery partner, date range, customer tag
-- [ ] M5.4 Team assignment + "my orders" + activity log on order mutations
-- [ ] M5.5 Invoice + packing-slip PDF, order timeline UI
-- [ ] M5.6 Status transitions adjust stock correctly (cancel/return restore)
-- [ ] M5.7 Tests: state machine guards, stock side-effects, filters, policies
-- [ ] M5.x Carried from M4.3: order history / lifetime value / return rate on customer profile
+- [ ] M6.1 `courier_accounts` (encrypted creds), `shipments`; CourierAdapter contract + CourierManager
+- [ ] M6.2 Steadfast adapter (portal.packzy.com/api/v1)
+- [ ] M6.3 Pathao adapter (OAuth, city→zone→area cache, create order, details)
+- [ ] M6.4 RedX adapter (bearer token, parcel create/info, areas, pickup stores)
+- [ ] M6.5 Dispatch flow UI: courier account → area mapping → queued shipment job → label PDF w/ barcode
+- [ ] M6.6 Status sync: PollShipmentStatus scheduled job + normalization + auto order delivered/returned
+- [ ] M6.7 Bulk dispatch with per-row result report
+- [ ] M6.8 Tests: adapters faked, area mapping, idempotent status ingestion, retry behavior
 
 ### Done
+
+- [x] M5.1 orders/order_items, OrderStatus state machine, channel + payment enums
+- [x] M5.2 Manual order creation (customer by phone, items, charges; stock reserved on approval)
+- [x] M5.3 Filters: status/channel/assignee/date-range/customer-tag/search (delivery partner filter lands with M6)
+- [x] M5.4 Assignment + "my orders" + spatie/laravel-activitylog timeline
+- [x] M5.5 dompdf invoice + packing slip; timeline UI
+- [x] M5.6 Approve reserves stock, cancel/return restore (chosen warehouse)
+- [x] M5.7 State machine, stock side-effect, filter, policy (staff vs admin), PDF tests
+- [x] M4.3 carryover: customer profile order history + LTV + return rate
 
 - [x] M4.1 customers with BD phone rule (normalization), address, tags, notes
 - [x] M4.2 FindOrCreateCustomer dedupe-by-phone + MergeCustomers tool

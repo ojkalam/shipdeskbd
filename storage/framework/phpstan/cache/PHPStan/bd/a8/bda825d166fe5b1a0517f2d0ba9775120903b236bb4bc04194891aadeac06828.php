@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\Customer
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-2ae8c27f02e3ea09f2c39b4aeb97ac216104ca2a6e4659ec2475635e8d724647',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-d486db8090cca101484969925b59b4d6eb04da30814b7480da61b03555cbad0c',
    'data' => 
   array (
     'locatedSource' => 
@@ -29,8 +29,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 14,
-    'endLine' => 55,
+    'startLine' => 16,
+    'endLine' => 93,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Database\\Eloquent\\Model',
@@ -59,20 +59,20 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '[\'tenant_id\', \'name\', \'phone\', \'email\', \'address_line\', \'city\', \'zone\', \'area\', \'courier_area_map\', \'tags\', \'notes\']',
           'attributes' => 
           array (
-            'startLine' => 21,
-            'endLine' => 33,
-            'startTokenPos' => 57,
-            'startFilePos' => 463,
-            'endTokenPos' => 92,
-            'endFilePos' => 673,
+            'startLine' => 23,
+            'endLine' => 35,
+            'startTokenPos' => 67,
+            'startFilePos' => 542,
+            'endTokenPos' => 102,
+            'endFilePos' => 752,
           ),
         ),
         'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 21,
-        'endLine' => 33,
+        'startLine' => 23,
+        'endLine' => 35,
         'startColumn' => 5,
         'endColumn' => 6,
         'isPromoted' => false,
@@ -107,8 +107,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return array<string, string>
  */',
-        'startLine' => 38,
-        'endLine' => 44,
+        'startLine' => 40,
+        'endLine' => 46,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -116,6 +116,136 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'isGenerator' => false,
         'isVariadic' => false,
         'modifiers' => 2,
+        'namespace' => 'App\\Models',
+        'declaringClassName' => 'App\\Models\\Customer',
+        'implementingClassName' => 'App\\Models\\Customer',
+        'currentClassName' => 'App\\Models\\Customer',
+        'aliasName' => NULL,
+      ),
+      'orders' => 
+      array (
+        'name' => 'orders',
+        'parameters' => 
+        array (
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+            'isIdentifier' => false,
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => '/**
+ * @return HasMany<Order, $this>
+ */',
+        'startLine' => 51,
+        'endLine' => 54,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'App\\Models',
+        'declaringClassName' => 'App\\Models\\Customer',
+        'implementingClassName' => 'App\\Models\\Customer',
+        'currentClassName' => 'App\\Models\\Customer',
+        'aliasName' => NULL,
+      ),
+      'lifetimeValuePaisa' => 
+      array (
+        'name' => 'lifetimeValuePaisa',
+        'parameters' => 
+        array (
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'int',
+            'isIdentifier' => true,
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => '/**
+ * Lifetime value: total of delivered orders, in paisa.
+ */',
+        'startLine' => 59,
+        'endLine' => 64,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'App\\Models',
+        'declaringClassName' => 'App\\Models\\Customer',
+        'implementingClassName' => 'App\\Models\\Customer',
+        'currentClassName' => 'App\\Models\\Customer',
+        'aliasName' => NULL,
+      ),
+      'returnRate' => 
+      array (
+        'name' => 'returnRate',
+        'parameters' => 
+        array (
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionUnionType',
+          'data' => 
+          array (
+            'types' => 
+            array (
+              0 => 
+              array (
+                'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+                'data' => 
+                array (
+                  'name' => 'float',
+                  'isIdentifier' => true,
+                ),
+              ),
+              1 => 
+              array (
+                'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+                'data' => 
+                array (
+                  'name' => 'null',
+                  'isIdentifier' => true,
+                ),
+              ),
+            ),
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => '/**
+ * Returned orders as a fraction of completed (delivered + returned) orders.
+ */',
+        'startLine' => 69,
+        'endLine' => 82,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
         'namespace' => 'App\\Models',
         'declaringClassName' => 'App\\Models\\Customer',
         'implementingClassName' => 'App\\Models\\Customer',
@@ -142,8 +272,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 46,
-        'endLine' => 54,
+        'startLine' => 84,
+        'endLine' => 92,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

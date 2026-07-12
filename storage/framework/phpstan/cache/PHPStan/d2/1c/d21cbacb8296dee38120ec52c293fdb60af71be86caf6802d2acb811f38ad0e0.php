@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => '53a4c2c15b936d1cd4849c9fc469352a6008054a541eda6ea542633e2548dcd0',
+      0 => '73ae95bfde783a8e701d313393e556b5a64d5d14d5885922fcfd7da26a523e20',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -848,7 +848,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php' => 
     array (
-      0 => '656ae5bd4833894f6996f44d6c9bfd09bf1441de776def38a011db7e9ec25a95',
+      0 => '9463134b3b768112cd78694c53da3db987ff1f08c8a50a9f21bf5f6d51603302',
       1 => 
       array (
         0 => 'app\\providers\\billingserviceprovider',
@@ -1567,7 +1567,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/MergeCustomers.php' => 
     array (
-      0 => '3eb86b9b1949c16d3970d3eb205ed464016ee48fd21a90c7984b584c1093f484',
+      0 => '7e2b0299b79897d8c1121a19d5fc50a39fd9141daa94609dd5e6e7a6ede95789',
       1 => 
       array (
         0 => 'app\\actions\\customers\\mergecustomers',
@@ -1584,7 +1584,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php' => 
     array (
-      0 => 'eb2f939fe37890667781746c0d8bf26ac4d0b2d15abbb522532acde017931349',
+      0 => '1ee8a5645d7fbe34f004e607ce943cc55c4317301db52ab46a57222c628a097c',
       1 => 
       array (
         0 => 'app\\http\\controllers\\customers\\customercontroller',
@@ -1653,7 +1653,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php' => 
     array (
-      0 => '2ae8c27f02e3ea09f2c39b4aeb97ac216104ca2a6e4659ec2475635e8d724647',
+      0 => 'd486db8090cca101484969925b59b4d6eb04da30814b7480da61b03555cbad0c',
       1 => 
       array (
         0 => 'app\\models\\customer',
@@ -1661,7 +1661,10 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       2 => 
       array (
         0 => 'app\\models\\casts',
-        1 => 'app\\models\\fulladdress',
+        1 => 'app\\models\\orders',
+        2 => 'app\\models\\lifetimevaluepaisa',
+        3 => 'app\\models\\returnrate',
+        4 => 'app\\models\\fulladdress',
       ),
       3 => 
       array (
@@ -1697,6 +1700,230 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
         0 => 'app\\rules\\validate',
         1 => 'app\\rules\\normalize',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php' => 
+    array (
+      0 => 'a02cf862321e12d7e502a439109dd60b7426239b2ebf33b27481c38c7b24dd11',
+      1 => 
+      array (
+        0 => 'app\\actions\\orders\\createorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\orders\\__construct',
+        1 => 'app\\actions\\orders\\handle',
+        2 => 'app\\actions\\orders\\uniqueordernumber',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php' => 
+    array (
+      0 => '78aed51e41d9f43435266ab8438433112929f821126a04cfe52afbbda64ee471',
+      1 => 
+      array (
+        0 => 'app\\actions\\orders\\transitionorderstatus',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\orders\\__construct',
+        1 => 'app\\actions\\orders\\handle',
+        2 => 'app\\actions\\orders\\movestock',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/OrderChannel.php' => 
+    array (
+      0 => '787c7f57304ebdb79f2937b2cfb934e31b5346350a43462ba3543d46c1b0e4b3',
+      1 => 
+      array (
+        0 => 'app\\enums\\orderchannel',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/OrderStatus.php' => 
+    array (
+      0 => '5012fb9ec6528c75bce73e1d459d841f75deede5599bd3edd7ac32b2b19fd56b',
+      1 => 
+      array (
+        0 => 'app\\enums\\orderstatus',
+      ),
+      2 => 
+      array (
+        0 => 'app\\enums\\allowedtransitions',
+        1 => 'app\\enums\\cantransitionto',
+        2 => 'app\\enums\\stockiscommitted',
+        3 => 'app\\enums\\isterminal',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/PaymentMethod.php' => 
+    array (
+      0 => '7fa0308aab9e203c2c45904d30e8da82a6133fddf99f403ed135df12c5498d3c',
+      1 => 
+      array (
+        0 => 'app\\enums\\paymentmethod',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php' => 
+    array (
+      0 => '79cab20bfac1cb0a46e60a40bec47a278df73243aa7902588c0249b7baf98ff9',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\orders\\ordercontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\orders\\index',
+        1 => 'app\\http\\controllers\\orders\\create',
+        2 => 'app\\http\\controllers\\orders\\store',
+        3 => 'app\\http\\controllers\\orders\\show',
+        4 => 'app\\http\\controllers\\orders\\transition',
+        5 => 'app\\http\\controllers\\orders\\assign',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php' => 
+    array (
+      0 => 'd83dec12cf81cb7a6f66c3351893a6d5cf3aec63bdb523af5fac5539e8a1b49c',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\orders\\orderdocumentcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\orders\\invoice',
+        1 => 'app\\http\\controllers\\orders\\packingslip',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php' => 
+    array (
+      0 => 'e8222da89ece63912368eb6abbc48c9c2fc700f46313371a3484c64d473da95a',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\orders\\storeorderrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\orders\\authorize',
+        1 => 'app\\http\\requests\\orders\\prepareforvalidation',
+        2 => 'app\\http\\requests\\orders\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php' => 
+    array (
+      0 => '499f7d1e783a4ba74ce06b46a0b22e2378df038ebe44aec82876750ef0b5e3c7',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\orders\\transitionorderrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\orders\\authorize',
+        1 => 'app\\http\\requests\\orders\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php' => 
+    array (
+      0 => '676628a6baeb721adc07c31833d06d4ec0b9c48f06366e07fd96c13789040569',
+      1 => 
+      array (
+        0 => 'app\\models\\order',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\getactivitylogoptions',
+        2 => 'app\\models\\customer',
+        3 => 'app\\models\\warehouse',
+        4 => 'app\\models\\assignee',
+        5 => 'app\\models\\items',
+        6 => 'app\\models\\shippingaddress',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php' => 
+    array (
+      0 => 'c920ab857cf0d854f7dfd7c10da70643debacbbce5eb1f3b8449beec1695dd6c',
+      1 => 
+      array (
+        0 => 'app\\models\\orderitem',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\order',
+        2 => 'app\\models\\variant',
+        3 => 'app\\models\\linetotalpaisa',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php' => 
+    array (
+      0 => '2e4b1e370009c045ba97debd6df8e3b69dac228a9db914e59db496842cc070c6',
+      1 => 
+      array (
+        0 => 'app\\policies\\orderpolicy',
+      ),
+      2 => 
+      array (
+        0 => 'app\\policies\\viewany',
+        1 => 'app\\policies\\view',
+        2 => 'app\\policies\\create',
+        3 => 'app\\policies\\update',
+        4 => 'app\\policies\\transition',
+        5 => 'app\\policies\\assign',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Orders/InvalidOrderTransitionException.php' => 
+    array (
+      0 => '4d96241823222aaf1d4580239a1b482ba4151c9418f12bdbb09cc46b4a066bfe',
+      1 => 
+      array (
+        0 => 'app\\services\\orders\\invalidordertransitionexception',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\orders\\__construct',
+        1 => 'app\\services\\orders\\render',
       ),
       3 => 
       array (
