@@ -14,7 +14,11 @@
 
     <div class="py-12">
         <div class="max-w-6xl mx-auto sm:px-6 lg:px-8 space-y-6">
-            @if (session('status') === 'order-created')
+            @if (session('status') === 'shipment-queued')
+                <div class="p-4 bg-blue-100 text-blue-800 rounded-md">{{ __('Shipment queued — the consignment is being booked with the courier.') }}</div>
+            @elseif (session('status') === 'shipment-synced')
+                <div class="p-4 bg-green-100 text-green-800 rounded-md">{{ __('Shipment status refreshed from the courier.') }}</div>
+            @elseif (session('status') === 'order-created')
                 <div class="p-4 bg-green-100 text-green-800 rounded-md">{{ __('Order created.') }}</div>
             @elseif (session('status') === 'order-transitioned')
                 <div class="p-4 bg-green-100 text-green-800 rounded-md">{{ __('Order status updated.') }}</div>
@@ -26,6 +30,9 @@
             @endif
             @if ($errors->has('stock'))
                 <div class="p-4 bg-red-100 text-red-800 rounded-md">{{ $errors->first('stock') }}</div>
+            @endif
+            @if ($errors->has('dispatch'))
+                <div class="p-4 bg-red-100 text-red-800 rounded-md">{{ $errors->first('dispatch') }}</div>
             @endif
 
             <div class="grid gap-6 lg:grid-cols-3">
@@ -63,6 +70,76 @@
                                 @endif
                             </tfoot>
                         </table>
+                    </div>
+
+                    <div class="bg-white shadow-sm sm:rounded-lg p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-lg font-medium text-gray-900">{{ __('Shipments') }}</h3>
+                            @if (in_array($order->status, [\App\Enums\OrderStatus::Approved, \App\Enums\OrderStatus::Packed], true))
+                                @can('create', \App\Models\Shipment::class)
+                                    <a href="{{ route('orders.dispatch.create', $order) }}" class="px-3 py-2 bg-indigo-600 text-white text-sm rounded-md hover:bg-indigo-500">
+                                        {{ __('Dispatch to Courier') }}
+                                    </a>
+                                @endcan
+                            @endif
+                        </div>
+                        @if ($order->shipments->isEmpty())
+                            <p class="text-sm text-gray-500">{{ __('Not dispatched yet.') }}</p>
+                        @else
+                            <table class="min-w-full divide-y divide-gray-200 text-sm">
+                                <thead>
+                                    <tr class="text-left text-xs font-medium text-gray-500 uppercase">
+                                        <th class="py-2">{{ __('Courier') }}</th>
+                                        <th class="py-2">{{ __('Tracking') }}</th>
+                                        <th class="py-2">{{ __('Status') }}</th>
+                                        <th class="py-2 text-right">{{ __('Fee') }}</th>
+                                        <th class="py-2"></th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-gray-200">
+                                    @foreach ($order->shipments as $shipment)
+                                        <tr>
+                                            <td class="py-3">{{ ucfirst($shipment->courier) }}</td>
+                                            <td class="py-3 font-mono text-xs">{{ $shipment->tracking_id ?? '—' }}</td>
+                                            <td class="py-3">
+                                                <span @class([
+                                                    'px-2 py-1 text-xs rounded-full',
+                                                    'bg-yellow-100 text-yellow-800' => $shipment->status === \App\Enums\ShipmentStatus::Pending,
+                                                    'bg-blue-100 text-blue-800' => $shipment->status === \App\Enums\ShipmentStatus::Booked,
+                                                    'bg-indigo-100 text-indigo-800' => $shipment->status === \App\Enums\ShipmentStatus::InTransit,
+                                                    'bg-green-100 text-green-800' => $shipment->status === \App\Enums\ShipmentStatus::Delivered,
+                                                    'bg-orange-100 text-orange-800' => $shipment->status === \App\Enums\ShipmentStatus::Returned,
+                                                    'bg-red-100 text-red-800' => $shipment->status === \App\Enums\ShipmentStatus::Failed,
+                                                    'bg-gray-200 text-gray-600' => $shipment->status === \App\Enums\ShipmentStatus::Cancelled,
+                                                ])>{{ ucfirst(str_replace('_', ' ', $shipment->status->value)) }}</span>
+                                                @if ($shipment->error_message)
+                                                    <p class="text-xs text-red-600 mt-1">{{ $shipment->error_message }}</p>
+                                                @endif
+                                            </td>
+                                            <td class="py-3 text-right">{{ $shipment->delivery_fee_paisa !== null ? '৳'.number_format($shipment->delivery_fee_paisa / 100, 2) : '—' }}</td>
+                                            <td class="py-3 text-right space-x-2 whitespace-nowrap">
+                                                @if ($shipment->tracking_id)
+                                                    <a href="{{ route('shipments.label', $shipment) }}" class="text-indigo-600 hover:underline text-xs">{{ __('Label') }}</a>
+                                                @endif
+                                                @can('sync', $shipment)
+                                                    @if ($shipment->status->isTrackable())
+                                                        <form method="POST" action="{{ route('shipments.sync', $shipment) }}" class="inline">
+                                                            @csrf
+                                                            <button type="submit" class="text-indigo-600 hover:underline text-xs">{{ __('Sync') }}</button>
+                                                        </form>
+                                                    @elseif ($shipment->status === \App\Enums\ShipmentStatus::Failed)
+                                                        <form method="POST" action="{{ route('shipments.retry', $shipment) }}" class="inline">
+                                                            @csrf
+                                                            <button type="submit" class="text-indigo-600 hover:underline text-xs">{{ __('Retry') }}</button>
+                                                        </form>
+                                                    @endif
+                                                @endcan
+                                            </td>
+                                        </tr>
+                                    @endforeach
+                                </tbody>
+                            </table>
+                        @endif
                     </div>
 
                     <div class="bg-white shadow-sm sm:rounded-lg p-6">

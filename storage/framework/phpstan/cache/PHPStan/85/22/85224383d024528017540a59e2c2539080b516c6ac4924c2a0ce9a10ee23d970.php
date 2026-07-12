@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\Order
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-676628a6baeb721adc07c31833d06d4ec0b9c48f06366e07fd96c13789040569',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-d4177fb70e25b6313ef26855935a754543c0b5d3f40066e97f5cfa20f1c5c2a9',
    'data' => 
   array (
     'locatedSource' => 
@@ -37,7 +37,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 29,
-    'endLine' => 132,
+    'endLine' => 140,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Database\\Eloquent\\Model',
@@ -313,6 +313,43 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'currentClassName' => 'App\\Models\\Order',
         'aliasName' => NULL,
       ),
+      'shipments' => 
+      array (
+        'name' => 'shipments',
+        'parameters' => 
+        array (
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+            'isIdentifier' => false,
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => '/**
+ * @return HasMany<Shipment, $this>
+ */',
+        'startLine' => 126,
+        'endLine' => 129,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'App\\Models',
+        'declaringClassName' => 'App\\Models\\Order',
+        'implementingClassName' => 'App\\Models\\Order',
+        'currentClassName' => 'App\\Models\\Order',
+        'aliasName' => NULL,
+      ),
       'shippingAddress' => 
       array (
         'name' => 'shippingAddress',
@@ -333,8 +370,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 123,
-        'endLine' => 131,
+        'startLine' => 131,
+        'endLine' => 139,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

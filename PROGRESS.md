@@ -1,17 +1,23 @@
 # PROGRESS
 
-## Current milestone: M6 — Courier Aggregation Layer
+## Current milestone: M7 — Store Connectors (WooCommerce, Shopify)
 
-- [ ] M6.1 `courier_accounts` (encrypted creds), `shipments`; CourierAdapter contract + CourierManager
-- [ ] M6.2 Steadfast adapter (portal.packzy.com/api/v1)
-- [ ] M6.3 Pathao adapter (OAuth, city→zone→area cache, create order, details)
-- [ ] M6.4 RedX adapter (bearer token, parcel create/info, areas, pickup stores)
-- [ ] M6.5 Dispatch flow UI: courier account → area mapping → queued shipment job → label PDF w/ barcode
-- [ ] M6.6 Status sync: PollShipmentStatus scheduled job + normalization + auto order delivered/returned
-- [ ] M6.7 Bulk dispatch with per-row result report
-- [ ] M6.8 Tests: adapters faked, area mapping, idempotent status ingestion, retry behavior
+- [ ] M7.1 `channel_connections` (encrypted creds, webhook secrets, sync state)
+- [ ] M7.2 WooCommerce: connect, register webhooks, idempotent order ingestion, stock push
+- [ ] M7.3 Shopify: custom-app token, webhooks, idempotent ingestion, inventory push
+- [ ] M7.4 Sync dashboard: health, last sync, error log, manual re-sync
+- [ ] M7.5 Tests: signature verification, idempotent replay, mapping edge cases
 
 ### Done
+
+- [x] M6.1 courier_accounts (encrypted:array creds) + shipments + CourierAdapter/CourierManager
+- [x] M6.2 Steadfast adapter (create_order, status_by_cid, status map)
+- [x] M6.3 Pathao adapter (token grant cached, area hierarchy cache, orders, info)
+- [x] M6.4 RedX adapter (parcel, parcel/info, areas)
+- [x] M6.5 Dispatch UI (cascading area selects), queued CreateConsignment (retry/backoff), label PDF w/ Code128
+- [x] M6.6 Hourly poll scheduler + ApplyShipmentStatus normalization → auto delivered/returned (+stock restore); secret-verified webhooks
+- [x] M6.7 Bulk dispatch using cached customer area maps w/ per-row report
+- [x] M6.8 38 courier tests: adapters faked, idempotent ingestion, retry, isolation
 
 - [x] M5.1 orders/order_items, OrderStatus state machine, channel + payment enums
 - [x] M5.2 Manual order creation (customer by phone, items, charges; stock reserved on approval)

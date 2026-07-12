@@ -20,7 +20,7 @@ return [
   ),
   'composerLocks' => 
   array (
-    '/Users/kalam/Allprojects/toloapps/shipdeskbd/composer.lock' => '35dbeac5fe9c294de832e030b53e7d4fc3fb2cc0b14d664c3536b3a2f3f27c16',
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/composer.lock' => '6fa856822e102b9bc3ba8a58f47393a9f67767b272f228d87c16360a762ae95b',
   ),
   'composerInstalled' => 
   array (
@@ -1259,6 +1259,18 @@ return [
           array (
           ),
           'dev_requirement' => true,
+        ),
+        'picqer/php-barcode-generator' => 
+        array (
+          'pretty_version' => 'v3.2.4',
+          'version' => '3.2.4.0',
+          'reference' => '16a5cfb74eb8b7a0aa2e60427d98599aa8259380',
+          'type' => 'library',
+          'install_path' => '/Users/kalam/Allprojects/toloapps/shipdeskbd/vendor/composer/../picqer/php-barcode-generator',
+          'aliases' => 
+          array (
+          ),
+          'dev_requirement' => false,
         ),
         'predis/predis' => 
         array (
@@ -2511,6 +2523,43 @@ return [
       ),
     ),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Actions\\Shipments\\ApplyShipmentStatus',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Actions\\Shipments\\ApplyShipmentStatus',
+        1 => 'pathTo',
+        2 => 'App\\Actions\\Shipments\\ApplyShipmentStatus',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Jobs\\CreateConsignment',
+        1 => 'dispatch',
+        2 => 77,
+      ),
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
@@ -2586,6 +2635,30 @@ return [
         3 => 
         array (
           0 => 'm' . "\0" . 'app\\enums\\orderstatus' . "\0" . 'allowedtransitions',
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/ShipmentStatus.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Enums\\ShipmentStatus',
+        1 => 'isFinal',
+        2 => 'App\\Enums\\ShipmentStatus',
+        3 => 
+        array (
+        ),
+      ),
+      1 => 
+      array (
+        0 => 'App\\Enums\\ShipmentStatus',
+        1 => 'isTrackable',
+        2 => 'App\\Enums\\ShipmentStatus',
+        3 => 
+        array (
         ),
       ),
     ),
@@ -2764,6 +2837,46 @@ return [
         1 => 
         array (
         ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php' => 
+  array (
+    'Larastan\\Larastan\\Collectors\\UsedViewFunctionCollector' => 
+    array (
+      0 => 'couriers.index',
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 19,
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Builder',
+        1 => 'create',
+        2 => 43,
+      ),
+      2 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 54,
+      ),
+      3 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 63,
+      ),
+      4 => 
+      array (
+        0 => 'App\\Jobs\\SyncCourierAreas',
+        1 => 'dispatch',
+        2 => 65,
       ),
     ),
   ),
@@ -2979,25 +3092,25 @@ return [
       array (
         0 => 'Illuminate\\Support\\Facades\\Gate',
         1 => 'authorize',
-        2 => 26,
+        2 => 27,
       ),
       1 => 
       array (
         0 => 'Illuminate\\Support\\Facades\\Gate',
         1 => 'authorize',
-        2 => 59,
+        2 => 64,
       ),
       2 => 
       array (
         0 => 'Illuminate\\Support\\Facades\\Gate',
         1 => 'authorize',
-        2 => 95,
+        2 => 100,
       ),
       3 => 
       array (
         0 => 'Illuminate\\Support\\Facades\\Gate',
         1 => 'authorize',
-        2 => 125,
+        2 => 130,
       ),
     ),
   ),
@@ -3072,6 +3185,70 @@ return [
     'Larastan\\Larastan\\Collectors\\UsedViewFunctionCollector' => 
     array (
       0 => 'profile.edit',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 25,
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php' => 
+  array (
+    'Larastan\\Larastan\\Collectors\\UsedViewFunctionCollector' => 
+    array (
+      0 => 'shipments.dispatch',
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 27,
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 23,
+      ),
+      1 => 
+      array (
+        0 => 'App\\Jobs\\PollShipmentStatus',
+        1 => 'dispatchSync',
+        2 => 25,
+      ),
+      2 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 35,
+      ),
+      3 => 
+      array (
+        0 => 'App\\Jobs\\CreateConsignment',
+        1 => 'dispatch',
+        2 => 42,
+      ),
+      4 => 
+      array (
+        0 => 'Illuminate\\Support\\Facades\\Gate',
+        1 => 'authorize',
+        2 => 52,
+      ),
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php' => 
@@ -3198,6 +3375,90 @@ return [
         3 => 
         array (
         ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Jobs\\CreateConsignment',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Jobs\\CreateConsignment',
+        1 => 'backoff',
+        2 => 'App\\Jobs\\CreateConsignment',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Foundation\\Queue\\Queueable',
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Jobs\\PollShipmentStatus',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Jobs\\PollShipmentStatus',
+        1 => 'backoff',
+        2 => 'App\\Jobs\\PollShipmentStatus',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Foundation\\Queue\\Queueable',
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Jobs\\SyncCourierAreas',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Foundation\\Queue\\Queueable',
       ),
     ),
   ),
@@ -3376,6 +3637,162 @@ return [
       array (
         0 => 'App\\Models\\Concerns\\BelongsToTenant',
         1 => 11,
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php' => 
+  array (
+    'PHPStan\\Rules\\Comparison\\ConstantConditionInTraitCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeStaticMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'static::addGlobalScope(new \\App\\Models\\Scopes\\TenantScope()):15',
+        3 => NULL,
+      ),
+      1 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeStaticMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'static::creating(function (\\Illuminate\\Database\\Eloquent\\Model $model): void {
+    $context = app(\\App\\Support\\Tenancy\\TenantContext::class);
+    if ($model->getAttribute(\'tenant_id\') === null && $context->check()) {
+        $model->setAttribute(\'tenant_id\', $context->id());
+    }
+}):17',
+        3 => NULL,
+      ),
+      2 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeFunctionCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'app(\\App\\Support\\Tenancy\\TenantContext::class):18',
+        3 => NULL,
+      ),
+      3 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\IfConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null && $context->check():20',
+        3 => NULL,
+      ),
+      4 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\'):20',
+        3 => NULL,
+      ),
+      5 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\StrictComparisonOfDifferentTypesRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null:20',
+        3 => NULL,
+      ),
+      6 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->check():20',
+        3 => NULL,
+      ),
+      7 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null:20',
+        3 => NULL,
+      ),
+      8 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->check():20',
+        3 => NULL,
+      ),
+      9 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null && $context->check():20',
+        3 => NULL,
+      ),
+      10 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->setAttribute(\'tenant_id\', $context->id()):21',
+        3 => NULL,
+      ),
+      11 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->id():21',
+        3 => NULL,
+      ),
+      12 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$this->belongsTo(\\App\\Models\\Tenant::class):31',
+        3 => NULL,
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\CourierAccount',
+        1 => 'casts',
+        2 => 'App\\Models\\CourierAccount',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Model',
+        1 => 'addGlobalScope',
+        2 => 15,
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\Concerns\\BelongsToTenant',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierArea.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\CourierArea',
+        1 => 'casts',
+        2 => 'App\\Models\\CourierArea',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
       ),
     ),
   ),
@@ -4412,6 +4829,140 @@ return [
       ),
     ),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => 
+  array (
+    'PHPStan\\Rules\\Comparison\\ConstantConditionInTraitCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeStaticMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'static::addGlobalScope(new \\App\\Models\\Scopes\\TenantScope()):15',
+        3 => NULL,
+      ),
+      1 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeStaticMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'static::creating(function (\\Illuminate\\Database\\Eloquent\\Model $model): void {
+    $context = app(\\App\\Support\\Tenancy\\TenantContext::class);
+    if ($model->getAttribute(\'tenant_id\') === null && $context->check()) {
+        $model->setAttribute(\'tenant_id\', $context->id());
+    }
+}):17',
+        3 => NULL,
+      ),
+      2 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeFunctionCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => 'app(\\App\\Support\\Tenancy\\TenantContext::class):18',
+        3 => NULL,
+      ),
+      3 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\IfConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null && $context->check():20',
+        3 => NULL,
+      ),
+      4 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\'):20',
+        3 => NULL,
+      ),
+      5 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\StrictComparisonOfDifferentTypesRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null:20',
+        3 => NULL,
+      ),
+      6 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->check():20',
+        3 => NULL,
+      ),
+      7 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null:20',
+        3 => NULL,
+      ),
+      8 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->check():20',
+        3 => NULL,
+      ),
+      9 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\BooleanAndConstantConditionRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->getAttribute(\'tenant_id\') === null && $context->check():20',
+        3 => NULL,
+      ),
+      10 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$model->setAttribute(\'tenant_id\', $context->id()):21',
+        3 => NULL,
+      ),
+      11 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$context->id():21',
+        3 => NULL,
+      ),
+      12 => 
+      array (
+        0 => 'PHPStan\\Rules\\Comparison\\ImpossibleCheckTypeMethodCallRule',
+        1 => 'App\\Models\\Concerns\\BelongsToTenant',
+        2 => '$this->belongsTo(\\App\\Models\\Tenant::class):31',
+        3 => NULL,
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\Shipment',
+        1 => 'casts',
+        2 => 'App\\Models\\Shipment',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\PossiblyPureStaticCallCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Model',
+        1 => 'addGlobalScope',
+        2 => 15,
+      ),
+    ),
+    'PHPStan\\Rules\\Traits\\TraitUseCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Models\\Concerns\\BelongsToTenant',
+      ),
+      1 => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php' => 
   array (
     'PHPStan\\Rules\\Comparison\\ConstantConditionInTraitCollector' => 
@@ -5404,6 +5955,21 @@ return [
       ),
     ),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Policies\\CourierAccountPolicy',
+        1 => 'viewAny',
+        2 => 'App\\Policies\\CourierAccountPolicy',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
@@ -5500,6 +6066,21 @@ return [
       ),
     ),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Policies\\ShipmentPolicy',
+        1 => 'view',
+        2 => 'App\\Policies\\ShipmentPolicy',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php' => 
   array (
     'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
@@ -5575,6 +6156,295 @@ return [
         0 => 'App\\Services\\Billing\\UsageMeterService',
         1 => 'metrics',
         2 => 'App\\Services\\Billing\\UsageMeterService',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\CourierManager',
+        1 => 'available',
+        2 => 'App\\Services\\Couriers\\CourierManager',
+        3 => 
+        array (
+        ),
+      ),
+      1 => 
+      array (
+        0 => 'App\\Services\\Couriers\\CourierManager',
+        1 => 'credentialFields',
+        2 => 'App\\Services\\Couriers\\CourierManager',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierResponse.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\CourierResponse',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/DeliveryHistory.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\DeliveryHistory',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\DeliveryHistory',
+        1 => 'successRate',
+        2 => 'App\\Services\\Couriers\\DeliveryHistory',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\PathaoAdapter',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\PathaoAdapter',
+        1 => 'name',
+        2 => 'App\\Services\\Couriers\\PathaoAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      1 => 
+      array (
+        0 => 'App\\Services\\Couriers\\PathaoAdapter',
+        1 => 'requiresAreaMapping',
+        2 => 'App\\Services\\Couriers\\PathaoAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        0 => 'App\\Services\\Couriers\\PathaoAdapter',
+        1 => 'baseUrl',
+        2 => 'App\\Services\\Couriers\\PathaoAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        0 => 'App\\Services\\Couriers\\PathaoAdapter',
+        1 => 'cancelShipment',
+        2 => 'App\\Services\\Couriers\\PathaoAdapter',
+        3 => 
+        array (
+          0 => 'm' . "\0" . 'app\\services\\couriers\\courierresponse' . "\0" . 'failed',
+        ),
+      ),
+      4 => 
+      array (
+        0 => 'App\\Services\\Couriers\\PathaoAdapter',
+        1 => 'successRate',
+        2 => 'App\\Services\\Couriers\\PathaoAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        0 => 'App\\Services\\Couriers\\PathaoAdapter',
+        1 => 'normalizeStatus',
+        2 => 'App\\Services\\Couriers\\PathaoAdapter',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\RedxAdapter',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\RedxAdapter',
+        1 => 'name',
+        2 => 'App\\Services\\Couriers\\RedxAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      1 => 
+      array (
+        0 => 'App\\Services\\Couriers\\RedxAdapter',
+        1 => 'requiresAreaMapping',
+        2 => 'App\\Services\\Couriers\\RedxAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        0 => 'App\\Services\\Couriers\\RedxAdapter',
+        1 => 'baseUrl',
+        2 => 'App\\Services\\Couriers\\RedxAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        0 => 'App\\Services\\Couriers\\RedxAdapter',
+        1 => 'cancelShipment',
+        2 => 'App\\Services\\Couriers\\RedxAdapter',
+        3 => 
+        array (
+          0 => 'm' . "\0" . 'app\\services\\couriers\\courierresponse' . "\0" . 'failed',
+        ),
+      ),
+      4 => 
+      array (
+        0 => 'App\\Services\\Couriers\\RedxAdapter',
+        1 => 'successRate',
+        2 => 'App\\Services\\Couriers\\RedxAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        0 => 'App\\Services\\Couriers\\RedxAdapter',
+        1 => 'normalizeStatus',
+        2 => 'App\\Services\\Couriers\\RedxAdapter',
+        3 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/ShipmentStatusResult.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\ShipmentStatusResult',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php' => 
+  array (
+    'PHPStan\\Rules\\DeadCode\\ConstructorWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        1 => 
+        array (
+        ),
+      ),
+    ),
+    'PHPStan\\Rules\\DeadCode\\MethodWithoutImpurePointsCollector' => 
+    array (
+      0 => 
+      array (
+        0 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        1 => 'name',
+        2 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      1 => 
+      array (
+        0 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        1 => 'requiresAreaMapping',
+        2 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      2 => 
+      array (
+        0 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        1 => 'cancelShipment',
+        2 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        3 => 
+        array (
+          0 => 'm' . "\0" . 'app\\services\\couriers\\courierresponse' . "\0" . 'failed',
+        ),
+      ),
+      3 => 
+      array (
+        0 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        1 => 'coverageAreas',
+        2 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        3 => 
+        array (
+          0 => 'f' . "\0" . 'collect',
+        ),
+      ),
+      4 => 
+      array (
+        0 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        1 => 'successRate',
+        2 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        3 => 
+        array (
+        ),
+      ),
+      5 => 
+      array (
+        0 => 'App\\Services\\Couriers\\SteadfastAdapter',
+        1 => 'normalizeStatus',
+        2 => 'App\\Services\\Couriers\\SteadfastAdapter',
         3 => 
         array (
         ),
@@ -5896,7 +6766,9 @@ return [
     'fileHash' => '78aed51e41d9f43435266ab8438433112929f821126a04cfe52afbbda64ee471',
     'dependentFiles' => 
     array (
-      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/CreateProduct.php' => 
@@ -5913,6 +6785,24 @@ return [
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php' => 
+  array (
+    'fileHash' => 'c6f54b3fcbbdf0f35d2ec35990bad31497a19b8ee39b8ea8cfe18440ae5357e8',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php' => 
+  array (
+    'fileHash' => '1c69bbb922f25230cd418a627262c9c82edc0851224e4cd3529ada8e53f371f6',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/AcceptInvitation.php' => 
@@ -5941,7 +6831,7 @@ return [
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
   array (
-    'fileHash' => '73ae95bfde783a8e701d313393e556b5a64d5d14d5885922fcfd7da26a523e20',
+    'fileHash' => '320a6b7aeda9122afe58975fba8688aba70d9b2b15dfc60debe0416a43685c92',
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php',
@@ -5971,16 +6861,26 @@ return [
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/OrderStatus.php' => 
@@ -5990,17 +6890,27 @@ return [
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Orders/InvalidOrderTransitionException.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Orders/InvalidOrderTransitionException.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/PaymentMethod.php' => 
@@ -6010,16 +6920,26 @@ return [
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/PaymentStatus.php' => 
@@ -6050,6 +6970,31 @@ return [
       5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrderItem.php',
       6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
       7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/ShipmentStatus.php' => 
+  array (
+    'fileHash' => '3746d55d8e69e6a87f67334e4801fd3b5e98fb0e31fee9be024ac1b4944394f4',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/ShipmentStatusResult.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/StockMovementType.php' => 
@@ -6182,19 +7127,31 @@ return [
       10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BkashCallbackController.php',
       11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
       12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/SslcommerzCallbackController.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
+      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php' => 
+  array (
+    'fileHash' => 'd4caf4501d1111c601a8dc293e61754aa84642691d3a3e6aed30fa48904478aa',
+    'dependentFiles' => 
+    array (
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php' => 
@@ -6255,7 +7212,7 @@ return [
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php' => 
   array (
-    'fileHash' => '79cab20bfac1cb0a46e60a40bec47a278df73243aa7902588c0249b7baf98ff9',
+    'fileHash' => 'c0833a4ba3bfd9fa0b31b3a0d4391ca32e7b8220d377224ce00db9ef64b85d10',
     'dependentFiles' => 
     array (
     ),
@@ -6284,6 +7241,34 @@ return [
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php' => 
   array (
     'fileHash' => '01586a456c9162ecf08234897b47ab29828e67b185e68983932ecc41a76ed355',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php' => 
+  array (
+    'fileHash' => '2c6a6af6f97ef6dffcc1898f29d41cc937e83916005d7b1af3f282067c243941',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php' => 
+  array (
+    'fileHash' => '5b662fa7f52793f972ea5c029715898d81434de03c7217928b15b13665b38d18',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php' => 
+  array (
+    'fileHash' => 'dca46acd8d7ad0011b13fbee1a7e567fbd46191bdf697fbe2ebf6b42b4d87457',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php' => 
+  array (
+    'fileHash' => '3ea84db7ef23cc73ca7306d93e648e8d38ae8df745ddf62faeaf7a1135ba2a8e',
     'dependentFiles' => 
     array (
     ),
@@ -6324,6 +7309,14 @@ return [
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php' => 
+  array (
+    'fileHash' => '8cc03acb9508fe85d669ca5913b069b1a5d1a8d26b34740770a893afaa5fa7d2',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php' => 
@@ -6430,6 +7423,39 @@ return [
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
     ),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php' => 
+  array (
+    'fileHash' => 'b579e1e2a19ca2d0029b33efd26c6c4d0a982c3a76632a78c1a1bdc486497682',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php' => 
+  array (
+    'fileHash' => '8e9c7677d25039e6afacb4db9ea56c4018651a18ee65cd0a989feb87e86d24d8',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php' => 
+  array (
+    'fileHash' => '2108800deb4cb941bd574162e621bd1557e03ed03ec9dfc15ebbd7de07dd5d3b',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php' => 
+  array (
+    'fileHash' => '3a90e268e792b7a3998649417f1aef0e5945475b52a2db3b1196fb2966cfa92a',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+    ),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Mail/TenantInvitationMail.php' => 
   array (
     'fileHash' => 'adf604318ce6bf5362d7670d5586accfe38c7dc7fe8034f487ef9e155c1b97e5',
@@ -6468,97 +7494,150 @@ return [
       12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
       13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/CreateProduct.php',
       14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/UpdateProduct.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/AcceptInvitation.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationPromptController.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/NewPasswordController.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordController.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/VerifyEmailController.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php',
-      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
-      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/SslcommerzCallbackController.php',
-      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
-      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
-      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
-      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php',
-      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
-      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
-      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
-      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
-      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
-      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
-      41 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php',
-      42 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
-      43 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Auth/RegisterRequest.php',
-      44 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php',
-      45 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
-      46 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
-      47 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php',
-      48 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php',
-      49 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php',
-      50 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php',
-      51 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
-      52 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      53 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      54 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php',
-      55 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php',
-      56 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/ProfileUpdateRequest.php',
-      57 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Mail/TenantInvitationMail.php',
-      58 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
-      59 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      60 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      61 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      62 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      63 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Plan.php',
-      64 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      65 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      66 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      67 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrderItem.php',
-      68 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      69 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      70 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      71 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      72 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php',
-      73 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      74 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      75 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
-      76 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
-      77 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      78 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php',
-      79 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
-      80 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/TenantInvitationPolicy.php',
-      81 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
-      82 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
-      83 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      84 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php',
-      85 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/BkashGateway.php',
-      86 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/Contracts/PaymentGateway.php',
-      87 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/AcceptInvitation.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/ConfirmablePasswordController.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationNotificationController.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/EmailVerificationPromptController.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/NewPasswordController.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/PasswordController.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/VerifyEmailController.php',
+      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php',
+      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php',
+      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/SslcommerzCallbackController.php',
+      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
+      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php',
+      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php',
+      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php',
+      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/AcceptInvitationController.php',
+      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/InvitationController.php',
+      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Members/MemberController.php',
+      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      41 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
+      42 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
+      43 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
+      44 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      45 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      46 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      47 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      48 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php',
+      49 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
+      50 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Auth/RegisterRequest.php',
+      51 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php',
+      52 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
+      53 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
+      54 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
+      55 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php',
+      56 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php',
+      57 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php',
+      58 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php',
+      59 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
+      60 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      61 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      62 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php',
+      63 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php',
+      64 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/ProfileUpdateRequest.php',
+      65 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
+      66 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      67 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      68 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
+      69 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Mail/TenantInvitationMail.php',
+      70 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
+      71 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      72 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      73 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      74 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      75 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      76 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Plan.php',
+      77 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      78 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      79 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      80 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrderItem.php',
+      81 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      82 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      83 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      84 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      85 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      86 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php',
+      87 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      88 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      89 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      90 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
+      91 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
+      92 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      93 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php',
+      94 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
+      95 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
+      96 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/TenantInvitationPolicy.php',
+      97 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
+      98 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
+      99 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      100 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php',
+      101 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      102 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
+      103 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      104 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      105 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+      106 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/BkashGateway.php',
+      107 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/Contracts/PaymentGateway.php',
+      108 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
     ),
     'usedTraitDependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
-      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php' => 
+  array (
+    'fileHash' => 'eeacca7a742ba40470452688e27fad315c2e50e7ba0807e3630ed0ea261b1a51',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierArea.php' => 
+  array (
+    'fileHash' => 'ed44415ada50b46185f57700b9a481ed995a0b9a6b6cbed0557de1b2115674cb',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php' => 
@@ -6569,30 +7648,42 @@ return [
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/FindOrCreateCustomer.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/MergeCustomers.php',
       2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php' => 
   array (
-    'fileHash' => '676628a6baeb721adc07c31833d06d4ec0b9c48f06366e07fd96c13789040569',
+    'fileHash' => 'd4177fb70e25b6313ef26855935a754543c0b5d3f40066e97f5cfa20f1c5c2a9',
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderDocumentController.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php' => 
@@ -6603,6 +7694,7 @@ return [
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/CreateOrder.php',
       1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php',
       2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php' => 
@@ -6706,20 +7798,45 @@ return [
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
-      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => 
+  array (
+    'fileHash' => '5e74eab936c940387b04f76a2220da8f9a5ce32b3ccfbb3ffe078a72acf5e47f',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php' => 
@@ -6801,24 +7918,26 @@ return [
       14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
       15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Mail/TenantInvitationMail.php',
       16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
-      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php',
-      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
-      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Support/Tenancy/TenantContext.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php',
+      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
+      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Support/Tenancy/TenantContext.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php' => 
@@ -6868,34 +7987,39 @@ return [
       22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php',
       23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php',
       24 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/ProfileController.php',
-      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php',
-      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
-      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Auth/RegisterRequest.php',
-      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php',
-      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
-      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
-      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php',
-      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php',
-      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php',
-      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php',
-      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
-      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
-      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
-      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php',
-      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php',
-      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/ProfileUpdateRequest.php',
-      41 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      42 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php',
-      43 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      44 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
-      45 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
-      46 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php',
-      47 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
-      48 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/TenantInvitationPolicy.php',
-      49 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
-      50 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
-      51 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
-      52 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
+      25 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      26 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php',
+      27 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
+      28 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Auth/RegisterRequest.php',
+      29 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php',
+      30 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
+      31 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php',
+      32 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php',
+      33 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php',
+      34 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php',
+      35 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php',
+      36 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php',
+      37 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Members/StoreInvitationRequest.php',
+      38 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/StoreOrderRequest.php',
+      39 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php',
+      40 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php',
+      41 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php',
+      42 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/ProfileUpdateRequest.php',
+      43 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php',
+      44 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      45 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php',
+      46 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      47 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php',
+      48 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php',
+      49 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/OrderPolicy.php',
+      50 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php',
+      51 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php',
+      52 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php',
+      53 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/TenantInvitationPolicy.php',
+      54 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/UserPolicy.php',
+      55 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
+      56 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+      57 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php' => 
@@ -6918,6 +8042,13 @@ return [
       12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
       13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
       14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php' => 
+  array (
+    'fileHash' => '6527d04016df431686db7de8cf902afe19340c97b81fa2def03a978d085fca9b',
+    'dependentFiles' => 
+    array (
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php' => 
@@ -6944,6 +8075,13 @@ return [
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php' => 
   array (
     'fileHash' => '438ac32536059f301cb1eac73c732b4ae07897b48a68dddfdaa40da235798004',
+    'dependentFiles' => 
+    array (
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php' => 
+  array (
+    'fileHash' => 'e7be3609d60a887160fd53152d093f452e3773f9941eecefb7acd29cca28454a',
     'dependentFiles' => 
     array (
     ),
@@ -7026,6 +8164,106 @@ return [
       4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php',
       5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php',
       6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php' => 
+  array (
+    'fileHash' => '85b97dcefe24bde350fd435901fca34608cd3d718e282560b94e12238db27f0a',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierException.php' => 
+  array (
+    'fileHash' => 'bd112d23f3473c3bfe924e52f4a3a755c8ecca985521ebe61f2330d32831dd14',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php' => 
+  array (
+    'fileHash' => 'ec68262f67455cef3d697c864ac79ffd20a7c51419e1ae314bfce9d9eb010d2a',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierResponse.php' => 
+  array (
+    'fileHash' => '1818b57a499f5b44c11a4903f4cdce0d82e2698d67d5203b753dd682a92eb7e7',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/DeliveryHistory.php' => 
+  array (
+    'fileHash' => 'b99ee8de3b0fd1bb14468c096521d95fbf1aaa8cbb96faf9d403f94aa535b7ba',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php' => 
+  array (
+    'fileHash' => '71e8f0e9c657e91cf6ff74d17b49e3359508ab587da2382eda9ea15a6ea61bcc',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php' => 
+  array (
+    'fileHash' => '6b64bb7e5e56f6d50e119f73e4da321e12ecd0cf5cc187d6db0ca52a1f2c3914',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/ShipmentStatusResult.php' => 
+  array (
+    'fileHash' => '52720c994217c92ebbb2f5ab4779d713465fde17ee63f82504e38f2562f0e849',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php',
+      1 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php',
+      2 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php',
+      3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php',
+      4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php',
+      5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php',
+    ),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php' => 
+  array (
+    'fileHash' => '2264c48ac262da6061bfb62f52c09bc4536e514d3398cba4778eb062a5e0d97f',
+    'dependentFiles' => 
+    array (
+      0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Inventory/InsufficientStockException.php' => 
@@ -7135,22 +8373,24 @@ return [
       3 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php',
       4 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/SetCurrentTenant.php',
       5 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php',
-      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
-      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
-      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
-      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
-      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
-      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
-      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
-      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Scopes/TenantScope.php',
-      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
-      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
-      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
-      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
-      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
-      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
-      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
-      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php',
+      6 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php',
+      7 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php',
+      8 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php',
+      9 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/OrderItem.php',
+      10 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php',
+      11 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php',
+      12 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php',
+      13 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php',
+      14 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Scopes/TenantScope.php',
+      15 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php',
+      16 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php',
+      17 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php',
+      18 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php',
+      19 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php',
+      20 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/TenantInvitation.php',
+      21 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php',
+      22 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php',
+      23 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php',
     ),
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/View/Components/AppLayout.php' => 
@@ -7773,6 +9013,138 @@ return [
   array (
     0 => 'laravel/framework',
     1 => 'symfony/http-foundation',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'nesbot/carbon',
+    2 => 'spatie/laravel-activitylog',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'spatie/laravel-activitylog',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/ShipmentStatus.php' => 
+  array (
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'spatie/laravel-permission',
+    3 => 'spatie/laravel-activitylog',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'spatie/laravel-activitylog',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'picqer/php-barcode-generator',
+    3 => 'spatie/laravel-activitylog',
+    4 => 'barryvdh/laravel-dompdf',
+    5 => 'dompdf/dompdf',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'spatie/laravel-permission',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'symfony/http-foundation',
+    2 => 'spatie/laravel-permission',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'nesbot/carbon',
+    2 => 'spatie/laravel-activitylog',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php' => 
+  array (
+    0 => 'laravel/framework',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php' => 
+  array (
+    0 => 'laravel/framework',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php' => 
+  array (
+    0 => 'laravel/framework',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierArea.php' => 
+  array (
+    0 => 'laravel/framework',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'spatie/laravel-activitylog',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'spatie/laravel-permission',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'spatie/laravel-permission',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php' => 
+  array (
+    0 => 'laravel/framework',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierException.php' => 
+  array (
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php' => 
+  array (
+    0 => 'laravel/framework',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierResponse.php' => 
+  array (
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/DeliveryHistory.php' => 
+  array (
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'nesbot/carbon',
+    2 => 'psr/simple-cache',
+    3 => 'spatie/laravel-activitylog',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'spatie/laravel-activitylog',
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/ShipmentStatusResult.php' => 
+  array (
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php' => 
+  array (
+    0 => 'laravel/framework',
+    1 => 'spatie/laravel-activitylog',
   ),
 ),
 	'exportedNodesCallback' => static function (): array { return array (
@@ -9896,6 +11268,381 @@ return [
       ),
     )),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Actions\\Shipments\\ApplyShipmentStatus',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'transitionOrder',
+               'type' => 'App\\Actions\\Orders\\TransitionOrderStatus',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 2,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Apply a normalized courier status to a shipment and move the order
+     * along its state machine. Idempotent: replaying the same status is a no-op.
+     */',
+             'namespace' => 'App\\Actions\\Shipments',
+             'uses' => 
+            array (
+              'transitionorderstatus' => 'App\\Actions\\Orders\\TransitionOrderStatus',
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'order' => 'App\\Models\\Order',
+              'shipment' => 'App\\Models\\Shipment',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'db' => 'Illuminate\\Support\\Facades\\DB',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Models\\Shipment',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'result',
+               'type' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'syncOrder',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'status',
+               'type' => 'App\\Enums\\ShipmentStatus',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'pathTo',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<int, OrderStatus>
+     */',
+             'namespace' => 'App\\Actions\\Shipments',
+             'uses' => 
+            array (
+              'transitionorderstatus' => 'App\\Actions\\Orders\\TransitionOrderStatus',
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'order' => 'App\\Models\\Order',
+              'shipment' => 'App\\Models\\Shipment',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'db' => 'Illuminate\\Support\\Facades\\DB',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'from',
+               'type' => 'App\\Enums\\OrderStatus',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'target',
+               'type' => 'App\\Enums\\OrderStatus',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Actions\\Shipments\\DispatchOrder',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedClassConstantsNode::__set_state(array(
+           'constants' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedClassConstantNode::__set_state(array(
+               'name' => 'REQUIRED_META',
+               'value' => '[\'pathao\' => [\'pathao_city_id\', \'pathao_zone_id\', \'pathao_area_id\'], \'redx\' => [\'redx_area_id\', \'redx_area_name\'], \'steadfast\' => []]',
+               'attributes' => 
+              array (
+              ),
+            )),
+          ),
+           'public' => false,
+           'private' => false,
+           'final' => false,
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Meta keys a courier needs before a shipment can be booked.
+     */',
+             'namespace' => 'App\\Actions\\Shipments',
+             'uses' => 
+            array (
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'createconsignment' => 'App\\Jobs\\CreateConsignment',
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'order' => 'App\\Models\\Order',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierexception' => 'App\\Services\\Couriers\\CourierException',
+              'db' => 'Illuminate\\Support\\Facades\\DB',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Create a pending shipment for an approved/packed order and queue the
+     * consignment booking. Area mappings fall back to (and are cached on)
+     * the customer\'s courier_area_map.
+     *
+     * @param  array<string, mixed>  $meta
+     *
+     * @throws CourierException
+     */',
+             'namespace' => 'App\\Actions\\Shipments',
+             'uses' => 
+            array (
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'createconsignment' => 'App\\Jobs\\CreateConsignment',
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'order' => 'App\\Models\\Order',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierexception' => 'App\\Services\\Couriers\\CourierException',
+              'db' => 'Illuminate\\Support\\Facades\\DB',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Models\\Shipment',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'order',
+               'type' => 'App\\Models\\Order',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'account',
+               'type' => 'App\\Models\\CourierAccount',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'meta',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/AcceptInvitation.php' => 
   array (
     0 => 
@@ -10297,7 +12044,7 @@ return [
             0 => 
             \PHPStan\Dependency\ExportedNode\ExportedClassConstantNode::__set_state(array(
                'name' => 'PERMISSIONS',
-               'value' => '[\'members.manage\' => [\'owner\', \'admin\'], \'billing.manage\' => [\'owner\'], \'products.manage\' => [\'owner\', \'admin\'], \'inventory.manage\' => [\'owner\', \'admin\', \'staff\'], \'purchase_orders.manage\' => [\'owner\', \'admin\'], \'customers.manage\' => [\'owner\', \'admin\', \'staff\'], \'customers.merge\' => [\'owner\', \'admin\'], \'orders.manage\' => [\'owner\', \'admin\', \'staff\'], \'orders.approve\' => [\'owner\', \'admin\'], \'orders.assign\' => [\'owner\', \'admin\']]',
+               'value' => '[\'members.manage\' => [\'owner\', \'admin\'], \'billing.manage\' => [\'owner\'], \'products.manage\' => [\'owner\', \'admin\'], \'inventory.manage\' => [\'owner\', \'admin\', \'staff\'], \'purchase_orders.manage\' => [\'owner\', \'admin\'], \'customers.manage\' => [\'owner\', \'admin\', \'staff\'], \'customers.merge\' => [\'owner\', \'admin\'], \'orders.manage\' => [\'owner\', \'admin\', \'staff\'], \'orders.approve\' => [\'owner\', \'admin\'], \'orders.assign\' => [\'owner\', \'admin\'], \'couriers.manage\' => [\'owner\', \'admin\'], \'shipments.manage\' => [\'owner\', \'admin\', \'staff\']]',
                'attributes' => 
               array (
               ),
@@ -10737,6 +12484,114 @@ return [
            'name' => 'Cancelled',
            'value' => '\'cancelled\'',
            'phpDoc' => NULL,
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/ShipmentStatus.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedEnumNode::__set_state(array(
+       'name' => 'App\\Enums\\ShipmentStatus',
+       'scalarType' => 'string',
+       'phpDoc' => NULL,
+       'implements' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedEnumCaseNode::__set_state(array(
+           'name' => 'Pending',
+           'value' => '\'pending\'',
+           'phpDoc' => NULL,
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedEnumCaseNode::__set_state(array(
+           'name' => 'Booked',
+           'value' => '\'booked\'',
+           'phpDoc' => NULL,
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedEnumCaseNode::__set_state(array(
+           'name' => 'InTransit',
+           'value' => '\'in_transit\'',
+           'phpDoc' => NULL,
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedEnumCaseNode::__set_state(array(
+           'name' => 'Delivered',
+           'value' => '\'delivered\'',
+           'phpDoc' => NULL,
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedEnumCaseNode::__set_state(array(
+           'name' => 'Returned',
+           'value' => '\'returned\'',
+           'phpDoc' => NULL,
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedEnumCaseNode::__set_state(array(
+           'name' => 'Cancelled',
+           'value' => '\'cancelled\'',
+           'phpDoc' => NULL,
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedEnumCaseNode::__set_state(array(
+           'name' => 'Failed',
+           'value' => '\'failed\'',
+           'phpDoc' => NULL,
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'isFinal',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        8 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'isTrackable',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Statuses that should keep being polled against the courier.
+     */',
+             'namespace' => 'App\\Enums',
+             'uses' => 
+            array (
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
         )),
       ),
        'attributes' => 
@@ -12162,6 +14017,156 @@ return [
       ),
        'statements' => 
       array (
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Couriers\\CourierAccountController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'index',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\View\\View',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'couriers',
+               'type' => 'App\\Services\\Couriers\\CourierManager',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'store',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'App\\Http\\Requests\\Couriers\\StoreCourierAccountRequest',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'toggle',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'account',
+               'type' => 'App\\Models\\CourierAccount',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'syncAreas',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'account',
+               'type' => 'App\\Models\\CourierAccount',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
       ),
        'attributes' => 
       array (
@@ -14062,6 +16067,557 @@ return [
       ),
     )),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Shipments\\BulkDispatchController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__invoke',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Dispatch many approved orders to one courier. Area mappings come from
+     * each customer\'s cached courier_area_map; rows without one fail with a
+     * per-row message in the result report.
+     */',
+             'namespace' => 'App\\Http\\Controllers\\Shipments',
+             'uses' => 
+            array (
+              'dispatchorder' => 'App\\Actions\\Shipments\\DispatchOrder',
+              'controller' => 'App\\Http\\Controllers\\Controller',
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'order' => 'App\\Models\\Order',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierexception' => 'App\\Services\\Couriers\\CourierException',
+              'redirectresponse' => 'Illuminate\\Http\\RedirectResponse',
+              'request' => 'Illuminate\\Http\\Request',
+              'gate' => 'Illuminate\\Support\\Facades\\Gate',
+              'rule' => 'Illuminate\\Validation\\Rule',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'dispatchOrder',
+               'type' => 'App\\Actions\\Shipments\\DispatchOrder',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Shipments\\DispatchController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'create',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Dispatch form. Area selects cascade via GET params (no JS required):
+     * choosing a courier account / city / zone reloads with narrower options.
+     */',
+             'namespace' => 'App\\Http\\Controllers\\Shipments',
+             'uses' => 
+            array (
+              'dispatchorder' => 'App\\Actions\\Shipments\\DispatchOrder',
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'controller' => 'App\\Http\\Controllers\\Controller',
+              'dispatchorderrequest' => 'App\\Http\\Requests\\Shipments\\DispatchOrderRequest',
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'courierarea' => 'App\\Models\\CourierArea',
+              'order' => 'App\\Models\\Order',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierexception' => 'App\\Services\\Couriers\\CourierException',
+              'redirectresponse' => 'Illuminate\\Http\\RedirectResponse',
+              'request' => 'Illuminate\\Http\\Request',
+              'gate' => 'Illuminate\\Support\\Facades\\Gate',
+              'view' => 'Illuminate\\View\\View',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\View\\View',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'order',
+               'type' => 'App\\Models\\Order',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'store',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'App\\Http\\Requests\\Shipments\\DispatchOrderRequest',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'order',
+               'type' => 'App\\Models\\Order',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'dispatchOrder',
+               'type' => 'App\\Actions\\Shipments\\DispatchOrder',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Shipments\\ShipmentController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'sync',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Poll the courier for this shipment\'s status right now.
+     */',
+             'namespace' => 'App\\Http\\Controllers\\Shipments',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'controller' => 'App\\Http\\Controllers\\Controller',
+              'createconsignment' => 'App\\Jobs\\CreateConsignment',
+              'pollshipmentstatus' => 'App\\Jobs\\PollShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'pdf' => 'Barryvdh\\DomPDF\\Facade\\Pdf',
+              'redirectresponse' => 'Illuminate\\Http\\RedirectResponse',
+              'response' => 'Illuminate\\Http\\Response',
+              'gate' => 'Illuminate\\Support\\Facades\\Gate',
+              'barcodegeneratorpng' => 'Picqer\\Barcode\\BarcodeGeneratorPNG',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'retry',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Retry booking a failed shipment.
+     */',
+             'namespace' => 'App\\Http\\Controllers\\Shipments',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'controller' => 'App\\Http\\Controllers\\Controller',
+              'createconsignment' => 'App\\Jobs\\CreateConsignment',
+              'pollshipmentstatus' => 'App\\Jobs\\PollShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'pdf' => 'Barryvdh\\DomPDF\\Facade\\Pdf',
+              'redirectresponse' => 'Illuminate\\Http\\RedirectResponse',
+              'response' => 'Illuminate\\Http\\Response',
+              'gate' => 'Illuminate\\Support\\Facades\\Gate',
+              'barcodegeneratorpng' => 'Picqer\\Barcode\\BarcodeGeneratorPNG',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\RedirectResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'label',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Shipping label PDF with a Code128 barcode of the tracking id.
+     */',
+             'namespace' => 'App\\Http\\Controllers\\Shipments',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'controller' => 'App\\Http\\Controllers\\Controller',
+              'createconsignment' => 'App\\Jobs\\CreateConsignment',
+              'pollshipmentstatus' => 'App\\Jobs\\PollShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'pdf' => 'Barryvdh\\DomPDF\\Facade\\Pdf',
+              'redirectresponse' => 'Illuminate\\Http\\RedirectResponse',
+              'response' => 'Illuminate\\Http\\Response',
+              'gate' => 'Illuminate\\Support\\Facades\\Gate',
+              'barcodegeneratorpng' => 'Picqer\\Barcode\\BarcodeGeneratorPNG',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\Response',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Controllers\\Webhooks\\CourierWebhookController',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'App\\Http\\Controllers\\Controller',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__invoke',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Generic courier status webhook. Configure the courier to POST
+     * {consignment_id | tracking_id, status} with the account\'s
+     * webhook_secret credential in the X-Webhook-Secret header.
+     * Processing is idempotent: replays re-apply the same status.
+     */',
+             'namespace' => 'App\\Http\\Controllers\\Webhooks',
+             'uses' => 
+            array (
+              'applyshipmentstatus' => 'App\\Actions\\Shipments\\ApplyShipmentStatus',
+              'controller' => 'App\\Http\\Controllers\\Controller',
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'shipment' => 'App\\Models\\Shipment',
+              'couriermanager' => 'App\\Services\\Couriers\\CourierManager',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'request' => 'Illuminate\\Http\\Request',
+              'response' => 'Illuminate\\Http\\Response',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\Response',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'request',
+               'type' => 'Illuminate\\Http\\Request',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'courierAccount',
+               'type' => 'App\\Models\\CourierAccount',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'couriers',
+               'type' => 'App\\Services\\Couriers\\CourierManager',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            3 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'applyStatus',
+               'type' => 'App\\Actions\\Shipments\\ApplyShipmentStatus',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/EnsureUserIsActive.php' => 
   array (
     0 => 
@@ -14594,6 +17150,116 @@ return [
            'returnType' => 'array',
            'parameters' => 
           array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Requests\\Couriers\\StoreCourierAccountRequest',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Foundation\\Http\\FormRequest',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'authorize',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'rules',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<string, array<int, mixed>>
+     */',
+             'namespace' => 'App\\Http\\Requests\\Couriers',
+             'uses' => 
+            array (
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'couriermanager' => 'App\\Services\\Couriers\\CourierManager',
+              'formrequest' => 'Illuminate\\Foundation\\Http\\FormRequest',
+              'rule' => 'Illuminate\\Validation\\Rule',
+              'validator' => 'Illuminate\\Validation\\Validator',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'withValidator',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'validator',
+               'type' => 'Illuminate\\Validation\\Validator',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
           ),
            'attributes' => 
           array (
@@ -15717,6 +18383,605 @@ return [
       ),
     )),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Http\\Requests\\Shipments\\DispatchOrderRequest',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Foundation\\Http\\FormRequest',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'authorize',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'rules',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<string, array<int, mixed>>
+     */',
+             'namespace' => 'App\\Http\\Requests\\Shipments',
+             'uses' => 
+            array (
+              'shipment' => 'App\\Models\\Shipment',
+              'formrequest' => 'Illuminate\\Foundation\\Http\\FormRequest',
+              'rule' => 'Illuminate\\Validation\\Rule',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Jobs\\CreateConsignment',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'Illuminate\\Foundation\\Queue\\Queueable',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'tries',
+          ),
+           'phpDoc' => NULL,
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'backoff',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<int, int>
+     */',
+             'namespace' => 'App\\Jobs',
+             'uses' => 
+            array (
+              'transitionorderstatus' => 'App\\Actions\\Orders\\TransitionOrderStatus',
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'order' => 'App\\Models\\Order',
+              'shipment' => 'App\\Models\\Shipment',
+              'couriermanager' => 'App\\Services\\Couriers\\CourierManager',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'queueable' => 'Illuminate\\Foundation\\Queue\\Queueable',
+              'throwable' => 'Throwable',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipmentId',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'couriers',
+               'type' => 'App\\Services\\Couriers\\CourierManager',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'transitionOrder',
+               'type' => 'App\\Actions\\Orders\\TransitionOrderStatus',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'failed',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * HTTP/transport errors exhaust retries and then surface on the shipment.
+     */',
+             'namespace' => 'App\\Jobs',
+             'uses' => 
+            array (
+              'transitionorderstatus' => 'App\\Actions\\Orders\\TransitionOrderStatus',
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'order' => 'App\\Models\\Order',
+              'shipment' => 'App\\Models\\Shipment',
+              'couriermanager' => 'App\\Services\\Couriers\\CourierManager',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'queueable' => 'Illuminate\\Foundation\\Queue\\Queueable',
+              'throwable' => 'Throwable',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'exception',
+               'type' => '?Throwable',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Jobs\\PollShipmentStatus',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'Illuminate\\Foundation\\Queue\\Queueable',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'tries',
+          ),
+           'phpDoc' => NULL,
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'backoff',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<int, int>
+     */',
+             'namespace' => 'App\\Jobs',
+             'uses' => 
+            array (
+              'applyshipmentstatus' => 'App\\Actions\\Shipments\\ApplyShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'couriermanager' => 'App\\Services\\Couriers\\CourierManager',
+              'shouldqueue' => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+              'queueable' => 'Illuminate\\Foundation\\Queue\\Queueable',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipmentId',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'couriers',
+               'type' => 'App\\Services\\Couriers\\CourierManager',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'applyStatus',
+               'type' => 'App\\Actions\\Shipments\\ApplyShipmentStatus',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Jobs\\SyncCourierAreas',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'Illuminate\\Contracts\\Queue\\ShouldQueue',
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'Illuminate\\Foundation\\Queue\\Queueable',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'tries',
+          ),
+           'phpDoc' => NULL,
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'timeout',
+          ),
+           'phpDoc' => NULL,
+           'type' => 'int',
+           'public' => true,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'courierAccountId',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 1,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'handle',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'void',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'couriers',
+               'type' => 'App\\Services\\Couriers\\CourierManager',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Mail/TenantInvitationMail.php' => 
   array (
     0 => 
@@ -15961,6 +19226,279 @@ return [
            'final' => false,
            'static' => false,
            'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Models\\CourierAccount',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * @property array<string, mixed> $credentials
+ */',
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'courieraccountfactory' => 'Database\\Factories\\CourierAccountFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Database\\Eloquent\\Model',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'App\\Models\\Concerns\\BelongsToTenant',
+        1 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'fillable',
+          ),
+           'phpDoc' => NULL,
+           'type' => NULL,
+           'public' => false,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'casts',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<string, string>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'courieraccountfactory' => 'Database\\Factories\\CourierAccountFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'shipments',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return HasMany<Shipment, $this>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'courieraccountfactory' => 'Database\\Factories\\CourierAccountFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'credential',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => '?string',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'key',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierArea.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Models\\CourierArea',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * Platform-wide cache of courier coverage areas (not tenant-scoped).
+ *
+ * @property array<string, mixed>|null $raw
+ */',
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'courierareafactory' => 'Database\\Factories\\CourierAreaFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Database\\Eloquent\\Model',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'fillable',
+          ),
+           'phpDoc' => NULL,
+           'type' => NULL,
+           'public' => false,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'casts',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<string, string>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'courierareafactory' => 'Database\\Factories\\CourierAreaFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
            'parameters' => 
           array (
           ),
@@ -16517,6 +20055,48 @@ return [
           ),
         )),
         7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'shipments',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return HasMany<Shipment, $this>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'orderchannel' => 'App\\Enums\\OrderChannel',
+              'orderstatus' => 'App\\Enums\\OrderStatus',
+              'paymentmethod' => 'App\\Enums\\PaymentMethod',
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'orderfactory' => 'Database\\Factories\\OrderFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+              'logsactivity' => 'Spatie\\Activitylog\\Models\\Concerns\\LogsActivity',
+              'logoptions' => 'Spatie\\Activitylog\\Support\\LogOptions',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        8 => 
         \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
            'name' => 'shippingAddress',
            'phpDoc' => NULL,
@@ -17970,6 +21550,194 @@ return [
                'phpDoc' => NULL,
                'flags' => 0,
             )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Models\\Shipment',
+       'phpDoc' => 
+      \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+         'phpDocString' => '/**
+ * @property ShipmentStatus $status
+ * @property int|null $delivery_fee_paisa
+ * @property int $cod_amount_paisa
+ * @property array<string, mixed>|null $meta
+ * @property Carbon|null $cod_collected_at
+ * @property Carbon|null $last_synced_at
+ */',
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'shipmentfactory' => 'Database\\Factories\\ShipmentFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'carbon' => 'Illuminate\\Support\\Carbon',
+        ),
+         'constUses' => 
+        array (
+        ),
+      )),
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'Illuminate\\Database\\Eloquent\\Model',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+        0 => 'App\\Models\\Concerns\\BelongsToTenant',
+        1 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedPropertiesNode::__set_state(array(
+           'names' => 
+          array (
+            0 => 'fillable',
+          ),
+           'phpDoc' => NULL,
+           'type' => NULL,
+           'public' => false,
+           'private' => false,
+           'static' => false,
+           'readonly' => false,
+           'abstract' => false,
+           'final' => false,
+           'publicSet' => false,
+           'protectedSet' => false,
+           'privateSet' => false,
+           'virtual' => false,
+           'attributes' => 
+          array (
+          ),
+           'hooks' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'casts',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<string, string>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'shipmentfactory' => 'Database\\Factories\\ShipmentFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'order',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return BelongsTo<Order, $this>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'shipmentfactory' => 'Database\\Factories\\ShipmentFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'courierAccount',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return BelongsTo<CourierAccount, $this>
+     */',
+             'namespace' => 'App\\Models',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+              'shipmentfactory' => 'Database\\Factories\\ShipmentFactory',
+              'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
+              'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+              'carbon' => 'Illuminate\\Support\\Carbon',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+           'parameters' => 
+          array (
           ),
            'attributes' => 
           array (
@@ -19451,6 +23219,182 @@ return [
       ),
     )),
   ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Policies\\CourierAccountPolicy',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'viewAny',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'user',
+               'type' => 'App\\Models\\User',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'create',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'user',
+               'type' => 'App\\Models\\User',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'update',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'user',
+               'type' => 'App\\Models\\User',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'account',
+               'type' => 'App\\Models\\CourierAccount',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'syncAreas',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'user',
+               'type' => 'App\\Models\\User',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'account',
+               'type' => 'App\\Models\\CourierAccount',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php' => 
   array (
     0 => 
@@ -20368,6 +24312,151 @@ return [
             \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
                'name' => 'purchaseOrder',
                'type' => 'App\\Models\\PurchaseOrder',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Policies\\ShipmentPolicy',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'view',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'user',
+               'type' => 'App\\Models\\User',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'create',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'user',
+               'type' => 'App\\Models\\User',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'sync',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'user',
+               'type' => 'App\\Models\\User',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => false,
@@ -21672,6 +25761,1982 @@ return [
                'byRef' => false,
                'variadic' => false,
                'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedInterfaceNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+       'phpDoc' => NULL,
+       'extends' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'name',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * The courier\'s identifier (e.g. "steadfast", "pathao", "redx").
+     */',
+             'namespace' => 'App\\Services\\Couriers\\Contracts',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierresponse' => 'App\\Services\\Couriers\\CourierResponse',
+              'deliveryhistory' => 'App\\Services\\Couriers\\DeliveryHistory',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'collection' => 'Illuminate\\Support\\Collection',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'createShipment',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Book a consignment for the shipment. Returns consignment/tracking id + fee.
+     */',
+             'namespace' => 'App\\Services\\Couriers\\Contracts',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierresponse' => 'App\\Services\\Couriers\\CourierResponse',
+              'deliveryhistory' => 'App\\Services\\Couriers\\DeliveryHistory',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'collection' => 'Illuminate\\Support\\Collection',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\CourierResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'getStatus',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Fetch and normalize the courier-side status for a booked shipment.
+     */',
+             'namespace' => 'App\\Services\\Couriers\\Contracts',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierresponse' => 'App\\Services\\Couriers\\CourierResponse',
+              'deliveryhistory' => 'App\\Services\\Couriers\\DeliveryHistory',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'collection' => 'Illuminate\\Support\\Collection',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'cancelShipment',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Cancel a booked shipment (couriers without a cancel API return an
+     * unsuccessful response with an explanatory message).
+     */',
+             'namespace' => 'App\\Services\\Couriers\\Contracts',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierresponse' => 'App\\Services\\Couriers\\CourierResponse',
+              'deliveryhistory' => 'App\\Services\\Couriers\\DeliveryHistory',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'collection' => 'Illuminate\\Support\\Collection',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\CourierResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'coverageAreas',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Coverage areas (cities/zones/areas) to cache locally. Couriers with a
+     * free-text address model return an empty collection.
+     *
+     * @return Collection<int, array{type: string, external_id: string, name: string, parent_external_id: ?string, raw: array<string, mixed>}>
+     */',
+             'namespace' => 'App\\Services\\Couriers\\Contracts',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierresponse' => 'App\\Services\\Couriers\\CourierResponse',
+              'deliveryhistory' => 'App\\Services\\Couriers\\DeliveryHistory',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'collection' => 'Illuminate\\Support\\Collection',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Support\\Collection',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'successRate',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Delivery success history for a phone number, or null if unsupported.
+     */',
+             'namespace' => 'App\\Services\\Couriers\\Contracts',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierresponse' => 'App\\Services\\Couriers\\CourierResponse',
+              'deliveryhistory' => 'App\\Services\\Couriers\\DeliveryHistory',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'collection' => 'Illuminate\\Support\\Collection',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => '?App\\Services\\Couriers\\DeliveryHistory',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'phone',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'requiresAreaMapping',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Whether shipments need a cached area mapping (ids) before dispatch.
+     */',
+             'namespace' => 'App\\Services\\Couriers\\Contracts',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierresponse' => 'App\\Services\\Couriers\\CourierResponse',
+              'deliveryhistory' => 'App\\Services\\Couriers\\DeliveryHistory',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'collection' => 'Illuminate\\Support\\Collection',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'normalizeStatus',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Map a courier-side status string to the internal shipment status.
+     */',
+             'namespace' => 'App\\Services\\Couriers\\Contracts',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courierresponse' => 'App\\Services\\Couriers\\CourierResponse',
+              'deliveryhistory' => 'App\\Services\\Couriers\\DeliveryHistory',
+              'shipmentstatusresult' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+              'collection' => 'Illuminate\\Support\\Collection',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Enums\\ShipmentStatus',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'courierStatus',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierException.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\CourierException',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => 'RuntimeException',
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\CourierManager',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'available',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @return array<string, string> courier name => label
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'courieradapter' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+              'invalidargumentexception' => 'InvalidArgumentException',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'credentialFields',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Credential fields required per courier (used by the account form).
+     *
+     * @return array<string, array<int, string>>
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'courieradapter' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+              'invalidargumentexception' => 'InvalidArgumentException',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'array',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'adapterFor',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'account',
+               'type' => 'App\\Models\\CourierAccount',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'adapter',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @param  array<string, mixed>  $credentials
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+              'courieraccount' => 'App\\Models\\CourierAccount',
+              'courieradapter' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+              'invalidargumentexception' => 'InvalidArgumentException',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'courier',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'credentials',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierResponse.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\CourierResponse',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @param  array<string, mixed>  $raw
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'successful',
+               'type' => 'bool',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'consignmentId',
+               'type' => '?string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'trackingId',
+               'type' => '?string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            3 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'deliveryFeePaisa',
+               'type' => '?int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            4 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'message',
+               'type' => '?string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            5 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'raw',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'failed',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @param  array<string, mixed>  $raw
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => true,
+           'returnType' => 'self',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'message',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'raw',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/DeliveryHistory.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\DeliveryHistory',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'total',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'delivered',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'returned',
+               'type' => 'int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'successRate',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * Delivery success as a fraction (null when there is no history).
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => '?float',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\PathaoAdapter',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @param  array<string, mixed>  $credentials  requires: client_id, client_secret,
+     *                                             username, password, store_id; optional: sandbox
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courieradapter' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+              'pendingrequest' => 'Illuminate\\Http\\Client\\PendingRequest',
+              'collection' => 'Illuminate\\Support\\Collection',
+              'cache' => 'Illuminate\\Support\\Facades\\Cache',
+              'http' => 'Illuminate\\Support\\Facades\\Http',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'credentials',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 2,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'name',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'requiresAreaMapping',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'baseUrl',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'token',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'client',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\Client\\PendingRequest',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'createShipment',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\CourierResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'getStatus',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        8 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'cancelShipment',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\CourierResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        9 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'coverageAreas',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Support\\Collection',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        10 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'successRate',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => '?App\\Services\\Couriers\\DeliveryHistory',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'phone',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        11 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'normalizeStatus',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Enums\\ShipmentStatus',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'courierStatus',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\RedxAdapter',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @param  array<string, mixed>  $credentials  requires: access_token; optional: sandbox
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courieradapter' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+              'pendingrequest' => 'Illuminate\\Http\\Client\\PendingRequest',
+              'collection' => 'Illuminate\\Support\\Collection',
+              'http' => 'Illuminate\\Support\\Facades\\Http',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'credentials',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 2,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'name',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'requiresAreaMapping',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'baseUrl',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'client',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\Client\\PendingRequest',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'createShipment',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\CourierResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'getStatus',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'cancelShipment',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\CourierResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        8 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'coverageAreas',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Support\\Collection',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        9 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'successRate',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => '?App\\Services\\Couriers\\DeliveryHistory',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'phone',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        10 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'normalizeStatus',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Enums\\ShipmentStatus',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'courierStatus',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/ShipmentStatusResult.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @param  array<string, mixed>  $raw
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'status',
+               'type' => 'App\\Enums\\ShipmentStatus',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            1 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'courierStatus',
+               'type' => '?string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            2 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'deliveryFeePaisa',
+               'type' => '?int',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+            3 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'raw',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => true,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 65,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+      ),
+       'attributes' => 
+      array (
+      ),
+    )),
+  ),
+  '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php' => 
+  array (
+    0 => 
+    \PHPStan\Dependency\ExportedNode\ExportedClassNode::__set_state(array(
+       'name' => 'App\\Services\\Couriers\\SteadfastAdapter',
+       'phpDoc' => NULL,
+       'abstract' => false,
+       'final' => false,
+       'extends' => NULL,
+       'implements' => 
+      array (
+        0 => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+      ),
+       'usedTraits' => 
+      array (
+      ),
+       'traitUseAdaptations' => 
+      array (
+      ),
+       'statements' => 
+      array (
+        0 => 
+        \PHPStan\Dependency\ExportedNode\ExportedClassConstantsNode::__set_state(array(
+           'constants' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedClassConstantNode::__set_state(array(
+               'name' => 'BASE_URL',
+               'value' => '\'https://portal.packzy.com/api/v1\'',
+               'attributes' => 
+              array (
+              ),
+            )),
+          ),
+           'public' => false,
+           'private' => false,
+           'final' => false,
+           'phpDoc' => NULL,
+        )),
+        1 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => '__construct',
+           'phpDoc' => 
+          \PHPStan\Dependency\ExportedNode\ExportedPhpDocNode::__set_state(array(
+             'phpDocString' => '/**
+     * @param  array<string, mixed>  $credentials  requires: api_key, secret_key
+     */',
+             'namespace' => 'App\\Services\\Couriers',
+             'uses' => 
+            array (
+              'shipmentstatus' => 'App\\Enums\\ShipmentStatus',
+              'shipment' => 'App\\Models\\Shipment',
+              'courieradapter' => 'App\\Services\\Couriers\\Contracts\\CourierAdapter',
+              'pendingrequest' => 'Illuminate\\Http\\Client\\PendingRequest',
+              'collection' => 'Illuminate\\Support\\Collection',
+              'http' => 'Illuminate\\Support\\Facades\\Http',
+            ),
+             'constUses' => 
+            array (
+            ),
+          )),
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => NULL,
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'credentials',
+               'type' => 'array',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 2,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        2 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'name',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'string',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        3 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'requiresAreaMapping',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'bool',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        4 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'client',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => false,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Http\\Client\\PendingRequest',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        5 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'createShipment',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\CourierResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        6 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'getStatus',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\ShipmentStatusResult',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        7 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'cancelShipment',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Services\\Couriers\\CourierResponse',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'shipment',
+               'type' => 'App\\Models\\Shipment',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        8 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'coverageAreas',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'Illuminate\\Support\\Collection',
+           'parameters' => 
+          array (
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        9 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'successRate',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => '?App\\Services\\Couriers\\DeliveryHistory',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'phone',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
+               'attributes' => 
+              array (
+              ),
+               'phpDoc' => NULL,
+               'flags' => 0,
+            )),
+          ),
+           'attributes' => 
+          array (
+          ),
+        )),
+        10 => 
+        \PHPStan\Dependency\ExportedNode\ExportedMethodNode::__set_state(array(
+           'name' => 'normalizeStatus',
+           'phpDoc' => NULL,
+           'byRef' => false,
+           'public' => true,
+           'private' => false,
+           'abstract' => false,
+           'final' => false,
+           'static' => false,
+           'returnType' => 'App\\Enums\\ShipmentStatus',
+           'parameters' => 
+          array (
+            0 => 
+            \PHPStan\Dependency\ExportedNode\ExportedParameterNode::__set_state(array(
+               'name' => 'courierStatus',
+               'type' => 'string',
+               'byRef' => false,
+               'variadic' => false,
+               'hasDefault' => false,
                'attributes' => 
               array (
               ),

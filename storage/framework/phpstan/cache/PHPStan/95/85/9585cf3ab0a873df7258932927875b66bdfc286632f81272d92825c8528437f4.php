@@ -1856,6 +1856,73 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'typeAliasClassName' => NULL,
          'traitData' => NULL,
       )),
+      '27eb1d3d473c29566310c7c556c50394' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'App\\Models',
+         'uses' => 
+        array (
+          'orderchannel' => 'App\\Enums\\OrderChannel',
+          'orderstatus' => 'App\\Enums\\OrderStatus',
+          'paymentmethod' => 'App\\Enums\\PaymentMethod',
+          'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'orderfactory' => 'Database\\Factories\\OrderFactory',
+          'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+          'model' => 'Illuminate\\Database\\Eloquent\\Model',
+          'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+          'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+          'carbon' => 'Illuminate\\Support\\Carbon',
+          'logsactivity' => 'Spatie\\Activitylog\\Models\\Concerns\\LogsActivity',
+          'logoptions' => 'Spatie\\Activitylog\\Support\\LogOptions',
+        ),
+         'className' => 'App\\Models\\Order',
+         'functionName' => 'shipments',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => 
+        \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+           'namespace' => 'App\\Models',
+           'uses' => 
+          array (
+            'orderchannel' => 'App\\Enums\\OrderChannel',
+            'orderstatus' => 'App\\Enums\\OrderStatus',
+            'paymentmethod' => 'App\\Enums\\PaymentMethod',
+            'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+            'orderfactory' => 'Database\\Factories\\OrderFactory',
+            'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+            'model' => 'Illuminate\\Database\\Eloquent\\Model',
+            'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
+            'hasmany' => 'Illuminate\\Database\\Eloquent\\Relations\\HasMany',
+            'carbon' => 'Illuminate\\Support\\Carbon',
+            'logsactivity' => 'Spatie\\Activitylog\\Models\\Concerns\\LogsActivity',
+            'logoptions' => 'Spatie\\Activitylog\\Support\\LogOptions',
+          ),
+           'className' => 'App\\Models\\Order',
+           'functionName' => NULL,
+           'templatePhpDocNodes' => 
+          array (
+          ),
+           'parent' => NULL,
+           'typeAliasesMap' => 
+          array (
+          ),
+           'bypassTypeAliases' => false,
+           'constUses' => 
+          array (
+          ),
+           'typeAliasClassName' => NULL,
+           'traitData' => NULL,
+        )),
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => NULL,
+         'traitData' => NULL,
+      )),
       'b7b81d0d022bc0819603a028b3fed622' => 
       \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
          'namespace' => 'App\\Models',
@@ -1926,7 +1993,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php' => '676628a6baeb721adc07c31833d06d4ec0b9c48f06366e07fd96c13789040569',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php' => 'd4177fb70e25b6313ef26855935a754543c0b5d3f40066e97f5cfa20f1c5c2a9',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Concerns/BelongsToTenant.php' => '1d8048002c2a5eda30eca550a0aadd4c6d15304fe3deb41523e094157056479a',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/vendor/composer/../laravel/framework/src/Illuminate/Database/Eloquent/Factories/HasFactory.php' => 'b6cb2b164e90168e80963a5549541f5f3188a3ec8cfd368bf3611bd94fbd46a7',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/vendor/composer/../spatie/laravel-activitylog/src/Models/Concerns/LogsActivity.php' => 'be061002a1b850a1a210ed0ef3f26f3aac19b405fcfbe9525db27a5972ed7436',

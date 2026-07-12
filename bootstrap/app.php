@@ -24,8 +24,9 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
 
         // Gateway callbacks are cross-site POSTs from payment providers.
-        $middleware->validateCsrfTokens(except: [
+        $middleware->preventRequestForgery(except: [
             'billing/callbacks/*',
+            'webhooks/*',
         ]);
 
         // The tenant context must be set before route model binding so that

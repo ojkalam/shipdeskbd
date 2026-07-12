@@ -36,6 +36,21 @@ Consequences: M1 tests and bare environments work without seeding plans.
 Paying an invoice cancels any current subscription row and inserts a fresh `active` row
 with a 30-day period (`ActivateSubscription`). History is preserved; renewal == upgrade.
 
+## 2026-07-12 — Courier sandbox verification pending credentials
+
+M6 exit criteria ask for one real sandbox consignment per courier. Adapters and the
+dispatch pipeline are fully covered by Http::fake tests against the documented response
+shapes (Steadfast portal.packzy.com/api/v1, Pathao courier-api-sandbox.pathao.com, RedX
+sandbox.redx.com.bd). Real sandbox verification requires merchant sandbox credentials the
+project does not have; when they are added to `.env`, verify one consignment per courier
+via `php artisan tinker` and record the consignment ids here.
+
+## 2026-07-12 — Courier cancellation
+
+None of Steadfast/Pathao/RedX expose a public cancellation API. `cancelShipment()` returns
+an unsuccessful CourierResponse with guidance instead; the internal Cancelled status exists
+for webhook/poll ingestion of courier-side cancellations.
+
 ## 2026-07-12 — GitHub pushes
 
 `gh` CLI is not installed. Remote `origin` is configured

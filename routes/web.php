@@ -4,6 +4,7 @@ use App\Http\Controllers\Billing\BillingController;
 use App\Http\Controllers\Billing\BkashCallbackController;
 use App\Http\Controllers\Billing\CheckoutController;
 use App\Http\Controllers\Billing\SslcommerzCallbackController;
+use App\Http\Controllers\Couriers\CourierAccountController;
 use App\Http\Controllers\Customers\CustomerController;
 use App\Http\Controllers\Customers\MergeCustomerController;
 use App\Http\Controllers\Inventory\InventoryController;
@@ -17,6 +18,10 @@ use App\Http\Controllers\Orders\OrderDocumentController;
 use App\Http\Controllers\Products\CategoryController;
 use App\Http\Controllers\Products\ProductController;
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\Shipments\BulkDispatchController;
+use App\Http\Controllers\Shipments\DispatchController;
+use App\Http\Controllers\Shipments\ShipmentController;
+use App\Http\Controllers\Webhooks\CourierWebhookController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -63,6 +68,18 @@ Route::middleware('auth')->group(function () {
     Route::patch('/orders/{order}/assign', [OrderController::class, 'assign'])->name('orders.assign');
     Route::get('/orders/{order}/invoice', [OrderDocumentController::class, 'invoice'])->name('orders.invoice');
     Route::get('/orders/{order}/packing-slip', [OrderDocumentController::class, 'packingSlip'])->name('orders.packing-slip');
+    Route::get('/orders/{order}/dispatch', [DispatchController::class, 'create'])->name('orders.dispatch.create');
+    Route::post('/orders/{order}/dispatch', [DispatchController::class, 'store'])->name('orders.dispatch.store');
+    Route::post('/orders/bulk-dispatch', BulkDispatchController::class)->name('orders.bulk-dispatch');
+
+    Route::get('/couriers', [CourierAccountController::class, 'index'])->name('couriers.index');
+    Route::post('/couriers', [CourierAccountController::class, 'store'])->name('couriers.store');
+    Route::patch('/couriers/{account}/toggle', [CourierAccountController::class, 'toggle'])->name('couriers.toggle');
+    Route::post('/couriers/{account}/sync-areas', [CourierAccountController::class, 'syncAreas'])->name('couriers.sync-areas');
+
+    Route::post('/shipments/{shipment}/sync', [ShipmentController::class, 'sync'])->name('shipments.sync');
+    Route::post('/shipments/{shipment}/retry', [ShipmentController::class, 'retry'])->name('shipments.retry');
+    Route::get('/shipments/{shipment}/label', [ShipmentController::class, 'label'])->name('shipments.label');
 
     Route::get('/customers', [CustomerController::class, 'index'])->name('customers.index');
     Route::get('/customers/create', [CustomerController::class, 'create'])->name('customers.create');
@@ -87,6 +104,10 @@ Route::post('/billing/callbacks/sslcommerz-ipn', [SslcommerzCallbackController::
     ->name('billing.callbacks.sslcommerz-ipn');
 Route::get('/billing/callbacks/bkash', BkashCallbackController::class)
     ->name('billing.callbacks.bkash');
+
+// Courier status webhooks (secret-verified per account, CSRF-exempt).
+Route::post('/webhooks/couriers/{courierAccount}', CourierWebhookController::class)
+    ->name('webhooks.couriers');
 
 Route::middleware('guest')->group(function () {
     Route::get('/invitations/{token}', [AcceptInvitationController::class, 'show'])->name('invitations.accept.show');

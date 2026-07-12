@@ -27,6 +27,8 @@ class SetupTenantRoles
         'orders.manage' => ['owner', 'admin', 'staff'],
         'orders.approve' => ['owner', 'admin'],
         'orders.assign' => ['owner', 'admin'],
+        'couriers.manage' => ['owner', 'admin'],
+        'shipments.manage' => ['owner', 'admin', 'staff'],
     ];
 
     /**

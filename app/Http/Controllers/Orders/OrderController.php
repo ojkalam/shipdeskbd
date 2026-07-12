@@ -8,6 +8,7 @@ use App\Enums\OrderStatus;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Orders\StoreOrderRequest;
 use App\Http\Requests\Orders\TransitionOrderRequest;
+use App\Models\CourierAccount;
 use App\Models\Order;
 use App\Models\ProductVariant;
 use App\Models\User;
@@ -44,6 +45,9 @@ class OrderController extends Controller
             ->when($request->filled('customer_tag'), function ($query) use ($request) {
                 $query->whereHas('customer', fn ($q) => $q->whereJsonContains('tags', $request->string('customer_tag')->value()));
             })
+            ->when($request->filled('courier'), function ($query) use ($request) {
+                $query->whereHas('shipments', fn ($q) => $q->where('courier', $request->string('courier')->value()));
+            })
             ->latest()
             ->paginate(25)
             ->withQueryString();
@@ -51,6 +55,7 @@ class OrderController extends Controller
         return view('orders.index', [
             'orders' => $orders,
             'members' => User::query()->where('is_active', true)->orderBy('name')->get(),
+            'courierAccounts' => CourierAccount::query()->where('is_active', true)->get(),
         ]);
     }
 
@@ -95,7 +100,7 @@ class OrderController extends Controller
         Gate::authorize('view', $order);
 
         return view('orders.show', [
-            'order' => $order->load(['customer', 'warehouse', 'assignee', 'items.variant.product']),
+            'order' => $order->load(['customer', 'warehouse', 'assignee', 'items.variant.product', 'shipments']),
             'activities' => Activity::query()
                 ->where('subject_type', $order->getMorphClass())
                 ->where('subject_id', $order->id)

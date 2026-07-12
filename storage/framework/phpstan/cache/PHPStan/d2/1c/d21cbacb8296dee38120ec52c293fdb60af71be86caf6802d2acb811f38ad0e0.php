@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => '73ae95bfde783a8e701d313393e556b5a64d5d14d5885922fcfd7da26a523e20',
+      0 => '320a6b7aeda9122afe58975fba8688aba70d9b2b15dfc60debe0416a43685c92',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -1787,7 +1787,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php' => 
     array (
-      0 => '79cab20bfac1cb0a46e60a40bec47a278df73243aa7902588c0249b7baf98ff9',
+      0 => 'c0833a4ba3bfd9fa0b31b3a0d4391ca32e7b8220d377224ce00db9ef64b85d10',
       1 => 
       array (
         0 => 'app\\http\\controllers\\orders\\ordercontroller',
@@ -1856,7 +1856,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Order.php' => 
     array (
-      0 => '676628a6baeb721adc07c31833d06d4ec0b9c48f06366e07fd96c13789040569',
+      0 => 'd4177fb70e25b6313ef26855935a754543c0b5d3f40066e97f5cfa20f1c5c2a9',
       1 => 
       array (
         0 => 'app\\models\\order',
@@ -1869,7 +1869,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         3 => 'app\\models\\warehouse',
         4 => 'app\\models\\assignee',
         5 => 'app\\models\\items',
-        6 => 'app\\models\\shippingaddress',
+        6 => 'app\\models\\shipments',
+        7 => 'app\\models\\shippingaddress',
       ),
       3 => 
       array (
@@ -1924,6 +1925,480 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
         0 => 'app\\services\\orders\\__construct',
         1 => 'app\\services\\orders\\render',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/ApplyShipmentStatus.php' => 
+    array (
+      0 => 'c6f54b3fcbbdf0f35d2ec35990bad31497a19b8ee39b8ea8cfe18440ae5357e8',
+      1 => 
+      array (
+        0 => 'app\\actions\\shipments\\applyshipmentstatus',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\shipments\\__construct',
+        1 => 'app\\actions\\shipments\\handle',
+        2 => 'app\\actions\\shipments\\syncorder',
+        3 => 'app\\actions\\shipments\\pathto',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Shipments/DispatchOrder.php' => 
+    array (
+      0 => '1c69bbb922f25230cd418a627262c9c82edc0851224e4cd3529ada8e53f371f6',
+      1 => 
+      array (
+        0 => 'app\\actions\\shipments\\dispatchorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\shipments\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/ShipmentStatus.php' => 
+    array (
+      0 => '3746d55d8e69e6a87f67334e4801fd3b5e98fb0e31fee9be024ac1b4944394f4',
+      1 => 
+      array (
+        0 => 'app\\enums\\shipmentstatus',
+      ),
+      2 => 
+      array (
+        0 => 'app\\enums\\isfinal',
+        1 => 'app\\enums\\istrackable',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Couriers/CourierAccountController.php' => 
+    array (
+      0 => 'd4caf4501d1111c601a8dc293e61754aa84642691d3a3e6aed30fa48904478aa',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\couriers\\courieraccountcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\couriers\\index',
+        1 => 'app\\http\\controllers\\couriers\\store',
+        2 => 'app\\http\\controllers\\couriers\\toggle',
+        3 => 'app\\http\\controllers\\couriers\\syncareas',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/BulkDispatchController.php' => 
+    array (
+      0 => '2c6a6af6f97ef6dffcc1898f29d41cc937e83916005d7b1af3f282067c243941',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\shipments\\bulkdispatchcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\shipments\\__invoke',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/DispatchController.php' => 
+    array (
+      0 => '5b662fa7f52793f972ea5c029715898d81434de03c7217928b15b13665b38d18',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\shipments\\dispatchcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\shipments\\create',
+        1 => 'app\\http\\controllers\\shipments\\store',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Shipments/ShipmentController.php' => 
+    array (
+      0 => 'dca46acd8d7ad0011b13fbee1a7e567fbd46191bdf697fbe2ebf6b42b4d87457',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\shipments\\shipmentcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\shipments\\sync',
+        1 => 'app\\http\\controllers\\shipments\\retry',
+        2 => 'app\\http\\controllers\\shipments\\label',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/CourierWebhookController.php' => 
+    array (
+      0 => '3ea84db7ef23cc73ca7306d93e648e8d38ae8df745ddf62faeaf7a1135ba2a8e',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\webhooks\\courierwebhookcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\webhooks\\__invoke',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Couriers/StoreCourierAccountRequest.php' => 
+    array (
+      0 => '8cc03acb9508fe85d669ca5913b069b1a5d1a8d26b34740770a893afaa5fa7d2',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\couriers\\storecourieraccountrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\couriers\\authorize',
+        1 => 'app\\http\\requests\\couriers\\rules',
+        2 => 'app\\http\\requests\\couriers\\withvalidator',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Shipments/DispatchOrderRequest.php' => 
+    array (
+      0 => 'b579e1e2a19ca2d0029b33efd26c6c4d0a982c3a76632a78c1a1bdc486497682',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\shipments\\dispatchorderrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\shipments\\authorize',
+        1 => 'app\\http\\requests\\shipments\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php' => 
+    array (
+      0 => '8e9c7677d25039e6afacb4db9ea56c4018651a18ee65cd0a989feb87e86d24d8',
+      1 => 
+      array (
+        0 => 'app\\jobs\\createconsignment',
+      ),
+      2 => 
+      array (
+        0 => 'app\\jobs\\backoff',
+        1 => 'app\\jobs\\__construct',
+        2 => 'app\\jobs\\handle',
+        3 => 'app\\jobs\\failed',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PollShipmentStatus.php' => 
+    array (
+      0 => '2108800deb4cb941bd574162e621bd1557e03ed03ec9dfc15ebbd7de07dd5d3b',
+      1 => 
+      array (
+        0 => 'app\\jobs\\pollshipmentstatus',
+      ),
+      2 => 
+      array (
+        0 => 'app\\jobs\\backoff',
+        1 => 'app\\jobs\\__construct',
+        2 => 'app\\jobs\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncCourierAreas.php' => 
+    array (
+      0 => '3a90e268e792b7a3998649417f1aef0e5945475b52a2db3b1196fb2966cfa92a',
+      1 => 
+      array (
+        0 => 'app\\jobs\\synccourierareas',
+      ),
+      2 => 
+      array (
+        0 => 'app\\jobs\\__construct',
+        1 => 'app\\jobs\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierAccount.php' => 
+    array (
+      0 => 'eeacca7a742ba40470452688e27fad315c2e50e7ba0807e3630ed0ea261b1a51',
+      1 => 
+      array (
+        0 => 'app\\models\\courieraccount',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\shipments',
+        2 => 'app\\models\\credential',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/CourierArea.php' => 
+    array (
+      0 => 'ed44415ada50b46185f57700b9a481ed995a0b9a6b6cbed0557de1b2115674cb',
+      1 => 
+      array (
+        0 => 'app\\models\\courierarea',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Shipment.php' => 
+    array (
+      0 => '5e74eab936c940387b04f76a2220da8f9a5ce32b3ccfbb3ffe078a72acf5e47f',
+      1 => 
+      array (
+        0 => 'app\\models\\shipment',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\order',
+        2 => 'app\\models\\courieraccount',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CourierAccountPolicy.php' => 
+    array (
+      0 => '6527d04016df431686db7de8cf902afe19340c97b81fa2def03a978d085fca9b',
+      1 => 
+      array (
+        0 => 'app\\policies\\courieraccountpolicy',
+      ),
+      2 => 
+      array (
+        0 => 'app\\policies\\viewany',
+        1 => 'app\\policies\\create',
+        2 => 'app\\policies\\update',
+        3 => 'app\\policies\\syncareas',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ShipmentPolicy.php' => 
+    array (
+      0 => 'e7be3609d60a887160fd53152d093f452e3773f9941eecefb7acd29cca28454a',
+      1 => 
+      array (
+        0 => 'app\\policies\\shipmentpolicy',
+      ),
+      2 => 
+      array (
+        0 => 'app\\policies\\view',
+        1 => 'app\\policies\\create',
+        2 => 'app\\policies\\sync',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/Contracts/CourierAdapter.php' => 
+    array (
+      0 => '85b97dcefe24bde350fd435901fca34608cd3d718e282560b94e12238db27f0a',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\contracts\\courieradapter',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\couriers\\contracts\\name',
+        1 => 'app\\services\\couriers\\contracts\\createshipment',
+        2 => 'app\\services\\couriers\\contracts\\getstatus',
+        3 => 'app\\services\\couriers\\contracts\\cancelshipment',
+        4 => 'app\\services\\couriers\\contracts\\coverageareas',
+        5 => 'app\\services\\couriers\\contracts\\successrate',
+        6 => 'app\\services\\couriers\\contracts\\requiresareamapping',
+        7 => 'app\\services\\couriers\\contracts\\normalizestatus',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierException.php' => 
+    array (
+      0 => 'bd112d23f3473c3bfe924e52f4a3a755c8ecca985521ebe61f2330d32831dd14',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\courierexception',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierManager.php' => 
+    array (
+      0 => 'ec68262f67455cef3d697c864ac79ffd20a7c51419e1ae314bfce9d9eb010d2a',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\couriermanager',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\couriers\\available',
+        1 => 'app\\services\\couriers\\credentialfields',
+        2 => 'app\\services\\couriers\\adapterfor',
+        3 => 'app\\services\\couriers\\adapter',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/CourierResponse.php' => 
+    array (
+      0 => '1818b57a499f5b44c11a4903f4cdce0d82e2698d67d5203b753dd682a92eb7e7',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\courierresponse',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\couriers\\__construct',
+        1 => 'app\\services\\couriers\\failed',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/DeliveryHistory.php' => 
+    array (
+      0 => 'b99ee8de3b0fd1bb14468c096521d95fbf1aaa8cbb96faf9d403f94aa535b7ba',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\deliveryhistory',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\couriers\\__construct',
+        1 => 'app\\services\\couriers\\successrate',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/PathaoAdapter.php' => 
+    array (
+      0 => '71e8f0e9c657e91cf6ff74d17b49e3359508ab587da2382eda9ea15a6ea61bcc',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\pathaoadapter',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\couriers\\__construct',
+        1 => 'app\\services\\couriers\\name',
+        2 => 'app\\services\\couriers\\requiresareamapping',
+        3 => 'app\\services\\couriers\\baseurl',
+        4 => 'app\\services\\couriers\\token',
+        5 => 'app\\services\\couriers\\client',
+        6 => 'app\\services\\couriers\\createshipment',
+        7 => 'app\\services\\couriers\\getstatus',
+        8 => 'app\\services\\couriers\\cancelshipment',
+        9 => 'app\\services\\couriers\\coverageareas',
+        10 => 'app\\services\\couriers\\successrate',
+        11 => 'app\\services\\couriers\\normalizestatus',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/RedxAdapter.php' => 
+    array (
+      0 => '6b64bb7e5e56f6d50e119f73e4da321e12ecd0cf5cc187d6db0ca52a1f2c3914',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\redxadapter',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\couriers\\__construct',
+        1 => 'app\\services\\couriers\\name',
+        2 => 'app\\services\\couriers\\requiresareamapping',
+        3 => 'app\\services\\couriers\\baseurl',
+        4 => 'app\\services\\couriers\\client',
+        5 => 'app\\services\\couriers\\createshipment',
+        6 => 'app\\services\\couriers\\getstatus',
+        7 => 'app\\services\\couriers\\cancelshipment',
+        8 => 'app\\services\\couriers\\coverageareas',
+        9 => 'app\\services\\couriers\\successrate',
+        10 => 'app\\services\\couriers\\normalizestatus',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/ShipmentStatusResult.php' => 
+    array (
+      0 => '52720c994217c92ebbb2f5ab4779d713465fde17ee63f82504e38f2562f0e849',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\shipmentstatusresult',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\couriers\\__construct',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Couriers/SteadfastAdapter.php' => 
+    array (
+      0 => '2264c48ac262da6061bfb62f52c09bc4536e514d3398cba4778eb062a5e0d97f',
+      1 => 
+      array (
+        0 => 'app\\services\\couriers\\steadfastadapter',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\couriers\\__construct',
+        1 => 'app\\services\\couriers\\name',
+        2 => 'app\\services\\couriers\\requiresareamapping',
+        3 => 'app\\services\\couriers\\client',
+        4 => 'app\\services\\couriers\\createshipment',
+        5 => 'app\\services\\couriers\\getstatus',
+        6 => 'app\\services\\couriers\\cancelshipment',
+        7 => 'app\\services\\couriers\\coverageareas',
+        8 => 'app\\services\\couriers\\successrate',
+        9 => 'app\\services\\couriers\\normalizestatus',
       ),
       3 => 
       array (
