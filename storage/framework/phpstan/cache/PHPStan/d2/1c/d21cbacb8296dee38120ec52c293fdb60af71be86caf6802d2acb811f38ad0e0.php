@@ -3040,5 +3040,58 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
       ),
     ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Reporting/DashboardController.php' => 
+    array (
+      0 => 'b15169db989aa33aea636ba0d7479297659b9c01ab564a8751109cc104e61468',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\reporting\\dashboardcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\reporting\\index',
+        1 => 'app\\http\\controllers\\reporting\\orderschart',
+        2 => 'app\\http\\controllers\\reporting\\channelschart',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Reporting/ExportController.php' => 
+    array (
+      0 => '02e9322d7f74e46a615caf9be89164aa9b9109dbf162ab2c3cd6621319925386',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\reporting\\exportcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\reporting\\orders',
+        1 => 'app\\http\\controllers\\reporting\\inventory',
+        2 => 'app\\http\\controllers\\reporting\\customers',
+        3 => 'app\\http\\controllers\\reporting\\streamcsv',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Reporting/DashboardMetrics.php' => 
+    array (
+      0 => 'e6ef1835bb95dc041a502b1c96f437d749599759f639c17c40107317559ea3d6',
+      1 => 
+      array (
+        0 => 'app\\services\\reporting\\dashboardmetrics',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\reporting\\kpis',
+        1 => 'app\\services\\reporting\\courierperformance',
+        2 => 'app\\services\\reporting\\ordersovertime',
+        3 => 'app\\services\\reporting\\channelsplit',
+      ),
+      3 => 
+      array (
+      ),
+    ),
   ),
 ));

@@ -1,13 +1,18 @@
 # PROGRESS
 
-## Current milestone: M11 — Dashboard & Reporting
+## Current milestone: M12 — Public REST API
 
-- [ ] M11.1 KPI dashboard (orders, revenue, success rate, pending approvals, low stock, courier performance)
-- [ ] M11.2 Charts (orders/revenue over time, channel split) via cached endpoints
-- [ ] M11.3 CSV export for orders/inventory/customers
-- [ ] M11.4 Tests: metric queries against fixtures, export contents
+- [ ] M12.1 `api_keys` per tenant (hashed), api-key guard middleware, per-key rate limiting
+- [ ] M12.2 Endpoints: order upsert/get, products/inventory/customers bulk + get, pickup-locations, delivery-partners
+- [ ] M12.3 Versioned JSON resources, error envelope, OpenAPI spec in docs/
+- [ ] M12.4 Tests: auth failures, upsert idempotency, plan limits over API, rate limit
 
 ### Done
+
+- [x] M11.1 KPI dashboard: orders/revenue today-7d-30d, delivery success %, pending approvals, low stock, courier performance table (5-min cache)
+- [x] M11.2 Chart.js orders/revenue timeline + channel doughnut fed by cached JSON endpoints
+- [x] M11.3 Streamed CSV exports (orders w/ filters, inventory, customers)
+- [x] M11.4 Fixture-checked metric tests, chart JSON tests, export row/parity tests, isolation
 
 - [x] M10.1 SmsGateway contract; log driver + provider-agnostic HTTP driver (config-driven)
 - [x] M10.2 order_confirmed/shipped/delivered events; per-tenant toggles + template editor w/ placeholders

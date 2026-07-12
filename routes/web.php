@@ -24,6 +24,8 @@ use App\Http\Controllers\Orders\OrderDocumentController;
 use App\Http\Controllers\Products\CategoryController;
 use App\Http\Controllers\Products\ProductController;
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\Reporting\DashboardController;
+use App\Http\Controllers\Reporting\ExportController;
 use App\Http\Controllers\Shipments\BulkDispatchController;
 use App\Http\Controllers\Shipments\DispatchController;
 use App\Http\Controllers\Shipments\ShipmentController;
@@ -35,9 +37,14 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->middleware('auth')->name('dashboard');
+Route::middleware('auth')->group(function () {
+    Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
+    Route::get('/dashboard/charts/orders', [DashboardController::class, 'ordersChart'])->name('dashboard.charts.orders');
+    Route::get('/dashboard/charts/channels', [DashboardController::class, 'channelsChart'])->name('dashboard.charts.channels');
+    Route::get('/exports/orders.csv', [ExportController::class, 'orders'])->name('exports.orders');
+    Route::get('/exports/inventory.csv', [ExportController::class, 'inventory'])->name('exports.inventory');
+    Route::get('/exports/customers.csv', [ExportController::class, 'customers'])->name('exports.customers');
+});
 
 Route::middleware('auth')->group(function () {
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
