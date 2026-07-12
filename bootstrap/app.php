@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Middleware\AuthenticateApiKey;
 use App\Http\Middleware\BlockAbusiveIps;
 use App\Http\Middleware\EnsureUserIsActive;
 use App\Http\Middleware\SetCurrentTenant;
@@ -15,12 +16,14 @@ use Illuminate\View\Middleware\ShareErrorsFromSession;
 return Application::configure(basePath: dirname(__DIR__))
     ->withRouting(
         web: __DIR__.'/../routes/web.php',
+        api: __DIR__.'/../routes/api.php',
         commands: __DIR__.'/../routes/console.php',
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->alias([
             'ip.block' => BlockAbusiveIps::class,
+            'auth.apikey' => AuthenticateApiKey::class,
         ]);
 
         $middleware->web(append: [

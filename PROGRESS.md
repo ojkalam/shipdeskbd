@@ -1,13 +1,19 @@
 # PROGRESS
 
-## Current milestone: M12 — Public REST API
+## Current milestone: M13 — Hardening & Release
 
-- [ ] M12.1 `api_keys` per tenant (hashed), api-key guard middleware, per-key rate limiting
-- [ ] M12.2 Endpoints: order upsert/get, products/inventory/customers bulk + get, pickup-locations, delivery-partners
-- [ ] M12.3 Versioned JSON resources, error envelope, OpenAPI spec in docs/
-- [ ] M12.4 Tests: auth failures, upsert idempotency, plan limits over API, rate limit
+- [ ] M13.1 Full demo seeder (products, orders in all states, shipments, settlements)
+- [ ] M13.2 N+1 audit (Model::shouldBeStrict in non-prod), missing indexes, queue failure alerts
+- [ ] M13.3 Security pass: policy coverage, mass-assignment audit, webhook signatures, encrypted casts
+- [ ] M13.4 README finalized (setup, env table, sandbox how-to, deployment notes)
+- [ ] M13.5 Final Completion Gate; tag v1.0.0; push
 
 ### Done
+
+- [x] M12.1 api_keys (sha256-hashed, prefix display, revoke), auth.apikey middleware sets tenant context, per-key rate limiting (config API_RATE_LIMIT)
+- [x] M12.2 POST/GET orders (upsert by external_ref), products bulk+list, inventory bulk (absolute → ledger delta)+list, customers bulk, pickup-locations, delivery-partners
+- [x] M12.3 Versioned /api/v1 JSON resources, JSON error envelope (401/402/422/429), docs/openapi.yaml committed
+- [x] M12.4 Tests: 401 matrix, upsert idempotency, plan limits → 402, rate limit → 429, tenant scoping, spec validity/coverage, key UI
 
 - [x] M11.1 KPI dashboard: orders/revenue today-7d-30d, delivery success %, pending approvals, low stock, courier performance table (5-min cache)
 - [x] M11.2 Chart.js orders/revenue timeline + channel doughnut fed by cached JSON endpoints

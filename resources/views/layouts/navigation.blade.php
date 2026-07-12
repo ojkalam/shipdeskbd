@@ -51,6 +51,11 @@
                             {{ __('SMS') }}
                         </x-nav-link>
                     @endcan
+                    @can('api.manage')
+                        <x-nav-link :href="route('api-keys.index')" :active="request()->routeIs('api-keys.*')">
+                            {{ __('API') }}
+                        </x-nav-link>
+                    @endcan
                     @can('viewAny', \App\Models\User::class)
                         <x-nav-link :href="route('members.index')" :active="request()->routeIs('members.*')">
                             {{ __('Members') }}

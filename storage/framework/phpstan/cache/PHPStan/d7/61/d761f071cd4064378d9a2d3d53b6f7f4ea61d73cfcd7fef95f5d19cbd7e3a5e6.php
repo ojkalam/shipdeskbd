@@ -12,6 +12,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'apikey' => 'App\\Models\\ApiKey',
           'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
           'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
           'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
@@ -19,6 +20,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'httpsmsdriver' => 'App\\Services\\Sms\\HttpSmsDriver',
           'logsmsdriver' => 'App\\Services\\Sms\\LogSmsDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
+          'limit' => 'Illuminate\\Cache\\RateLimiting\\Limit',
+          'request' => 'Illuminate\\Http\\Request',
+          'ratelimiter' => 'Illuminate\\Support\\Facades\\RateLimiter',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
          'className' => 'App\\Providers\\AppServiceProvider',
@@ -42,6 +46,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'apikey' => 'App\\Models\\ApiKey',
           'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
           'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
           'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
@@ -49,6 +54,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'httpsmsdriver' => 'App\\Services\\Sms\\HttpSmsDriver',
           'logsmsdriver' => 'App\\Services\\Sms\\LogSmsDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
+          'limit' => 'Illuminate\\Cache\\RateLimiting\\Limit',
+          'request' => 'Illuminate\\Http\\Request',
+          'ratelimiter' => 'Illuminate\\Support\\Facades\\RateLimiter',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
          'className' => 'App\\Providers\\AppServiceProvider',
@@ -72,6 +80,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'apikey' => 'App\\Models\\ApiKey',
           'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
           'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
           'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
@@ -79,6 +88,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'httpsmsdriver' => 'App\\Services\\Sms\\HttpSmsDriver',
           'logsmsdriver' => 'App\\Services\\Sms\\LogSmsDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
+          'limit' => 'Illuminate\\Cache\\RateLimiting\\Limit',
+          'request' => 'Illuminate\\Http\\Request',
+          'ratelimiter' => 'Illuminate\\Support\\Facades\\RateLimiter',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
          'className' => 'App\\Providers\\AppServiceProvider',
@@ -100,7 +112,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => '030ace13652653e4d04024fe5bdaec8451b6d75f17fc77164ca40bf413ae9c4f',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => '7727bfb605391957ee9cc11604179e407c51553a88aae0c52b2e459292625779',
     ),
   ),
 ));

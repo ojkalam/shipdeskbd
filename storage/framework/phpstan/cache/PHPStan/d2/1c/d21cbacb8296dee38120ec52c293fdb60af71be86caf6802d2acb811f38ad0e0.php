@@ -36,7 +36,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => 
     array (
-      0 => '030ace13652653e4d04024fe5bdaec8451b6d75f17fc77164ca40bf413ae9c4f',
+      0 => '7727bfb605391957ee9cc11604179e407c51553a88aae0c52b2e459292625779',
       1 => 
       array (
         0 => 'app\\providers\\appserviceprovider',
@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => '1eb1c4665cf0e73662e50d0d14c2bad9e58141f6a4f89f5a8388de3d41108a20',
+      0 => 'd3ac69adcb6202af52db2b78c5cc0aa188c5ee9de21de0d7002df6d0065e3d31',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -3088,6 +3088,233 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         1 => 'app\\services\\reporting\\courierperformance',
         2 => 'app\\services\\reporting\\ordersovertime',
         3 => 'app\\services\\reporting\\channelsplit',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Api/UpsertApiOrder.php' => 
+    array (
+      0 => '721c5d9ecd53af95aa3960af2681bb649f15b009a5df498bb82ea660d4389802',
+      1 => 
+      array (
+        0 => 'app\\actions\\api\\upsertapiorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\api\\__construct',
+        1 => 'app\\actions\\api\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Api/ApiKeyController.php' => 
+    array (
+      0 => '293c5fd047ce0906c5a3a2c838a7949307e75a531ec1ec9583b1e192e89158f7',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\apikeycontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\index',
+        1 => 'app\\http\\controllers\\api\\store',
+        2 => 'app\\http\\controllers\\api\\revoke',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Api/V1/CustomerApiController.php' => 
+    array (
+      0 => '9e520aeaac75e604443fa564915ed1447ba520969bea14cda1f280edc8fc5387',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\customerapicontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\bulk',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Api/V1/InventoryApiController.php' => 
+    array (
+      0 => '82abc575cc819290884fd196cd26b0de8130ef6e22e03902458d62444329263e',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\inventoryapicontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\index',
+        1 => 'app\\http\\controllers\\api\\v1\\bulk',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Api/V1/MetaApiController.php' => 
+    array (
+      0 => 'b450cc9d6efad77cccc59e54d30b0ae22b0879210da39ffd527f84374a9727e5',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\metaapicontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\pickuplocations',
+        1 => 'app\\http\\controllers\\api\\v1\\deliverypartners',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Api/V1/OrderApiController.php' => 
+    array (
+      0 => '98a54f0aa9bb38f7b50ea1ff944592d0db16dd2b76d902c2ad809ec5907cefee',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\orderapicontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\upsert',
+        1 => 'app\\http\\controllers\\api\\v1\\show',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Api/V1/ProductApiController.php' => 
+    array (
+      0 => '76aca117fa453fd56ce0447d7fc65b69d5cfb2cb5384c82edec9f38f38c70135',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\productapicontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\api\\v1\\index',
+        1 => 'app\\http\\controllers\\api\\v1\\bulk',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/AuthenticateApiKey.php' => 
+    array (
+      0 => 'a920b85937974fdfda0d7bad34fe9b1707f09f92b2d3ec3523668c9f984e6693',
+      1 => 
+      array (
+        0 => 'app\\http\\middleware\\authenticateapikey',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\middleware\\__construct',
+        1 => 'app\\http\\middleware\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Api/BulkCustomersRequest.php' => 
+    array (
+      0 => 'f660224a367feb65a0ae0e59b5c454c7feb2dd171fac2ad711eb28c5512f11b5',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\api\\bulkcustomersrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\api\\authorize',
+        1 => 'app\\http\\requests\\api\\prepareforvalidation',
+        2 => 'app\\http\\requests\\api\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Api/BulkInventoryRequest.php' => 
+    array (
+      0 => '27c9d3adb59a24dd53969560046b43b9e30284297d520c83f91d2aef3be7d6b5',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\api\\bulkinventoryrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\api\\authorize',
+        1 => 'app\\http\\requests\\api\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Api/BulkProductsRequest.php' => 
+    array (
+      0 => 'fa904f6aabb38d2f618dcabdcd3b46455bed51a654da473f9294f4601f610876',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\api\\bulkproductsrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\api\\authorize',
+        1 => 'app\\http\\requests\\api\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Api/UpsertOrderRequest.php' => 
+    array (
+      0 => '957158dde9782b928ffba210aa9c65e805818eb8d1df91560f31a1271b3d74f0',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\api\\upsertorderrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\api\\authorize',
+        1 => 'app\\http\\requests\\api\\prepareforvalidation',
+        2 => 'app\\http\\requests\\api\\rules',
+        3 => 'app\\http\\requests\\api\\tenantid',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Resources/OrderResource.php' => 
+    array (
+      0 => '2db9591b7c359deca5b4387d39bcb3d5b5e34efc2fbc5dd5f5eb6be6bd0f14a5',
+      1 => 
+      array (
+        0 => 'app\\http\\resources\\orderresource',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\resources\\toarray',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ApiKey.php' => 
+    array (
+      0 => 'd31e69023b9ffdaa9183985325f614d7758620576beffaf2a677c5986f98b479',
+      1 => 
+      array (
+        0 => 'app\\models\\apikey',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\generate',
+        2 => 'app\\models\\findbyplainkey',
       ),
       3 => 
       array (

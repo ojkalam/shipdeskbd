@@ -33,6 +33,7 @@ class SetupTenantRoles
         'fraud.manage' => ['owner', 'admin'],
         'accounting.manage' => ['owner', 'admin'],
         'notifications.manage' => ['owner', 'admin'],
+        'api.manage' => ['owner', 'admin'],
     ];
 
     /**

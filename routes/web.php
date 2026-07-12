@@ -3,6 +3,7 @@
 use App\Http\Controllers\Accounting\CodSettlementController;
 use App\Http\Controllers\Accounting\ExpenseController;
 use App\Http\Controllers\Accounting\ProfitabilityController;
+use App\Http\Controllers\Api\ApiKeyController;
 use App\Http\Controllers\Billing\BillingController;
 use App\Http\Controllers\Billing\BkashCallbackController;
 use App\Http\Controllers\Billing\CheckoutController;
@@ -99,6 +100,10 @@ Route::middleware('auth')->group(function () {
     Route::post('/expenses', [ExpenseController::class, 'store'])->name('expenses.store');
     Route::delete('/expenses/{expense}', [ExpenseController::class, 'destroy'])->name('expenses.destroy');
     Route::get('/reports/profitability', ProfitabilityController::class)->name('reports.profitability');
+
+    Route::get('/api-keys', [ApiKeyController::class, 'index'])->name('api-keys.index');
+    Route::post('/api-keys', [ApiKeyController::class, 'store'])->name('api-keys.store');
+    Route::patch('/api-keys/{apiKey}/revoke', [ApiKeyController::class, 'revoke'])->name('api-keys.revoke');
 
     Route::get('/notifications', [NotificationSettingsController::class, 'index'])->name('notifications.index');
     Route::patch('/notifications', [NotificationSettingsController::class, 'update'])->name('notifications.update');

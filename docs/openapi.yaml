@@ -1,0 +1,282 @@
+openapi: 3.0.3
+info:
+  title: ShipDesk BD Public API
+  description: |
+    Public REST API for ShipDesk BD tenants. Authenticate every request with an
+    API key created under Settings → API, sent in the `X-API-Key` header (or as
+    a `Bearer` token). All requests are rate limited per key (default 60/min);
+    exceeding the limit returns `429`. Plan limits apply: exceeding your plan's
+    monthly order or SKU quota returns `402` with `error: plan_limit_exceeded`.
+  version: "1.0"
+servers:
+  - url: /api/v1
+security:
+  - ApiKeyHeader: []
+components:
+  securitySchemes:
+    ApiKeyHeader:
+      type: apiKey
+      in: header
+      name: X-API-Key
+  schemas:
+    Error:
+      type: object
+      properties:
+        message: { type: string }
+        errors:
+          type: object
+          additionalProperties:
+            type: array
+            items: { type: string }
+    OrderItemInput:
+      type: object
+      required: [quantity]
+      properties:
+        sku: { type: string, nullable: true, description: Matched to a variant when it exists. }
+        name: { type: string, nullable: true }
+        quantity: { type: integer, minimum: 1 }
+        unit_price: { type: number, description: BDT. Defaults to the variant price when omitted. }
+    OrderInput:
+      type: object
+      required: [external_ref, customer, items]
+      properties:
+        external_ref: { type: string, description: Your unique order reference (upsert key). }
+        customer:
+          type: object
+          required: [name, phone]
+          properties:
+            name: { type: string }
+            phone: { type: string, description: "BD mobile (01XXXXXXXXX, +88 accepted)." }
+            email: { type: string, nullable: true }
+            address_line: { type: string, nullable: true }
+            city: { type: string, nullable: true }
+            zone: { type: string, nullable: true }
+            area: { type: string, nullable: true }
+        warehouse_id: { type: integer, nullable: true, description: Defaults to the default warehouse. }
+        payment_method: { type: string, enum: [cod, prepaid], default: cod }
+        delivery_charge: { type: number, default: 0 }
+        discount: { type: number, default: 0 }
+        notes: { type: string, nullable: true }
+        items:
+          type: array
+          items: { $ref: '#/components/schemas/OrderItemInput' }
+    Order:
+      type: object
+      properties:
+        order_number: { type: string }
+        external_ref: { type: string, nullable: true }
+        channel: { type: string, enum: [manual, woocommerce, shopify, api] }
+        status: { type: string, enum: [pending, approved, packed, shipped, delivered, returned, cancelled] }
+        payment_method: { type: string, enum: [cod, prepaid] }
+        customer:
+          type: object
+          properties:
+            name: { type: string }
+            phone: { type: string }
+            address: { type: string }
+        items:
+          type: array
+          items:
+            type: object
+            properties:
+              sku: { type: string, nullable: true }
+              name: { type: string }
+              quantity: { type: integer }
+              unit_price: { type: number }
+        subtotal: { type: number }
+        delivery_charge: { type: number }
+        discount: { type: number }
+        total: { type: number }
+        cod_amount: { type: number }
+        shipments:
+          type: array
+          items:
+            type: object
+            properties:
+              courier: { type: string }
+              tracking_id: { type: string, nullable: true }
+              status: { type: string }
+        created_at: { type: string, format: date-time }
+  responses:
+    Unauthorized:
+      description: Missing or invalid API key.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    ValidationError:
+      description: Validation failed.
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    PlanLimit:
+      description: Plan limit exceeded.
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              message: { type: string }
+              error: { type: string, example: plan_limit_exceeded }
+              metric: { type: string, example: orders }
+paths:
+  /orders:
+    post:
+      summary: Upsert an order by external reference
+      description: Creates a pending order for an unknown `external_ref`; replays patch the existing order while it is still pending.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/OrderInput' }
+      responses:
+        '201':
+          description: Order created.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/Order' }
+                  created: { type: boolean }
+        '200':
+          description: Existing order patched/returned.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '402': { $ref: '#/components/responses/PlanLimit' }
+        '422': { $ref: '#/components/responses/ValidationError' }
+  /orders/{ref}:
+    get:
+      summary: Fetch an order by external reference or order number
+      parameters:
+        - name: ref
+          in: path
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: The order.
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data: { $ref: '#/components/schemas/Order' }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '404': { description: Unknown reference. }
+  /products:
+    get:
+      summary: List product variants
+      parameters:
+        - { name: sku, in: query, schema: { type: string } }
+        - { name: per_page, in: query, schema: { type: integer, default: 50, maximum: 100 } }
+      responses:
+        '200':
+          description: Paginated variants with prices in BDT.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+  /products/bulk:
+    post:
+      summary: Bulk upsert products by SKU
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [products]
+              properties:
+                products:
+                  type: array
+                  maxItems: 200
+                  items:
+                    type: object
+                    required: [sku, name, price]
+                    properties:
+                      sku: { type: string }
+                      name: { type: string }
+                      price: { type: number, description: Selling price in BDT. }
+                      cost_price: { type: number, nullable: true }
+                      variant_name: { type: string, nullable: true }
+      responses:
+        '200':
+          description: Counts of created and updated SKUs.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '402': { $ref: '#/components/responses/PlanLimit' }
+        '422': { $ref: '#/components/responses/ValidationError' }
+  /inventory:
+    get:
+      summary: List stock levels
+      parameters:
+        - { name: sku, in: query, schema: { type: string } }
+        - { name: per_page, in: query, schema: { type: integer, default: 100, maximum: 200 } }
+      responses:
+        '200':
+          description: Paginated stock levels per SKU and warehouse.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+  /inventory/bulk:
+    post:
+      summary: Bulk set absolute stock quantities by SKU
+      description: The difference against the current level is written to the stock ledger as an adjustment.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [levels]
+              properties:
+                levels:
+                  type: array
+                  maxItems: 500
+                  items:
+                    type: object
+                    required: [sku, quantity]
+                    properties:
+                      sku: { type: string }
+                      warehouse_id: { type: integer, nullable: true, description: Defaults to the default warehouse. }
+                      quantity: { type: integer, minimum: 0 }
+      responses:
+        '200':
+          description: Counts of applied and unchanged rows.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '422': { $ref: '#/components/responses/ValidationError' }
+  /customers/bulk:
+    post:
+      summary: Bulk upsert customers by phone
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [customers]
+              properties:
+                customers:
+                  type: array
+                  maxItems: 500
+                  items:
+                    type: object
+                    required: [name, phone]
+                    properties:
+                      name: { type: string }
+                      phone: { type: string }
+                      email: { type: string, nullable: true }
+                      address_line: { type: string, nullable: true }
+                      city: { type: string, nullable: true }
+                      zone: { type: string, nullable: true }
+                      area: { type: string, nullable: true }
+      responses:
+        '200':
+          description: Counts of created and updated customers.
+        '401': { $ref: '#/components/responses/Unauthorized' }
+        '422': { $ref: '#/components/responses/ValidationError' }
+  /pickup-locations:
+    get:
+      summary: List pickup locations (warehouses)
+      responses:
+        '200': { description: The tenant's warehouses. }
+        '401': { $ref: '#/components/responses/Unauthorized' }
+  /delivery-partners:
+    get:
+      summary: List connected delivery partners
+      responses:
+        '200': { description: "Active courier accounts (courier, label, id)." }
+        '401': { $ref: '#/components/responses/Unauthorized' }
