@@ -54,7 +54,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/NormalizedOrder.php' => 'df7b3a4c2e5cb9ab0d27e7e89da096ae1d7edf5f6ffb19198f92b515edc4a08e',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/NormalizedOrder.php' => '27a507c0a1988c78e32be202f56f48e43ef9729696616e6091e266ac9b1e4fc8',
     ),
   ),
 ));

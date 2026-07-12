@@ -74,6 +74,7 @@ class WooCommerceConnector implements ChannelConnector
             discountPaisa: (int) round(((float) ($payload['discount_total'] ?? 0)) * 100),
             paymentMethod: ($payload['payment_method'] ?? '') === 'cod' ? 'cod' : 'prepaid',
             notes: ($payload['customer_note'] ?? '') !== '' ? (string) $payload['customer_note'] : null,
+            sourceIp: ($payload['customer_ip_address'] ?? '') !== '' ? (string) $payload['customer_ip_address'] : null,
             raw: $payload,
         );
     }

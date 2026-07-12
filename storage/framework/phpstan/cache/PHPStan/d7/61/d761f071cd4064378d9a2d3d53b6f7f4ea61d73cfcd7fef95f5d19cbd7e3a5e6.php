@@ -12,6 +12,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
+          'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
+          'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
@@ -36,6 +39,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
+          'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
+          'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
@@ -60,6 +66,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
+          'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
+          'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
@@ -82,7 +91,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => '3689488ec5d856e23d2f8a4f90d5c9c66ff687018f97c0f72ba56e688e510e21',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => '3974f2301eaed2394d2336829c34373b8648becb1c6b1ffd63b63dad4171bca9',
     ),
   ),
 ));

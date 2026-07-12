@@ -14,8 +14,10 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
           'orderstatus' => 'App\\Enums\\OrderStatus',
           'order' => 'App\\Models\\Order',
+          'fraudscoreservice' => 'App\\Services\\Fraud\\FraudScoreService',
           'formrequest' => 'Illuminate\\Foundation\\Http\\FormRequest',
           'rule' => 'Illuminate\\Validation\\Rule',
+          'validator' => 'Illuminate\\Validation\\Validator',
         ),
          'className' => 'App\\Http\\Requests\\Orders\\TransitionOrderRequest',
          'functionName' => NULL,
@@ -40,8 +42,10 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
           'orderstatus' => 'App\\Enums\\OrderStatus',
           'order' => 'App\\Models\\Order',
+          'fraudscoreservice' => 'App\\Services\\Fraud\\FraudScoreService',
           'formrequest' => 'Illuminate\\Foundation\\Http\\FormRequest',
           'rule' => 'Illuminate\\Validation\\Rule',
+          'validator' => 'Illuminate\\Validation\\Validator',
         ),
          'className' => 'App\\Http\\Requests\\Orders\\TransitionOrderRequest',
          'functionName' => 'authorize',
@@ -66,8 +70,10 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
           'orderstatus' => 'App\\Enums\\OrderStatus',
           'order' => 'App\\Models\\Order',
+          'fraudscoreservice' => 'App\\Services\\Fraud\\FraudScoreService',
           'formrequest' => 'Illuminate\\Foundation\\Http\\FormRequest',
           'rule' => 'Illuminate\\Validation\\Rule',
+          'validator' => 'Illuminate\\Validation\\Validator',
         ),
          'className' => 'App\\Http\\Requests\\Orders\\TransitionOrderRequest',
          'functionName' => 'rules',
@@ -85,10 +91,38 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'typeAliasClassName' => NULL,
          'traitData' => NULL,
       )),
+      '2cf30e9c3c54f7443a96dcf996ca57f6' => 
+      \PHPStan\Analyser\IntermediaryNameScope::__set_state(array(
+         'namespace' => 'App\\Http\\Requests\\Orders',
+         'uses' => 
+        array (
+          'orderstatus' => 'App\\Enums\\OrderStatus',
+          'order' => 'App\\Models\\Order',
+          'fraudscoreservice' => 'App\\Services\\Fraud\\FraudScoreService',
+          'formrequest' => 'Illuminate\\Foundation\\Http\\FormRequest',
+          'rule' => 'Illuminate\\Validation\\Rule',
+          'validator' => 'Illuminate\\Validation\\Validator',
+        ),
+         'className' => 'App\\Http\\Requests\\Orders\\TransitionOrderRequest',
+         'functionName' => 'withValidator',
+         'templatePhpDocNodes' => 
+        array (
+        ),
+         'parent' => NULL,
+         'typeAliasesMap' => 
+        array (
+        ),
+         'bypassTypeAliases' => false,
+         'constUses' => 
+        array (
+        ),
+         'typeAliasClassName' => NULL,
+         'traitData' => NULL,
+      )),
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php' => '499f7d1e783a4ba74ce06b46a0b22e2378df038ebe44aec82876750ef0b5e3c7',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php' => 'f1efc40e0a1e415ee526d150565c5437e7beba2c561afd50af6d5b659bec750b',
     ),
   ),
 ));

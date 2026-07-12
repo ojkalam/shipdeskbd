@@ -13,6 +13,7 @@ use App\Models\Order;
 use App\Models\ProductVariant;
 use App\Models\User;
 use App\Models\Warehouse;
+use App\Services\Fraud\FraudScoreService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
@@ -99,7 +100,27 @@ class OrderController extends Controller
     {
         Gate::authorize('view', $order);
 
+        $fraudScore = $order->status === OrderStatus::Pending
+            ? app(FraudScoreService::class)->score($order->ship_phone)
+            : null;
+
+        $duplicates = $order->status === OrderStatus::Pending
+            ? Order::query()
+                ->whereKeyNot($order->id)
+                ->where('ship_phone', $order->ship_phone)
+                ->whereNot('status', OrderStatus::Cancelled)
+                ->where('created_at', '>=', now()->subHours((int) config('fraud.duplicate_window_hours')))
+                ->whereBetween('total_paisa', [
+                    (int) round($order->total_paisa * (1 - (float) config('fraud.duplicate_total_tolerance'))),
+                    (int) round($order->total_paisa * (1 + (float) config('fraud.duplicate_total_tolerance'))),
+                ])
+                ->latest()
+                ->get()
+            : collect();
+
         return view('orders.show', [
+            'fraudScore' => $fraudScore,
+            'duplicates' => $duplicates,
             'order' => $order->load(['customer', 'warehouse', 'assignee', 'items.variant.product', 'shipments']),
             'activities' => Activity::query()
                 ->where('subject_type', $order->getMorphClass())

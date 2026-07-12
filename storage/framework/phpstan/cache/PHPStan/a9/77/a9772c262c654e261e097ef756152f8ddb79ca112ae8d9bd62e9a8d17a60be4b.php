@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Http\Requests\Orders\TransitionOrderRequest
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-499f7d1e783a4ba74ce06b46a0b22e2378df038ebe44aec82876750ef0b5e3c7',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-f1efc40e0a1e415ee526d150565c5437e7beba2c561afd50af6d5b659bec750b',
    'data' => 
   array (
     'locatedSource' => 
@@ -26,8 +26,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 10,
-    'endLine' => 37,
+    'startLine' => 12,
+    'endLine' => 66,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Foundation\\Http\\FormRequest',
@@ -65,8 +65,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 12,
-        'endLine' => 22,
+        'startLine' => 14,
+        'endLine' => 24,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -102,8 +102,71 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return array<string, array<int, mixed>>
  */',
-        'startLine' => 27,
-        'endLine' => 36,
+        'startLine' => 29,
+        'endLine' => 39,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'App\\Http\\Requests\\Orders',
+        'declaringClassName' => 'App\\Http\\Requests\\Orders\\TransitionOrderRequest',
+        'implementingClassName' => 'App\\Http\\Requests\\Orders\\TransitionOrderRequest',
+        'currentClassName' => 'App\\Http\\Requests\\Orders\\TransitionOrderRequest',
+        'aliasName' => NULL,
+      ),
+      'withValidator' => 
+      array (
+        'name' => 'withValidator',
+        'parameters' => 
+        array (
+          'validator' => 
+          array (
+            'name' => 'validator',
+            'default' => NULL,
+            'type' => 
+            array (
+              'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+              'data' => 
+              array (
+                'name' => 'Illuminate\\Validation\\Validator',
+                'isIdentifier' => false,
+              ),
+            ),
+            'isVariadic' => false,
+            'byRef' => false,
+            'isPromoted' => false,
+            'attributes' => 
+            array (
+            ),
+            'startLine' => 44,
+            'endLine' => 44,
+            'startColumn' => 35,
+            'endColumn' => 54,
+            'parameterIndex' => 0,
+            'isOptional' => false,
+          ),
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'void',
+            'isIdentifier' => true,
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => '/**
+ * Approval gate: a red delivery-success badge requires an explicit override.
+ */',
+        'startLine' => 44,
+        'endLine' => 65,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

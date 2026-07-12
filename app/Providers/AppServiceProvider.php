@@ -2,6 +2,9 @@
 
 namespace App\Providers;
 
+use App\Services\Fraud\Contracts\FraudCheckDriver;
+use App\Services\Fraud\HttpFraudCheckDriver;
+use App\Services\Fraud\NullFraudCheckDriver;
 use App\Support\Tenancy\TenantContext;
 use Illuminate\Support\ServiceProvider;
 
@@ -13,6 +16,17 @@ class AppServiceProvider extends ServiceProvider
     public function register(): void
     {
         $this->app->singleton(TenantContext::class);
+
+        $this->app->bind(FraudCheckDriver::class, function () {
+            $driver = (string) config('fraud.driver');
+            $endpoint = config('fraud.endpoint');
+
+            if ($driver === 'null' || $driver === '' || ($driver === 'http' && ! $endpoint)) {
+                return new NullFraudCheckDriver;
+            }
+
+            return new HttpFraudCheckDriver((string) $endpoint, config('fraud.api_key'));
+        });
     }
 
     /**

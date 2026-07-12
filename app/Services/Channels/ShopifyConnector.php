@@ -89,6 +89,7 @@ class ShopifyConnector implements ChannelConnector
             discountPaisa: (int) round(((float) ($payload['total_discounts'] ?? 0)) * 100),
             paymentMethod: $isCod ? 'cod' : 'prepaid',
             notes: ($payload['note'] ?? '') !== '' ? (string) $payload['note'] : null,
+            sourceIp: ($payload['browser_ip'] ?? '') !== '' ? (string) $payload['browser_ip'] : null,
             raw: $payload,
         );
     }

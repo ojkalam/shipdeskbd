@@ -36,7 +36,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => 
     array (
-      0 => '3689488ec5d856e23d2f8a4f90d5c9c66ff687018f97c0f72ba56e688e510e21',
+      0 => '3974f2301eaed2394d2336829c34373b8648becb1c6b1ffd63b63dad4171bca9',
       1 => 
       array (
         0 => 'app\\providers\\appserviceprovider',
@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => '4b8e19ae2a3e21bc4d0ab099fe9718705a360c22b3fd5112d7ce3db39ab6bcba',
+      0 => 'fed28b9a1e19a068f746f7ca34a08cb7a5b3bf70c7946793ccd1fc6c1c1901af',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -1787,7 +1787,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Orders/OrderController.php' => 
     array (
-      0 => 'c0833a4ba3bfd9fa0b31b3a0d4391ca32e7b8220d377224ce00db9ef64b85d10',
+      0 => '70cabbddabb875bca713db9f5bd487aa4621225ea6f1eef623c2df2faf3bb4ad',
       1 => 
       array (
         0 => 'app\\http\\controllers\\orders\\ordercontroller',
@@ -1840,7 +1840,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Orders/TransitionOrderRequest.php' => 
     array (
-      0 => '499f7d1e783a4ba74ce06b46a0b22e2378df038ebe44aec82876750ef0b5e3c7',
+      0 => 'f1efc40e0a1e415ee526d150565c5437e7beba2c561afd50af6d5b659bec750b',
       1 => 
       array (
         0 => 'app\\http\\requests\\orders\\transitionorderrequest',
@@ -1849,6 +1849,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
         0 => 'app\\http\\requests\\orders\\authorize',
         1 => 'app\\http\\requests\\orders\\rules',
+        2 => 'app\\http\\requests\\orders\\withvalidator',
       ),
       3 => 
       array (
@@ -2406,7 +2407,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Channels/UpsertChannelOrder.php' => 
     array (
-      0 => '59dd1edfc03e307d9a69d1f5593d324cde03f5a81035ae27f4c1d7f335703616',
+      0 => '1e688d787c0098cb14615beb4d8dbd6d88b92c84badd51b9b104bb090df66026',
       1 => 
       array (
         0 => 'app\\actions\\channels\\upsertchannelorder',
@@ -2615,7 +2616,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/NormalizedOrder.php' => 
     array (
-      0 => 'df7b3a4c2e5cb9ab0d27e7e89da096ae1d7edf5f6ffb19198f92b515edc4a08e',
+      0 => '27a507c0a1988c78e32be202f56f48e43ef9729696616e6091e266ac9b1e4fc8',
       1 => 
       array (
         0 => 'app\\services\\channels\\normalizedorder',
@@ -2630,7 +2631,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/ShopifyConnector.php' => 
     array (
-      0 => 'a6434a60fda759b3b973d9b1f600c8b16287af5b3757178d112b01dc04f57b1f',
+      0 => '279aefe03dc4075ca6640b48995664e7fc970a996e7bc1bbf935838913e6d63d',
       1 => 
       array (
         0 => 'app\\services\\channels\\shopifyconnector',
@@ -2652,7 +2653,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/WooCommerceConnector.php' => 
     array (
-      0 => 'a9bea9a5812ddd06384f74fb8ae576e5660c32bd8c1951875ac07968ca74c29f',
+      0 => 'aca76f224e27bdc8b9a90338864b95ef43a7a958dfb57fd5262f395dfc915c78',
       1 => 
       array (
         0 => 'app\\services\\channels\\woocommerceconnector',
@@ -2666,6 +2667,150 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         4 => 'app\\services\\channels\\registerwebhooks',
         5 => 'app\\services\\channels\\fetchrecentorders',
         6 => 'app\\services\\channels\\pushstock',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Fraud/IpBlockController.php' => 
+    array (
+      0 => '1339dc7bd35b9a61cbd13c0f625df2cad51a202734c89487e545853e3fd4b89d',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\fraud\\ipblockcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\fraud\\index',
+        1 => 'app\\http\\controllers\\fraud\\store',
+        2 => 'app\\http\\controllers\\fraud\\destroy',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Middleware/BlockAbusiveIps.php' => 
+    array (
+      0 => '161bf883070848aa247998d8c173211e98be68e0b00aa4106523f265c7a9bcfc',
+      1 => 
+      array (
+        0 => 'app\\http\\middleware\\blockabusiveips',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\middleware\\handle',
+        1 => 'app\\http\\middleware\\resolvetenantid',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/IpBlock.php' => 
+    array (
+      0 => '3f48075fadd321f40bbb2f240bd9537de5841c0619b728a0b8a3847760a90f1f',
+      1 => 
+      array (
+        0 => 'app\\models\\ipblock',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\isblocked',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PhoneRiskCache.php' => 
+    array (
+      0 => '1055615f028a29bb51cb78bd1e5eb82f97b62dd911f9a85dfb5e83dde4a52b0d',
+      1 => 
+      array (
+        0 => 'app\\models\\phoneriskcache',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\isfresh',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Fraud/Contracts/FraudCheckDriver.php' => 
+    array (
+      0 => 'fd710d8e963d88583f8f120d90a5d60301209d0e30092735fcc1516e59b32cb6',
+      1 => 
+      array (
+        0 => 'app\\services\\fraud\\contracts\\fraudcheckdriver',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\fraud\\contracts\\history',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Fraud/FraudScore.php' => 
+    array (
+      0 => '35c09e6a4db11bc4184d1282263319056b50e596fde70e4094c3a5407ae5b810',
+      1 => 
+      array (
+        0 => 'app\\services\\fraud\\fraudscore',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\fraud\\__construct',
+        1 => 'app\\services\\fraud\\band',
+        2 => 'app\\services\\fraud\\unknown',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Fraud/FraudScoreService.php' => 
+    array (
+      0 => 'b494ce0c471099e529f55b56cc3e4ce0f165ab6ff6ba2eec6fbea7337bae4429',
+      1 => 
+      array (
+        0 => 'app\\services\\fraud\\fraudscoreservice',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\fraud\\__construct',
+        1 => 'app\\services\\fraud\\score',
+        2 => 'app\\services\\fraud\\fromcache',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Fraud/HttpFraudCheckDriver.php' => 
+    array (
+      0 => '5e707a7fc4de399eb2b27468c145b747c83ef4e556babb0da7b5d39994d33b67',
+      1 => 
+      array (
+        0 => 'app\\services\\fraud\\httpfraudcheckdriver',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\fraud\\__construct',
+        1 => 'app\\services\\fraud\\history',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Fraud/NullFraudCheckDriver.php' => 
+    array (
+      0 => '14c0a2cd4093f267c31cb529607d9d1fa2e99876b3da256bcc4c89758ea8b1e3',
+      1 => 
+      array (
+        0 => 'app\\services\\fraud\\nullfraudcheckdriver',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\fraud\\history',
       ),
       3 => 
       array (

@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Middleware\BlockAbusiveIps;
 use App\Http\Middleware\EnsureUserIsActive;
 use App\Http\Middleware\SetCurrentTenant;
 use Illuminate\Auth\Middleware\Authenticate;
@@ -18,6 +19,10 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        $middleware->alias([
+            'ip.block' => BlockAbusiveIps::class,
+        ]);
+
         $middleware->web(append: [
             SetCurrentTenant::class,
             EnsureUserIsActive::class,

@@ -75,6 +75,7 @@ class UpsertChannelOrder
             'delivery_charge_paisa' => $normalized->deliveryChargePaisa,
             'discount_paisa' => $normalized->discountPaisa,
             'notes' => $normalized->notes,
+            'source_ip' => $normalized->sourceIp,
         ]);
     }
 

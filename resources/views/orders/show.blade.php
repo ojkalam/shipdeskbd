@@ -34,6 +34,55 @@
             @if ($errors->has('dispatch'))
                 <div class="p-4 bg-red-100 text-red-800 rounded-md">{{ $errors->first('dispatch') }}</div>
             @endif
+            @if ($errors->has('risk'))
+                <div class="p-4 bg-red-100 text-red-800 rounded-md">{{ $errors->first('risk') }}</div>
+            @endif
+
+            @if ($fraudScore !== null || $duplicates->isNotEmpty())
+                <div class="bg-white shadow-sm sm:rounded-lg p-6 space-y-3">
+                    @if ($fraudScore !== null)
+                        <div class="flex items-center gap-3">
+                            <h3 class="text-lg font-medium text-gray-900">{{ __('Delivery success meter') }}</h3>
+                            @php $band = $fraudScore->band(); @endphp
+                            <span @class([
+                                'px-3 py-1 text-sm rounded-full font-medium',
+                                'bg-green-100 text-green-800' => $band === 'green',
+                                'bg-yellow-100 text-yellow-800' => $band === 'yellow',
+                                'bg-red-100 text-red-800' => $band === 'red',
+                                'bg-gray-200 text-gray-600' => $band === 'unknown',
+                            ])>
+                                @if ($band === 'unknown')
+                                    {{ __('No history') }}
+                                @else
+                                    {{ number_format($fraudScore->successRate * 100) }}% {{ __('success') }}
+                                @endif
+                            </span>
+                            @if ($fraudScore->total > 0)
+                                <span class="text-sm text-gray-500">
+                                    {{ $fraudScore->delivered }}/{{ $fraudScore->total }} {{ __('delivered') }},
+                                    {{ $fraudScore->returned }} {{ __('returned') }}
+                                </span>
+                            @endif
+                        </div>
+                    @endif
+
+                    @if ($duplicates->isNotEmpty())
+                        <div class="p-3 bg-yellow-50 text-yellow-800 rounded-md text-sm">
+                            <p class="font-medium">{{ __('Possible duplicate order!') }}</p>
+                            <ul class="mt-1 space-y-0.5">
+                                @foreach ($duplicates as $duplicate)
+                                    <li>
+                                        <a href="{{ route('orders.show', $duplicate) }}" class="underline font-mono text-xs">{{ $duplicate->order_number }}</a>
+                                        — ৳{{ number_format($duplicate->total_paisa / 100, 2) }},
+                                        {{ $duplicate->created_at->diffForHumans() }},
+                                        {{ ucfirst($duplicate->status->value) }}
+                                    </li>
+                                @endforeach
+                            </ul>
+                        </div>
+                    @endif
+                </div>
+            @endif
 
             <div class="grid gap-6 lg:grid-cols-3">
                 <div class="lg:col-span-2 space-y-6">
@@ -192,6 +241,12 @@
                                 <form method="POST" action="{{ route('orders.transition', $order) }}" class="space-y-2">
                                     @csrf
                                     <input type="hidden" name="status" value="{{ $target->value }}">
+                                    @if ($target === \App\Enums\OrderStatus::Approved && $fraudScore?->band() === 'red')
+                                        <label class="flex items-center text-sm text-red-700">
+                                            <input type="checkbox" name="override_risk" value="1" class="rounded border-red-300 me-2">
+                                            {{ __('Approve anyway despite poor delivery history') }}
+                                        </label>
+                                    @endif
                                     @if ($target === \App\Enums\OrderStatus::Returned)
                                         <select name="restore_warehouse_id" class="block w-full border-gray-300 rounded-md shadow-sm text-sm">
                                             @foreach ($warehouses as $warehouse)

@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Channels/UpsertChannelOrder.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Actions\Channels\UpsertChannelOrder
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-59dd1edfc03e307d9a69d1f5593d324cde03f5a81035ae27f4c1d7f335703616',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-1e688d787c0098cb14615beb4d8dbd6d88b92c84badd51b9b104bb090df66026',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 15,
-    'endLine' => 96,
+    'endLine' => 97,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -206,7 +206,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  * for a known ref patch instead of duplicating.
  */',
         'startLine' => 24,
-        'endLine' => 79,
+        'endLine' => 80,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -244,8 +244,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 86,
-            'endLine' => 86,
+            'startLine' => 87,
+            'endLine' => 87,
             'startColumn' => 37,
             'endColumn' => 65,
             'parameterIndex' => 0,
@@ -270,8 +270,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 86,
-            'endLine' => 86,
+            'startLine' => 87,
+            'endLine' => 87,
             'startColumn' => 68,
             'endColumn' => 94,
             'parameterIndex' => 1,
@@ -296,8 +296,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  * a deterministic numeric placeholder so dedupe-by-phone still works and
  * replays hit the same customer.
  */',
-        'startLine' => 86,
-        'endLine' => 95,
+        'startLine' => 87,
+        'endLine' => 96,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

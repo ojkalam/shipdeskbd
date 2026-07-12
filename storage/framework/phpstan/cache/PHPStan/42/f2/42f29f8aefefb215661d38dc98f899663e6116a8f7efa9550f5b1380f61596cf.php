@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/NormalizedOrder.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Services\Channels\NormalizedOrder
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-df7b3a4c2e5cb9ab0d27e7e89da096ae1d7edf5f6ffb19198f92b515edc4a08e',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-27a507c0a1988c78e32be202f56f48e43ef9729696616e6091e266ac9b1e4fc8',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 5,
-    'endLine' => 22,
+    'endLine' => 23,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -278,6 +278,68 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
       ),
+      'sourceIp' => 
+      array (
+        'declaringClassName' => 'App\\Services\\Channels\\NormalizedOrder',
+        'implementingClassName' => 'App\\Services\\Channels\\NormalizedOrder',
+        'name' => 'sourceIp',
+        'modifiers' => 2177,
+        'type' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionUnionType',
+          'data' => 
+          array (
+            'types' => 
+            array (
+              0 => 
+              array (
+                'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+                'data' => 
+                array (
+                  'name' => 'string',
+                  'isIdentifier' => true,
+                ),
+              ),
+              1 => 
+              array (
+                'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+                'data' => 
+                array (
+                  'name' => 'null',
+                  'isIdentifier' => true,
+                ),
+              ),
+            ),
+          ),
+        ),
+        'default' => 
+        array (
+          'code' => 'null',
+          'attributes' => 
+          array (
+            'startLine' => 20,
+            'endLine' => 20,
+            'startTokenPos' => 99,
+            'startFilePos' => 745,
+            'endTokenPos' => 99,
+            'endFilePos' => 748,
+          ),
+        ),
+        'docComment' => NULL,
+        'attributes' => 
+        array (
+        ),
+        'startLine' => 20,
+        'endLine' => 20,
+        'startColumn' => 9,
+        'endColumn' => 48,
+        'isPromoted' => true,
+        'declaredAtCompileTime' => true,
+        'immediateVirtual' => false,
+        'immediateHooks' => 
+        array (
+        ),
+      ),
       'raw' => 
       array (
         'declaringClassName' => 'App\\Services\\Channels\\NormalizedOrder',
@@ -298,20 +360,20 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '[]',
           'attributes' => 
           array (
-            'startLine' => 20,
-            'endLine' => 20,
-            'startTokenPos' => 98,
-            'startFilePos' => 738,
-            'endTokenPos' => 99,
-            'endFilePos' => 739,
+            'startLine' => 21,
+            'endLine' => 21,
+            'startTokenPos' => 112,
+            'startFilePos' => 788,
+            'endTokenPos' => 113,
+            'endFilePos' => 789,
           ),
         ),
         'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 20,
-        'endLine' => 20,
+        'startLine' => 21,
+        'endLine' => 21,
         'startColumn' => 9,
         'endColumn' => 39,
         'isPromoted' => true,
@@ -530,6 +592,63 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'parameterIndex' => 6,
             'isOptional' => false,
           ),
+          'sourceIp' => 
+          array (
+            'name' => 'sourceIp',
+            'default' => 
+            array (
+              'code' => 'null',
+              'attributes' => 
+              array (
+                'startLine' => 20,
+                'endLine' => 20,
+                'startTokenPos' => 99,
+                'startFilePos' => 745,
+                'endTokenPos' => 99,
+                'endFilePos' => 748,
+              ),
+            ),
+            'type' => 
+            array (
+              'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionUnionType',
+              'data' => 
+              array (
+                'types' => 
+                array (
+                  0 => 
+                  array (
+                    'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+                    'data' => 
+                    array (
+                      'name' => 'string',
+                      'isIdentifier' => true,
+                    ),
+                  ),
+                  1 => 
+                  array (
+                    'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+                    'data' => 
+                    array (
+                      'name' => 'null',
+                      'isIdentifier' => true,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+            'isVariadic' => false,
+            'byRef' => false,
+            'isPromoted' => true,
+            'attributes' => 
+            array (
+            ),
+            'startLine' => 20,
+            'endLine' => 20,
+            'startColumn' => 9,
+            'endColumn' => 48,
+            'parameterIndex' => 7,
+            'isOptional' => true,
+          ),
           'raw' => 
           array (
             'name' => 'raw',
@@ -538,12 +657,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
               'code' => '[]',
               'attributes' => 
               array (
-                'startLine' => 20,
-                'endLine' => 20,
-                'startTokenPos' => 98,
-                'startFilePos' => 738,
-                'endTokenPos' => 99,
-                'endFilePos' => 739,
+                'startLine' => 21,
+                'endLine' => 21,
+                'startTokenPos' => 112,
+                'startFilePos' => 788,
+                'endTokenPos' => 113,
+                'endFilePos' => 789,
               ),
             ),
             'type' => 
@@ -561,11 +680,11 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 20,
-            'endLine' => 20,
+            'startLine' => 21,
+            'endLine' => 21,
             'startColumn' => 9,
             'endColumn' => 39,
-            'parameterIndex' => 7,
+            'parameterIndex' => 8,
             'isOptional' => true,
           ),
         ),
@@ -580,7 +699,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  * @param  array<string, mixed>  $raw
  */',
         'startLine' => 12,
-        'endLine' => 21,
+        'endLine' => 22,
         'startColumn' => 5,
         'endColumn' => 8,
         'couldThrow' => false,

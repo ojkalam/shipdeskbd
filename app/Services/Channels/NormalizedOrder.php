@@ -17,6 +17,7 @@ class NormalizedOrder
         public readonly int $discountPaisa,
         public readonly string $paymentMethod, // cod | prepaid
         public readonly ?string $notes,
+        public readonly ?string $sourceIp = null,
         public readonly array $raw = [],
     ) {}
 }

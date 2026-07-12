@@ -36,6 +36,11 @@
                     <x-nav-link :href="route('channels.index')" :active="request()->routeIs('channels.*')">
                         {{ __('Channels') }}
                     </x-nav-link>
+                    @can('fraud.manage')
+                        <x-nav-link :href="route('fraud.index')" :active="request()->routeIs('fraud.*')">
+                            {{ __('Fraud') }}
+                        </x-nav-link>
+                    @endcan
                     @can('viewAny', \App\Models\User::class)
                         <x-nav-link :href="route('members.index')" :active="request()->routeIs('members.*')">
                             {{ __('Members') }}

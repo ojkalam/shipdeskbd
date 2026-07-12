@@ -1,13 +1,18 @@
 # PROGRESS
 
-## Current milestone: M8 — Fraud Prevention & Order Approval
+## Current milestone: M9 — COD Reconciliation & Accounting
 
-- [ ] M8.1 `ip_blocks` middleware on public ingest paths; per-order captured IP
-- [ ] M8.2 Delivery Success Meter: FraudScoreService + phone_risk_cache + badge
-- [ ] M8.3 Approval workflow: risk badge + duplicate-order warning on approval screen
-- [ ] M8.4 Tests: scoring math, cache TTL, blocked-IP rejection, approval gate
+- [ ] M9.1 `cod_settlements` + shipment pivot; payout matching + variance report
+- [ ] M9.2 `expenses` CRUD
+- [ ] M9.3 Per-channel profitability report (revenue − COGS − delivery fees − expenses)
+- [ ] M9.4 Tests: settlement math, variance detection, report fixtures
 
 ### Done
+
+- [x] M8.1 ip_blocks (global + tenant) + ip.block middleware on webhook ingest; buyer IP captured from Woo/Shopify payloads
+- [x] M8.2 FraudScoreService: pluggable checker driver (null/http), phone_risk_cache w/ TTL, stale-cache fallback, green/yellow/red bands
+- [x] M8.3 Approval screen: success meter badge, duplicate-order warning (same phone ±10% total in 24h), red requires explicit override
+- [x] M8.4 Tests: band math, cache TTL/refetch, checker outage fallback, blocked-IP 403+log, approval gate, IP capture
 
 - [x] M7.1 channel_connections (encrypted creds, webhook secrets, sync state)
 - [x] M7.2 WooCommerce connector: HMAC webhook verify, webhook registration, order map, stock push by SKU

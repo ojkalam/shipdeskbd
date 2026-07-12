@@ -8,6 +8,7 @@ use App\Http\Controllers\Channels\ChannelConnectionController;
 use App\Http\Controllers\Couriers\CourierAccountController;
 use App\Http\Controllers\Customers\CustomerController;
 use App\Http\Controllers\Customers\MergeCustomerController;
+use App\Http\Controllers\Fraud\IpBlockController;
 use App\Http\Controllers\Inventory\InventoryController;
 use App\Http\Controllers\Inventory\PurchaseOrderController;
 use App\Http\Controllers\Inventory\WarehouseController;
@@ -79,6 +80,10 @@ Route::middleware('auth')->group(function () {
     Route::patch('/couriers/{account}/toggle', [CourierAccountController::class, 'toggle'])->name('couriers.toggle');
     Route::post('/couriers/{account}/sync-areas', [CourierAccountController::class, 'syncAreas'])->name('couriers.sync-areas');
 
+    Route::get('/fraud', [IpBlockController::class, 'index'])->name('fraud.index');
+    Route::post('/fraud/ip-blocks', [IpBlockController::class, 'store'])->name('fraud.ip-blocks.store');
+    Route::delete('/fraud/ip-blocks/{ipBlock}', [IpBlockController::class, 'destroy'])->name('fraud.ip-blocks.destroy');
+
     Route::get('/channels', [ChannelConnectionController::class, 'index'])->name('channels.index');
     Route::post('/channels', [ChannelConnectionController::class, 'store'])->name('channels.store');
     Route::post('/channels/{connection}/resync', [ChannelConnectionController::class, 'resync'])->name('channels.resync');
@@ -115,10 +120,12 @@ Route::get('/billing/callbacks/bkash', BkashCallbackController::class)
 
 // Courier status webhooks (secret-verified per account, CSRF-exempt).
 Route::post('/webhooks/couriers/{courierAccount}', CourierWebhookController::class)
+    ->middleware('ip.block')
     ->name('webhooks.couriers');
 
 // Store order webhooks (signature-verified per connection, CSRF-exempt).
 Route::post('/webhooks/channels/{channelConnection}', ChannelWebhookController::class)
+    ->middleware('ip.block')
     ->name('webhooks.channels');
 
 Route::middleware('guest')->group(function () {
