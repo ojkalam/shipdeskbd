@@ -2,6 +2,8 @@
 
 namespace App\Providers;
 
+use App\Models\ProductVariant;
+use App\Models\PurchaseOrder;
 use App\Models\Tenant;
 use App\Models\TenantInvitation;
 use App\Models\User;
@@ -42,6 +44,20 @@ class BillingServiceProvider extends ServiceProvider
                     ->count();
 
                 return $members + $pendingInvitations;
+            });
+
+            $meters->register('skus', function (Tenant $tenant): int {
+                return ProductVariant::withoutGlobalScopes()
+                    ->where('tenant_id', $tenant->id)
+                    ->where('is_active', true)
+                    ->count();
+            });
+
+            $meters->register('purchase_orders', function (Tenant $tenant): int {
+                return PurchaseOrder::withoutGlobalScopes()
+                    ->where('tenant_id', $tenant->id)
+                    ->where('created_at', '>=', now()->startOfMonth())
+                    ->count();
             });
 
             return $meters;

@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Providers\BillingServiceProvider
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-a302c9775b29966d80a038ccf391d5c3344e74114f09e53d8981d6cca9c0e423',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-656ae5bd4833894f6996f44d6c9bfd09bf1441de776def38a011db7e9ec25a95',
    'data' => 
   array (
     'locatedSource' => 
@@ -26,8 +26,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 14,
-    'endLine' => 50,
+    'startLine' => 16,
+    'endLine' => 66,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Support\\ServiceProvider',
@@ -65,8 +65,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 16,
-        'endLine' => 49,
+        'startLine' => 18,
+        'endLine' => 65,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

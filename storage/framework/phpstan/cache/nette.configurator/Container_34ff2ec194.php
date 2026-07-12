@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
+class Container_34ff2ec194 extends _PHPStan_02959ca10\Nette\DI\Container
 {
 	protected $tags = [
 		'phpstan.broker.allowedSubTypesClassReflectionExtension' => ['017' => true, '018' => true],
@@ -5922,7 +5922,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_509f779aad $container)
+			public function __construct(Container_34ff2ec194 $container)
 			{
 				$this->container = $container;
 			}
@@ -5970,7 +5970,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_509f779aad $container)
+			public function __construct(Container_34ff2ec194 $container)
 			{
 				$this->container = $container;
 			}
@@ -6028,7 +6028,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_509f779aad $container)
+			public function __construct(Container_34ff2ec194 $container)
 			{
 				$this->container = $container;
 			}
@@ -6095,7 +6095,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_509f779aad $container)
+			public function __construct(Container_34ff2ec194 $container)
 			{
 				$this->container = $container;
 			}
@@ -6115,7 +6115,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_509f779aad $container)
+			public function __construct(Container_34ff2ec194 $container)
 			{
 				$this->container = $container;
 			}
@@ -6140,7 +6140,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_509f779aad $container)
+			public function __construct(Container_34ff2ec194 $container)
 			{
 				$this->container = $container;
 			}
@@ -6160,7 +6160,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_509f779aad $container)
+			public function __construct(Container_34ff2ec194 $container)
 			{
 				$this->container = $container;
 			}
@@ -6180,7 +6180,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_509f779aad $container)
+			public function __construct(Container_34ff2ec194 $container)
 			{
 				$this->container = $container;
 			}
@@ -9701,7 +9701,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 	}
 
 
-	public function createServiceContainer(): Container_509f779aad
+	public function createServiceContainer(): Container_34ff2ec194
 	{
 		return $this;
 	}
@@ -10355,36 +10355,33 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 				'SSLCOMMERZ_STORE_ID' => '',
 				'DB_HOST' => '127.0.0.1',
 				'LOG_STACK' => 'single',
-				'VSCODE_CRASH_REPORTER_PROCESS_TYPE' => 'extensionHost',
-				'CLAUDE_CODE_ENTRYPOINT' => 'claude-vscode',
 				'CLAUDE_EFFORT' => 'high',
-				'PHP_BINARY' => '/opt/homebrew/Cellar/php/8.5.8/bin/php',
-				'COMPOSER_BINARY' => '/opt/homebrew/Cellar/composer/2.10.2/bin/composer',
+				'CLAUDE_CODE_ENTRYPOINT' => 'claude-vscode',
+				'VSCODE_CRASH_REPORTER_PROCESS_TYPE' => 'extensionHost',
 				'SHELL' => '/bin/zsh',
 				'BKASH_SANDBOX' => 'true',
 				'SESSION_DOMAIN' => 'null',
 				'CLICOLOR' => '1',
 				'CACHE_STORE' => 'redis',
 				'DB_PORT' => '5432',
-				'HOMEBREW_REPOSITORY' => '/opt/homebrew',
-				'TMPDIR' => '/var/folders/p5/rptt1v612f159crcjx2qw8rr0000gn/T/',
 				'CLAUDE_CODE_CHILD_SESSION' => '1',
+				'TMPDIR' => '/var/folders/p5/rptt1v612f159crcjx2qw8rr0000gn/T/',
+				'HOMEBREW_REPOSITORY' => '/opt/homebrew',
 				'SESSION_DRIVER' => 'database',
 				'REDX_SANDBOX' => 'true',
 				'APP_FALLBACK_LOCALE' => 'en',
 				'FPATH' => '/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions',
 				'LOG_DEPRECATIONS_CHANNEL' => 'null',
-				'MallocNanoZone' => '0',
 				'CLAUDE_AGENT_SDK_VERSION' => '0.3.207',
+				'MallocNanoZone' => '0',
 				'PATHAO_SANDBOX' => 'true',
 				'APP_NAME' => 'ShipDeskBD',
 				'SSLCOMMERZ_SANDBOX' => 'true',
 				'PNPM_HOME' => '/Users/kalam/Library/pnpm',
 				'PATHAO_USERNAME' => '',
 				'MAIL_USERNAME' => 'null',
-				'GIT_TERMINAL_PROMPT' => '0',
-				'AI_AGENT' => 'claude-code_2-1-207_agent',
 				'GIT_EDITOR' => 'true',
+				'AI_AGENT' => 'claude-code_2-1-207_agent',
 				'USER' => 'kalam',
 				'COMMAND_MODE' => 'unix2003',
 				'SSH_AUTH_SOCK' => '/var/run/com.apple.launchd.OGE6xKNjDu/Listeners',
@@ -10405,7 +10402,7 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 				'MAIL_MAILER' => 'log',
 				'BKASH_PASSWORD' => '',
 				'DB_CONNECTION' => 'pgsql',
-				'PATH' => '/Users/kalam/Allprojects/toloapps/shipdeskbd/vendor/bin:/Users/kalam/.bun/bin:/Users/kalam/.local/bin:/opt/homebrew/opt/postgresql@16/bin:/usr/local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Users/kalam/.bun/bin:/Users/kalam/.local/bin:/opt/homebrew/opt/postgresql@16/bin:/Users/kalam/Library/pnpm',
+				'PATH' => '/Users/kalam/.bun/bin:/Users/kalam/.local/bin:/opt/homebrew/opt/postgresql@16/bin:/usr/local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Users/kalam/.bun/bin:/Users/kalam/.local/bin:/opt/homebrew/opt/postgresql@16/bin:/Users/kalam/Library/pnpm',
 				'REDX_ACCESS_TOKEN' => '',
 				'DB_DATABASE' => 'shipdeskbd',
 				'MCP_CONNECTION_NONBLOCKING' => 'true',
@@ -10420,7 +10417,6 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 				'VSCODE_HANDLES_UNCAUGHT_ERRORS' => 'true',
 				'VSCODE_ESM_ENTRYPOINT' => 'vs/workbench/api/node/extensionHostProcess',
 				'BROADCAST_CONNECTION' => 'log',
-				'COMPOSER_DEV_MODE' => '1',
 				'LANG' => 'C.UTF-8',
 				'SESSION_PATH' => '/',
 				'XPC_FLAGS' => '0x0',
@@ -10429,19 +10425,18 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 				'LINES' => '50',
 				'MACH_PORT_RENDEZVOUS_PEER_VALDATION' => '1',
 				'SMS_API_KEY' => '',
-				'XPC_SERVICE_NAME' => '0',
 				'CLAUDE_CODE_ENABLE_TASKS' => '0',
+				'XPC_SERVICE_NAME' => '0',
 				'SHELL_VERBOSITY' => '0',
 				'REDIS_PORT' => '6379',
 				'DB_USERNAME' => 'kalam',
 				'LOG_LEVEL' => 'debug',
-				'HOME' => '/Users/kalam',
-				'SHLVL' => '3',
 				'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING' => 'true',
+				'SHLVL' => '2',
+				'HOME' => '/Users/kalam',
 				'STEADFAST_SECRET_KEY' => '',
-				'LANGUAGE' => 'C',
-				'VSCODE_NLS_CONFIG' => '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/Applications/Visual Studio Code.app/Contents/Resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}',
 				'CLAUDE_CODE_EXECPATH' => '/Users/kalam/.vscode/extensions/anthropic.claude-code-2.1.207-darwin-arm64/resources/native-binary/claude',
+				'VSCODE_NLS_CONFIG' => '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/Applications/Visual Studio Code.app/Contents/Resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}',
 				'VITE_APP_NAME' => 'ShipDeskBD',
 				'HOMEBREW_PREFIX' => '/opt/homebrew',
 				'LOG_CHANNEL' => 'stack',
@@ -10449,8 +10444,8 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 				'FRAUD_CHECK_DRIVER' => 'null',
 				'MAIL_SCHEME' => 'null',
 				'APP_TIMEZONE' => 'Asia/Dhaka',
-				'VSCODE_CODE_CACHE_PATH' => '/Users/kalam/Library/Application Support/Code/CachedData/fc3def6774c76082adf699d366f31a557ce5573f',
 				'VSCODE_IPC_HOOK' => '/Users/kalam/Library/Application Support/Code/1.12-main.sock',
+				'VSCODE_CODE_CACHE_PATH' => '/Users/kalam/Library/Application Support/Code/CachedData/fc3def6774c76082adf699d366f31a557ce5573f',
 				'FRAUD_CHECK_API_KEY' => '',
 				'BKASH_APP_SECRET' => '',
 				'SESSION_LIFETIME' => '120',
@@ -10460,15 +10455,15 @@ class Container_509f779aad extends _PHPStan_02959ca10\Nette\DI\Container
 				'QUEUE_CONNECTION' => 'redis',
 				'VSCODE_PID' => '65921',
 				'APP_ENV' => 'local',
-				'HOMEBREW_CELLAR' => '/opt/homebrew/Cellar',
-				'INFOPATH' => '/opt/homebrew/share/info:',
 				'CLAUDE_CODE_SESSION_ID' => '9b738579-8050-44dc-afc5-cc5d51fc6706',
+				'INFOPATH' => '/opt/homebrew/share/info:',
+				'HOMEBREW_CELLAR' => '/opt/homebrew/Cellar',
 				'BKASH_USERNAME' => '',
 				'BCRYPT_ROUNDS' => '12',
 				'SMS_SENDER_ID' => '',
 				'OSLogRateLimit' => '64',
-				'VSCODE_CWD' => '/',
 				'CLAUDECODE' => '1',
+				'VSCODE_CWD' => '/',
 				'MAIL_HOST' => '127.0.0.1',
 				'APP_MAINTENANCE_DRIVER' => 'file',
 			],

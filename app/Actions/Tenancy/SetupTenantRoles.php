@@ -19,6 +19,9 @@ class SetupTenantRoles
     public const PERMISSIONS = [
         'members.manage' => ['owner', 'admin'],
         'billing.manage' => ['owner'],
+        'products.manage' => ['owner', 'admin'],
+        'inventory.manage' => ['owner', 'admin', 'staff'],
+        'purchase_orders.manage' => ['owner', 'admin'],
     ];
 
     /**

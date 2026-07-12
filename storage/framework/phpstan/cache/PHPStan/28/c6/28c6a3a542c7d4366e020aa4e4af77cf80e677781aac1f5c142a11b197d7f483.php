@@ -15,6 +15,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'tenantrole' => 'App\\Enums\\TenantRole',
           'tenant' => 'App\\Models\\Tenant',
           'user' => 'App\\Models\\User',
+          'warehouse' => 'App\\Models\\Warehouse',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'db' => 'Illuminate\\Support\\Facades\\DB',
           'hash' => 'Illuminate\\Support\\Facades\\Hash',
@@ -44,6 +45,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'tenantrole' => 'App\\Enums\\TenantRole',
           'tenant' => 'App\\Models\\Tenant',
           'user' => 'App\\Models\\User',
+          'warehouse' => 'App\\Models\\Warehouse',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'db' => 'Illuminate\\Support\\Facades\\DB',
           'hash' => 'Illuminate\\Support\\Facades\\Hash',
@@ -73,6 +75,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'tenantrole' => 'App\\Enums\\TenantRole',
           'tenant' => 'App\\Models\\Tenant',
           'user' => 'App\\Models\\User',
+          'warehouse' => 'App\\Models\\Warehouse',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'db' => 'Illuminate\\Support\\Facades\\DB',
           'hash' => 'Illuminate\\Support\\Facades\\Hash',
@@ -102,6 +105,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'tenantrole' => 'App\\Enums\\TenantRole',
           'tenant' => 'App\\Models\\Tenant',
           'user' => 'App\\Models\\User',
+          'warehouse' => 'App\\Models\\Warehouse',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'db' => 'Illuminate\\Support\\Facades\\DB',
           'hash' => 'Illuminate\\Support\\Facades\\Hash',
@@ -126,7 +130,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php' => '2f6455397d8a954a37938d0eede9dc7e9a17af98fce26e066042b9fa6541f4ba',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php' => '73969dd26a62f1652b7106625d7a068128b8b067f20f0148ef0277376c2dc4e4',
     ),
   ),
 ));

@@ -3,6 +3,7 @@
 use App\Actions\Tenancy\SetupTenantRoles;
 use App\Models\Tenant;
 use App\Models\User;
+use App\Models\Warehouse;
 use App\Support\Tenancy\TenantContext;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
@@ -35,13 +36,20 @@ function setTenant(?Tenant $tenant): void
 }
 
 /**
- * Create a tenant with its standard roles set up.
+ * Create a tenant with its standard roles and default warehouse set up,
+ * mirroring what CreateTenant does at registration.
  */
 function createTenant(array $attributes = []): Tenant
 {
     $tenant = Tenant::factory()->create($attributes);
 
     app(SetupTenantRoles::class)->handle($tenant);
+
+    Warehouse::withoutGlobalScopes()->create([
+        'tenant_id' => $tenant->id,
+        'name' => 'Main Warehouse',
+        'is_default' => true,
+    ]);
 
     return $tenant;
 }

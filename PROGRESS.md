@@ -1,15 +1,20 @@
 # PROGRESS
 
-## Current milestone: M3 — Products, Warehouses & Inventory
+## Current milestone: M4 — Customers
 
-- [ ] M3.1 `products`, `product_variants` (SKU unique per tenant), `categories`; image upload
-- [ ] M3.2 `warehouses`, `stock_levels`, `stock_movements` append-only ledger
-- [ ] M3.3 Actions: AdjustStock, TransferStock (atomic); stock always ledger-derived
-- [ ] M3.4 Purchase orders + receive flow (counts toward PO meter)
-- [ ] M3.5 Product & inventory list UIs; low-stock badge
-- [ ] M3.6 Tests: transfer atomicity, negative-stock guard, SKU-limit enforcement
+- [ ] M4.1 `customers` (BD phone validation, address fields, tags, notes)
+- [ ] M4.2 Dedupe by phone on create; merge tool for duplicates
+- [ ] M4.3 Customer profile page: order history, lifetime value, return rate
+- [ ] M4.4 Tests: phone validation, dedupe behavior
 
 ### Done
+
+- [x] M3.1 categories/products/product_variants + image upload
+- [x] M3.2 warehouses/stock_levels/stock_movements append-only ledger
+- [x] M3.3 AdjustStock/TransferStock/RecalculateStock atomic actions
+- [x] M3.4 Purchase orders + receive flow + PO meter
+- [x] M3.5 Product/inventory/warehouse/PO UIs with low-stock badge
+- [x] M3.6 Tests: atomicity, negative-stock guard, SKU & PO limit enforcement
 
 - [x] M0.1–M0.5 Bootstrap & tooling (commits 30de3c8, 3b24ce2, 77f9a92)
 - [x] M1.1–M1.6 Multi-tenant foundation (commit a0faa68)

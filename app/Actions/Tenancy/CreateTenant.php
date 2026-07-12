@@ -5,6 +5,7 @@ namespace App\Actions\Tenancy;
 use App\Enums\TenantRole;
 use App\Models\Tenant;
 use App\Models\User;
+use App\Models\Warehouse;
 use App\Support\Tenancy\TenantContext;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
@@ -32,6 +33,12 @@ class CreateTenant
             $this->setupTenantRoles->handle($tenant);
 
             return app(TenantContext::class)->runAs($tenant, function () use ($tenant, $owner): User {
+                Warehouse::create([
+                    'tenant_id' => $tenant->id,
+                    'name' => 'Main Warehouse',
+                    'is_default' => true,
+                ]);
+
                 $user = User::create([
                     'tenant_id' => $tenant->id,
                     'name' => $owner['name'],

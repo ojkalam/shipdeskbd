@@ -83,7 +83,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php' => 
     array (
-      0 => '2f6455397d8a954a37938d0eede9dc7e9a17af98fce26e066042b9fa6541f4ba',
+      0 => '73969dd26a62f1652b7106625d7a068128b8b067f20f0148ef0277376c2dc4e4',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\createtenant',
@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => 'd5611ba116f56053060466425c88c3d81bd33dfdeb013543c574577a54449e79',
+      0 => '5e804bc6f3cf6232fffda8bb8574c5f1610a594c9c08d80580b1ff1e6653d4f1',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -848,7 +848,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php' => 
     array (
-      0 => 'a302c9775b29966d80a038ccf391d5c3344e74114f09e53d8981d6cca9c0e423',
+      0 => '656ae5bd4833894f6996f44d6c9bfd09bf1441de776def38a011db7e9ec25a95',
       1 => 
       array (
         0 => 'app\\providers\\billingserviceprovider',
@@ -1014,6 +1014,537 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         3 => 'app\\services\\payments\\initiate',
         4 => 'app\\services\\payments\\verify',
         5 => 'app\\services\\payments\\refund',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/AdjustStock.php' => 
+    array (
+      0 => '5f3d360fc40c8cd9f0253fe26a3ca35e3a77cc2725eea5b06d0bdd4fd9f9adbb',
+      1 => 
+      array (
+        0 => 'app\\actions\\inventory\\adjuststock',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\inventory\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/CreatePurchaseOrder.php' => 
+    array (
+      0 => 'f5bb1980af1814a62784ea2260afc8380743bde48b27d9b733b65b451550b3e3',
+      1 => 
+      array (
+        0 => 'app\\actions\\inventory\\createpurchaseorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\inventory\\__construct',
+        1 => 'app\\actions\\inventory\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/RecalculateStock.php' => 
+    array (
+      0 => '341f797f835e33e66a17c5aaf21759afc39437cc16aa4c6603030c29eb04f127',
+      1 => 
+      array (
+        0 => 'app\\actions\\inventory\\recalculatestock',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\inventory\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/ReceivePurchaseOrder.php' => 
+    array (
+      0 => '5867c74961c393bb134cce729529703efd8a8acfba38ce8fcf4af8ad5834b8a0',
+      1 => 
+      array (
+        0 => 'app\\actions\\inventory\\receivepurchaseorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\inventory\\__construct',
+        1 => 'app\\actions\\inventory\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Inventory/TransferStock.php' => 
+    array (
+      0 => '409e211d13cb6baca243f7ff1f6138f51bc9c4878c629d32a7cad30423574510',
+      1 => 
+      array (
+        0 => 'app\\actions\\inventory\\transferstock',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\inventory\\__construct',
+        1 => 'app\\actions\\inventory\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/CreateProduct.php' => 
+    array (
+      0 => '7166e576d493ff82b36173e3c54c3d884c4d4122963595ee60df1c0021f94ccb',
+      1 => 
+      array (
+        0 => 'app\\actions\\products\\createproduct',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\products\\__construct',
+        1 => 'app\\actions\\products\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Products/UpdateProduct.php' => 
+    array (
+      0 => 'a97222e64c636a4587667afa8bfac47953f27fcf1601d279c6c425dd9d9354a4',
+      1 => 
+      array (
+        0 => 'app\\actions\\products\\updateproduct',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\products\\__construct',
+        1 => 'app\\actions\\products\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/PurchaseOrderStatus.php' => 
+    array (
+      0 => '3d4d99bccb518bffee0d939c9fb8bece3da0f0d6217d2ddebb3ea62bb2f1f5f4',
+      1 => 
+      array (
+        0 => 'app\\enums\\purchaseorderstatus',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/StockMovementType.php' => 
+    array (
+      0 => '8713c1264cffc386a11ee6583e62a60e1d919b83081fd87ac14efb7214856994',
+      1 => 
+      array (
+        0 => 'app\\enums\\stockmovementtype',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/InventoryController.php' => 
+    array (
+      0 => '34547ca84ef044528fad3160e74bf890583411c726e465e99b33b9907b9c72f0',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\inventory\\inventorycontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\inventory\\index',
+        1 => 'app\\http\\controllers\\inventory\\adjust',
+        2 => 'app\\http\\controllers\\inventory\\transfer',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/PurchaseOrderController.php' => 
+    array (
+      0 => '302b87a5f0cc3934ec1433a09d66227eb55287bdaa575deabf8e2982b93a5e0a',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\inventory\\purchaseordercontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\inventory\\index',
+        1 => 'app\\http\\controllers\\inventory\\create',
+        2 => 'app\\http\\controllers\\inventory\\store',
+        3 => 'app\\http\\controllers\\inventory\\show',
+        4 => 'app\\http\\controllers\\inventory\\receive',
+        5 => 'app\\http\\controllers\\inventory\\cancel',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Inventory/WarehouseController.php' => 
+    array (
+      0 => 'c34d32763d5cf5ca849e1bfb924a9e7e20808166eea137947fc18b8af0de1084',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\inventory\\warehousecontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\inventory\\index',
+        1 => 'app\\http\\controllers\\inventory\\store',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/CategoryController.php' => 
+    array (
+      0 => '1b3f76afab65b6de39fe77fb90d4e9bdd24473e5f061fce1bce539622d6aaf07',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\products\\categorycontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\products\\store',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Products/ProductController.php' => 
+    array (
+      0 => '8c3e68f114dcf6237157697b265419ed2d32ef853381454c96a3847769089003',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\products\\productcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\products\\index',
+        1 => 'app\\http\\controllers\\products\\create',
+        2 => 'app\\http\\controllers\\products\\store',
+        3 => 'app\\http\\controllers\\products\\edit',
+        4 => 'app\\http\\controllers\\products\\update',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/AdjustStockRequest.php' => 
+    array (
+      0 => '793374b5eed0054b656ae75c062ac6136b33528f1af31493cbbdba307f6a1a97',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\inventory\\adjuststockrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\inventory\\authorize',
+        1 => 'app\\http\\requests\\inventory\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StorePurchaseOrderRequest.php' => 
+    array (
+      0 => '974040a4a0903c5a5a0ebcb4abad654a05cbff619365bfd798eb2c9001efb68e',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\inventory\\storepurchaseorderrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\inventory\\authorize',
+        1 => 'app\\http\\requests\\inventory\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/StoreWarehouseRequest.php' => 
+    array (
+      0 => '7d37dff42d9839482d58d8186184eb1705b38a238c53f2166618122be65d5537',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\inventory\\storewarehouserequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\inventory\\authorize',
+        1 => 'app\\http\\requests\\inventory\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Inventory/TransferStockRequest.php' => 
+    array (
+      0 => '16cf4082649d2847c57dcb80163f3f9d278f553d4ed6f9a2328d55c44b5e794c',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\inventory\\transferstockrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\inventory\\authorize',
+        1 => 'app\\http\\requests\\inventory\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/StoreProductRequest.php' => 
+    array (
+      0 => '0be863644eb661642fc75efb5513d236b789aabf45056b795dfad0b448368117',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\products\\storeproductrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\products\\authorize',
+        1 => 'app\\http\\requests\\products\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Products/UpdateProductRequest.php' => 
+    array (
+      0 => '8cc94ff9c7ac4535dbba4bff501d5db64a7e7aa9674299a5069d40bd43d2f6d7',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\products\\updateproductrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\products\\authorize',
+        1 => 'app\\http\\requests\\products\\rules',
+        2 => 'app\\http\\requests\\products\\withvalidator',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Category.php' => 
+    array (
+      0 => '2b47d6b894a3d6848225230082909a00c6113932274f5496ff3e32170c32231f',
+      1 => 
+      array (
+        0 => 'app\\models\\category',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\products',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Product.php' => 
+    array (
+      0 => '5bea9fe5cc06e3fb7543e5271c134aa1b23582641cf12b733e2082a26a74472a',
+      1 => 
+      array (
+        0 => 'app\\models\\product',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\category',
+        2 => 'app\\models\\variants',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ProductVariant.php' => 
+    array (
+      0 => 'd9d6d11ac124f59ae43f4c43ac05ab86c74d153c34bfe047eb0c49b2035afb6b',
+      1 => 
+      array (
+        0 => 'app\\models\\productvariant',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\product',
+        2 => 'app\\models\\stocklevels',
+        3 => 'app\\models\\stockmovements',
+        4 => 'app\\models\\totalstock',
+        5 => 'app\\models\\displayname',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrder.php' => 
+    array (
+      0 => 'c562f0287fb9ba0b4a6e2c008d99b06f7bb14536444e37b73cc4b5af611e10bd',
+      1 => 
+      array (
+        0 => 'app\\models\\purchaseorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\warehouse',
+        2 => 'app\\models\\items',
+        3 => 'app\\models\\totalpaisa',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/PurchaseOrderItem.php' => 
+    array (
+      0 => '69dfaa5c6035d1cee406ed88e7a90be8a4494dade107b2b44de821ae15c49a02',
+      1 => 
+      array (
+        0 => 'app\\models\\purchaseorderitem',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\purchaseorder',
+        2 => 'app\\models\\variant',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php' => 
+    array (
+      0 => '8fb617071cb40b74227deff670414311088e5228661a25e2226bfb56a1a7c815',
+      1 => 
+      array (
+        0 => 'app\\models\\stocklevel',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\warehouse',
+        2 => 'app\\models\\variant',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockMovement.php' => 
+    array (
+      0 => '4a690d7e498ed8b8ab67009c1edb1842b478de057812db700401dd8685fdae34',
+      1 => 
+      array (
+        0 => 'app\\models\\stockmovement',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\warehouse',
+        2 => 'app\\models\\variant',
+        3 => 'app\\models\\booted',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Warehouse.php' => 
+    array (
+      0 => '874ea95f2f458bffc7db38034f5b3c5f29bbde41033e66f537e4239ffefe22f9',
+      1 => 
+      array (
+        0 => 'app\\models\\warehouse',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\stocklevels',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ProductPolicy.php' => 
+    array (
+      0 => 'b6398c6259ab0878bd6b89613b6372014d9f1e9b8a1e818dc579812de88fcb4b',
+      1 => 
+      array (
+        0 => 'app\\policies\\productpolicy',
+      ),
+      2 => 
+      array (
+        0 => 'app\\policies\\viewany',
+        1 => 'app\\policies\\view',
+        2 => 'app\\policies\\create',
+        3 => 'app\\policies\\update',
+        4 => 'app\\policies\\delete',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/PurchaseOrderPolicy.php' => 
+    array (
+      0 => '438ac32536059f301cb1eac73c732b4ae07897b48a68dddfdaa40da235798004',
+      1 => 
+      array (
+        0 => 'app\\policies\\purchaseorderpolicy',
+      ),
+      2 => 
+      array (
+        0 => 'app\\policies\\viewany',
+        1 => 'app\\policies\\view',
+        2 => 'app\\policies\\create',
+        3 => 'app\\policies\\receive',
+        4 => 'app\\policies\\cancel',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/WarehousePolicy.php' => 
+    array (
+      0 => '7178258eea6c576bb779937888501768c42ed24a64e1234c00ac0f56e927282a',
+      1 => 
+      array (
+        0 => 'app\\policies\\warehousepolicy',
+      ),
+      2 => 
+      array (
+        0 => 'app\\policies\\viewany',
+        1 => 'app\\policies\\create',
+        2 => 'app\\policies\\update',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Inventory/InsufficientStockException.php' => 
+    array (
+      0 => '3f2857f5ca1e46c4ff8c3fb3a2f4946ce867d90bef8c15d8cb3519e37db7c132',
+      1 => 
+      array (
+        0 => 'app\\services\\inventory\\insufficientstockexception',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\inventory\\__construct',
+        1 => 'app\\services\\inventory\\render',
       ),
       3 => 
       array (
