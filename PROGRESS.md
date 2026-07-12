@@ -1,14 +1,14 @@
 # PROGRESS
 
-## Current milestone: M13 — Hardening & Release
-
-- [ ] M13.1 Full demo seeder (products, orders in all states, shipments, settlements)
-- [ ] M13.2 N+1 audit (Model::shouldBeStrict in non-prod), missing indexes, queue failure alerts
-- [ ] M13.3 Security pass: policy coverage, mass-assignment audit, webhook signatures, encrypted casts
-- [ ] M13.4 README finalized (setup, env table, sandbox how-to, deployment notes)
-- [ ] M13.5 Final Completion Gate; tag v1.0.0; push
+## v1.0.0 — ALL MILESTONES COMPLETE
 
 ### Done
+
+- [x] M13.1 DemoTenantSeeder: catalog, stock, customers, orders in all 7 states, shipments, reconciled settlement w/ planted variance, expenses, printed API key
+- [x] M13.2 Model::shouldBeStrict outside production (fixed one mass-assignment bug), hardening indexes (orders/customers phone, shipments courier), Queue::failing critical log alert
+- [x] M13.3 Security pass documented in DECISIONS.md (policies, mass assignment, webhook signatures, encrypted creds)
+- [x] M13.4 README finalized: setup, env table, sandbox how-to, webhooks, deployment notes
+- [x] M13.5 Final gate: E2E walkthrough feature test (register → subscribe → catalog → Woo ingest → fraud override → Pathao dispatch → delivered → SMS → settlement → P&L → public API); grep gates clean; v1.0.0 tagged
 
 - [x] M12.1 api_keys (sha256-hashed, prefix display, revoke), auth.apikey middleware sets tenant context, per-key rate limiting (config API_RATE_LIMIT)
 - [x] M12.2 POST/GET orders (upsert by external_ref), products bulk+list, inventory bulk (absolute → ledger delta)+list, customers bulk, pickup-locations, delivery-partners

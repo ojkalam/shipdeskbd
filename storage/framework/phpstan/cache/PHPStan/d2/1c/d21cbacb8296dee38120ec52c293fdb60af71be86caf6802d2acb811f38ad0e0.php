@@ -21,7 +21,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php' => 
     array (
-      0 => '86fbf7b1b8a4857b965eeff6854298664246662eb990ba4e9cf75898d846858e',
+      0 => '1f887b57bab7caa3fbb783f086462b46da5d4e9096caf541e0dd0b9b39d58e67',
       1 => 
       array (
         0 => 'app\\models\\user',
@@ -36,7 +36,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => 
     array (
-      0 => '7727bfb605391957ee9cc11604179e407c51553a88aae0c52b2e459292625779',
+      0 => '2df222a9a32e006edb629fc982d847f47b900da88da9e28d60b396e2bd8050a4',
       1 => 
       array (
         0 => 'app\\providers\\appserviceprovider',

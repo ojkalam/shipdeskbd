@@ -7271,7 +7271,7 @@ return [
       array (
         0 => 'Illuminate\\Support\\Facades\\RateLimiter',
         1 => 'for',
-        2 => 58,
+        2 => 75,
       ),
     ),
   ),
@@ -9797,7 +9797,7 @@ return [
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php' => 
   array (
-    'fileHash' => '86fbf7b1b8a4857b965eeff6854298664246662eb990ba4e9cf75898d846858e',
+    'fileHash' => '1f887b57bab7caa3fbb783f086462b46da5d4e9096caf541e0dd0b9b39d58e67',
     'dependentFiles' => 
     array (
       0 => '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Accounting/ReconcileCodSettlement.php',
@@ -9976,7 +9976,7 @@ return [
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => 
   array (
-    'fileHash' => '7727bfb605391957ee9cc11604179e407c51553a88aae0c52b2e459292625779',
+    'fileHash' => '2df222a9a32e006edb629fc982d847f47b900da88da9e28d60b396e2bd8050a4',
     'dependentFiles' => 
     array (
     ),
@@ -10476,7 +10476,10 @@ return [
   array (
     0 => 'laravel/framework',
     1 => 'psr/container',
-    2 => 'symfony/http-foundation',
+    2 => 'symfony/http-kernel',
+    3 => 'symfony/http-foundation',
+    4 => 'psr/log',
+    5 => 'monolog/monolog',
   ),
   '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/HorizonServiceProvider.php' => 
   array (
@@ -30472,7 +30475,7 @@ return [
            'name' => 'Illuminate\\Database\\Eloquent\\Attributes\\Fillable',
            'args' => 
           array (
-            0 => '[\'tenant_id\', \'name\', \'email\', \'password\', \'is_active\']',
+            0 => '[\'tenant_id\', \'name\', \'email\', \'password\', \'is_active\', \'email_verified_at\']',
           ),
         )),
         1 => 
@@ -32580,7 +32583,11 @@ return [
               'logsmsdriver' => 'App\\Services\\Sms\\LogSmsDriver',
               'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
               'limit' => 'Illuminate\\Cache\\RateLimiting\\Limit',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
               'request' => 'Illuminate\\Http\\Request',
+              'jobfailed' => 'Illuminate\\Queue\\Events\\JobFailed',
+              'log' => 'Illuminate\\Support\\Facades\\Log',
+              'queue' => 'Illuminate\\Support\\Facades\\Queue',
               'ratelimiter' => 'Illuminate\\Support\\Facades\\RateLimiter',
               'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
             ),
@@ -32622,7 +32629,11 @@ return [
               'logsmsdriver' => 'App\\Services\\Sms\\LogSmsDriver',
               'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
               'limit' => 'Illuminate\\Cache\\RateLimiting\\Limit',
+              'model' => 'Illuminate\\Database\\Eloquent\\Model',
               'request' => 'Illuminate\\Http\\Request',
+              'jobfailed' => 'Illuminate\\Queue\\Events\\JobFailed',
+              'log' => 'Illuminate\\Support\\Facades\\Log',
+              'queue' => 'Illuminate\\Support\\Facades\\Queue',
               'ratelimiter' => 'Illuminate\\Support\\Facades\\RateLimiter',
               'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
             ),

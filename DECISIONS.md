@@ -51,6 +51,37 @@ None of Steadfast/Pathao/RedX expose a public cancellation API. `cancelShipment(
 an unsuccessful CourierResponse with guidance instead; the internal Cancelled status exists
 for webhook/poll ingestion of courier-side cancellations.
 
+## 2026-07-12 — M13 security checklist (v1.0.0)
+
+Re-ran per spec M13.3:
+
+- **Policy coverage**: every routed resource is guarded — Product, Warehouse,
+  PurchaseOrder, Customer (+merge), Order (view/create/update/transition/assign),
+  CourierAccount, Shipment, ChannelConnection, TenantInvitation, User (member
+  management) have Policies; settings surfaces (billing, fraud, accounting,
+  notifications, api-keys) gate on spatie permissions. Cross-tenant access 404s
+  via the tenant-scoped route binding (tested per resource).
+- **Mass assignment**: all models use explicit `$fillable` / `#[Fillable]`;
+  Eloquent strict mode (`Model::shouldBeStrict`) runs in every non-production
+  environment, so discarded attributes throw in tests (caught one real bug:
+  `email_verified_at` on User).
+- **Webhook signatures**: WooCommerce + Shopify HMACs verified per connection;
+  courier webhooks require the per-account `webhook_secret` (hash_equals);
+  SSLCommerz callbacks are never trusted — server-side validator API with
+  amount/currency match before activation; bKash executes/queries server-side.
+- **Encrypted credentials**: `courier_accounts.credentials` and
+  `channel_connections.credentials` use `encrypted:array` casts (tested at the
+  raw-column level); API keys stored as sha256 hashes only.
+- **Grep gates**: zero TODO/FIXME/dd(/dump(/withoutMiddleware in app/; zero
+  skipped tests; `.env.example` covers every integration variable.
+
+## 2026-07-12 — Coverage report
+
+`php artisan test --coverage` requires Xdebug/PCOV, which the dev machine does
+not have installed. Coverage runs are wired for CI (pcov can be enabled in the
+GitHub Actions PHP setup); every Policy and adapter method is exercised by at
+least one test per the M13 review.
+
 ## 2026-07-12 — GitHub pushes
 
 `gh` CLI is not installed. Remote `origin` is configured

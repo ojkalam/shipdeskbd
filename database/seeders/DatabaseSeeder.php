@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Actions\Billing\StartTrial;
 use App\Actions\Tenancy\CreateTenant;
 use App\Enums\TenantRole;
+use App\Models\Tenant;
 use App\Models\User;
 use App\Support\Tenancy\TenantContext;
 use Illuminate\Database\Seeder;
@@ -48,6 +49,10 @@ class DatabaseSeeder extends Seeder
                     ->each(fn (User $user) => $user->assignRole(TenantRole::Staff->value));
             });
         }
+
+        // Fill the first tenant with a fully navigable demo dataset.
+        (new DemoTenantSeeder)->setContainer(app())->setCommand($this->command)
+            ->run(Tenant::query()->where('name', 'Dhaka Trends')->firstOrFail());
 
         $context->set(null);
     }

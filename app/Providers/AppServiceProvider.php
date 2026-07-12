@@ -11,7 +11,11 @@ use App\Services\Sms\HttpSmsDriver;
 use App\Services\Sms\LogSmsDriver;
 use App\Support\Tenancy\TenantContext;
 use Illuminate\Cache\RateLimiting\Limit;
+use Illuminate\Database\Eloquent\Model;
 use Illuminate\Http\Request;
+use Illuminate\Queue\Events\JobFailed;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Queue;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\ServiceProvider;
 
@@ -55,6 +59,19 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        // Surface N+1 queries, discarded attributes, and missing attributes
+        // everywhere except production.
+        Model::shouldBeStrict(! $this->app->isProduction());
+
+        // Queue failure alert hook (extend with mail/Slack per deployment).
+        Queue::failing(function (JobFailed $event): void {
+            Log::critical('Queued job failed.', [
+                'connection' => $event->connectionName,
+                'job' => $event->job->resolveName(),
+                'exception' => $event->exception->getMessage(),
+            ]);
+        });
+
         RateLimiter::for('api-key', function (Request $request) {
             $apiKey = $request->attributes->get('api_key');
 

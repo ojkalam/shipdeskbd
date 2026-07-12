@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\User
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-86fbf7b1b8a4857b965eeff6854298664246662eb990ba4e9cf75898d846858e',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-1f887b57bab7caa3fbb783f086462b46da5d4e9096caf541e0dd0b9b39d58e67',
    'data' => 
   array (
     'locatedSource' => 
@@ -33,15 +33,15 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
           0 => 
           array (
-            'code' => '[\'tenant_id\', \'name\', \'email\', \'password\', \'is_active\']',
+            'code' => '[\'tenant_id\', \'name\', \'email\', \'password\', \'is_active\', \'email_verified_at\']',
             'attributes' => 
             array (
               'startLine' => 14,
               'endLine' => 14,
               'startTokenPos' => 54,
               'startFilePos' => 416,
-              'endTokenPos' => 68,
-              'endFilePos' => 470,
+              'endTokenPos' => 71,
+              'endFilePos' => 491,
             ),
           ),
         ),
@@ -59,10 +59,10 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             array (
               'startLine' => 15,
               'endLine' => 15,
-              'startTokenPos' => 75,
-              'startFilePos' => 483,
-              'endTokenPos' => 80,
-              'endFilePos' => 512,
+              'startTokenPos' => 78,
+              'startFilePos' => 504,
+              'endTokenPos' => 83,
+              'endFilePos' => 533,
             ),
           ),
         ),
