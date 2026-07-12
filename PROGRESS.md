@@ -1,13 +1,22 @@
 # PROGRESS
 
-## Current milestone: M4 — Customers
+## Current milestone: M5 — Orders Core
 
-- [ ] M4.1 `customers` (BD phone validation, address fields, tags, notes)
-- [ ] M4.2 Dedupe by phone on create; merge tool for duplicates
-- [ ] M4.3 Customer profile page: order history, lifetime value, return rate
-- [ ] M4.4 Tests: phone validation, dedupe behavior
+- [ ] M5.1 `orders`, `order_items`; status state machine; channel enum; payment_method + cod_amount
+- [ ] M5.2 Manual order creation UI (customer by phone, line items, charges, stock reserved on approval)
+- [ ] M5.3 Order list filters: status, channel, assignee, delivery partner, date range, customer tag
+- [ ] M5.4 Team assignment + "my orders" + activity log on order mutations
+- [ ] M5.5 Invoice + packing-slip PDF, order timeline UI
+- [ ] M5.6 Status transitions adjust stock correctly (cancel/return restore)
+- [ ] M5.7 Tests: state machine guards, stock side-effects, filters, policies
+- [ ] M5.x Carried from M4.3: order history / lifetime value / return rate on customer profile
 
 ### Done
+
+- [x] M4.1 customers with BD phone rule (normalization), address, tags, notes
+- [x] M4.2 FindOrCreateCustomer dedupe-by-phone + MergeCustomers tool
+- [x] M4.3 Customer profile page (order stats wired in M5 when orders exist)
+- [x] M4.4 Phone validation + dedupe + merge + isolation tests
 
 - [x] M3.1 categories/products/product_variants + image upload
 - [x] M3.2 warehouses/stock_levels/stock_movements append-only ledger

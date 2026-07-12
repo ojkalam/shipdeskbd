@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Actions\Tenancy\SetupTenantRoles
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-5e804bc6f3cf6232fffda8bb8574c5f1610a594c9c08d80580b1ff1e6653d4f1',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-53a4c2c15b936d1cd4849c9fc469352a6008054a541eda6ea542633e2548dcd0',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 12,
-    'endLine' => 50,
+    'endLine' => 52,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -48,15 +48,15 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'type' => NULL,
         'value' => 
         array (
-          'code' => '[\'members.manage\' => [\'owner\', \'admin\'], \'billing.manage\' => [\'owner\'], \'products.manage\' => [\'owner\', \'admin\'], \'inventory.manage\' => [\'owner\', \'admin\', \'staff\'], \'purchase_orders.manage\' => [\'owner\', \'admin\']]',
+          'code' => '[\'members.manage\' => [\'owner\', \'admin\'], \'billing.manage\' => [\'owner\'], \'products.manage\' => [\'owner\', \'admin\'], \'inventory.manage\' => [\'owner\', \'admin\', \'staff\'], \'purchase_orders.manage\' => [\'owner\', \'admin\'], \'customers.manage\' => [\'owner\', \'admin\', \'staff\'], \'customers.merge\' => [\'owner\', \'admin\']]',
           'attributes' => 
           array (
             'startLine' => 19,
-            'endLine' => 25,
+            'endLine' => 27,
             'startTokenPos' => 53,
             'startFilePos' => 449,
-            'endTokenPos' => 115,
-            'endFilePos' => 706,
+            'endTokenPos' => 142,
+            'endFilePos' => 814,
           ),
         ),
         'docComment' => '/**
@@ -68,7 +68,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'startLine' => 19,
-        'endLine' => 25,
+        'endLine' => 27,
         'startColumn' => 5,
         'endColumn' => 6,
       ),
@@ -102,8 +102,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 30,
-            'endLine' => 30,
+            'startLine' => 32,
+            'endLine' => 32,
             'startColumn' => 28,
             'endColumn' => 41,
             'parameterIndex' => 0,
@@ -126,8 +126,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * Create (or sync) the standard roles and permissions for a tenant.
  */',
-        'startLine' => 30,
-        'endLine' => 49,
+        'startLine' => 32,
+        'endLine' => 51,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

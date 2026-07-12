@@ -22,6 +22,8 @@ class SetupTenantRoles
         'products.manage' => ['owner', 'admin'],
         'inventory.manage' => ['owner', 'admin', 'staff'],
         'purchase_orders.manage' => ['owner', 'admin'],
+        'customers.manage' => ['owner', 'admin', 'staff'],
+        'customers.merge' => ['owner', 'admin'],
     ];
 
     /**

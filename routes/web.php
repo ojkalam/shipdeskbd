@@ -4,6 +4,8 @@ use App\Http\Controllers\Billing\BillingController;
 use App\Http\Controllers\Billing\BkashCallbackController;
 use App\Http\Controllers\Billing\CheckoutController;
 use App\Http\Controllers\Billing\SslcommerzCallbackController;
+use App\Http\Controllers\Customers\CustomerController;
+use App\Http\Controllers\Customers\MergeCustomerController;
 use App\Http\Controllers\Inventory\InventoryController;
 use App\Http\Controllers\Inventory\PurchaseOrderController;
 use App\Http\Controllers\Inventory\WarehouseController;
@@ -50,6 +52,14 @@ Route::middleware('auth')->group(function () {
 
     Route::get('/warehouses', [WarehouseController::class, 'index'])->name('warehouses.index');
     Route::post('/warehouses', [WarehouseController::class, 'store'])->name('warehouses.store');
+
+    Route::get('/customers', [CustomerController::class, 'index'])->name('customers.index');
+    Route::get('/customers/create', [CustomerController::class, 'create'])->name('customers.create');
+    Route::post('/customers', [CustomerController::class, 'store'])->name('customers.store');
+    Route::get('/customers/{customer}', [CustomerController::class, 'show'])->name('customers.show');
+    Route::get('/customers/{customer}/edit', [CustomerController::class, 'edit'])->name('customers.edit');
+    Route::patch('/customers/{customer}', [CustomerController::class, 'update'])->name('customers.update');
+    Route::post('/customers/{customer}/merge', MergeCustomerController::class)->name('customers.merge');
 
     Route::get('/purchase-orders', [PurchaseOrderController::class, 'index'])->name('purchase-orders.index');
     Route::get('/purchase-orders/create', [PurchaseOrderController::class, 'create'])->name('purchase-orders.create');

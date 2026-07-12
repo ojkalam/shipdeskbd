@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => '5e804bc6f3cf6232fffda8bb8574c5f1610a594c9c08d80580b1ff1e6653d4f1',
+      0 => '53a4c2c15b936d1cd4849c9fc469352a6008054a541eda6ea542633e2548dcd0',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -1545,6 +1545,158 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
         0 => 'app\\services\\inventory\\__construct',
         1 => 'app\\services\\inventory\\render',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/FindOrCreateCustomer.php' => 
+    array (
+      0 => '34d01267fb5b9d0c2e1205d7474545970130f874f8932f3259290513caf44687',
+      1 => 
+      array (
+        0 => 'app\\actions\\customers\\findorcreatecustomer',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\customers\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Customers/MergeCustomers.php' => 
+    array (
+      0 => '3eb86b9b1949c16d3970d3eb205ed464016ee48fd21a90c7984b584c1093f484',
+      1 => 
+      array (
+        0 => 'app\\actions\\customers\\mergecustomers',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\customers\\handle',
+        1 => 'app\\actions\\customers\\reassignrelations',
+        2 => 'app\\actions\\customers\\customerownedtables',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/CustomerController.php' => 
+    array (
+      0 => 'eb2f939fe37890667781746c0d8bf26ac4d0b2d15abbb522532acde017931349',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\customers\\customercontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\customers\\index',
+        1 => 'app\\http\\controllers\\customers\\create',
+        2 => 'app\\http\\controllers\\customers\\store',
+        3 => 'app\\http\\controllers\\customers\\show',
+        4 => 'app\\http\\controllers\\customers\\edit',
+        5 => 'app\\http\\controllers\\customers\\update',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Customers/MergeCustomerController.php' => 
+    array (
+      0 => '5300db87e0be6b6ebde1ff393b95e6a539a824681dfb3f0c8fa1b087ecf7f23a',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\customers\\mergecustomercontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\customers\\__invoke',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/StoreCustomerRequest.php' => 
+    array (
+      0 => '9af9519abc8b719aaef0d4b8cbc7f739d6ce04b3e27213df4ba17219b2175cb1',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\customers\\storecustomerrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\customers\\authorize',
+        1 => 'app\\http\\requests\\customers\\prepareforvalidation',
+        2 => 'app\\http\\requests\\customers\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Customers/UpdateCustomerRequest.php' => 
+    array (
+      0 => 'a195fc53db7e38f43b982b2717065a55dedb950f64b2a1e5b78fe83f9b313dc5',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\customers\\updatecustomerrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\customers\\authorize',
+        1 => 'app\\http\\requests\\customers\\prepareforvalidation',
+        2 => 'app\\http\\requests\\customers\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Customer.php' => 
+    array (
+      0 => '2ae8c27f02e3ea09f2c39b4aeb97ac216104ca2a6e4659ec2475635e8d724647',
+      1 => 
+      array (
+        0 => 'app\\models\\customer',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\fulladdress',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/CustomerPolicy.php' => 
+    array (
+      0 => 'f84338c0926fd82d7763e96888fd3500ddedb6b868ac683bbbffb8a3797b7e32',
+      1 => 
+      array (
+        0 => 'app\\policies\\customerpolicy',
+      ),
+      2 => 
+      array (
+        0 => 'app\\policies\\viewany',
+        1 => 'app\\policies\\view',
+        2 => 'app\\policies\\create',
+        3 => 'app\\policies\\update',
+        4 => 'app\\policies\\merge',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Rules/BangladeshiPhone.php' => 
+    array (
+      0 => '3c1b115fc63b7c5459a462b9ac39e76c5b8783b2d28c3eefe4bc2108a8889f85',
+      1 => 
+      array (
+        0 => 'app\\rules\\bangladeshiphone',
+      ),
+      2 => 
+      array (
+        0 => 'app\\rules\\validate',
+        1 => 'app\\rules\\normalize',
       ),
       3 => 
       array (
