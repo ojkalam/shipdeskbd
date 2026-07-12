@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Providers\AppServiceProvider
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-caf306ef6a25a547bbb7edd5508a39b51c365083eb6dd58378cf2242018e94c7',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-3689488ec5d856e23d2f8a4f90d5c9c66ff687018f97c0f72ba56e688e510e21',
    'data' => 
   array (
     'locatedSource' => 
@@ -26,8 +26,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 7,
-    'endLine' => 24,
+    'startLine' => 8,
+    'endLine' => 25,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Support\\ServiceProvider',
@@ -67,8 +67,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * Register any application services.
  */',
-        'startLine' => 12,
-        'endLine' => 15,
+        'startLine' => 13,
+        'endLine' => 16,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -104,8 +104,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * Bootstrap any application services.
  */',
-        'startLine' => 20,
-        'endLine' => 23,
+        'startLine' => 21,
+        'endLine' => 24,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

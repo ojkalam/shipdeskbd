@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/User.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\User
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-1dca1344e88308fe405ae050f02bd65081a649de65ec86f2ee2beabbb4706afa',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-86fbf7b1b8a4857b965eeff6854298664246662eb990ba4e9cf75898d846858e',
    'data' => 
   array (
     'locatedSource' => 
@@ -33,15 +33,15 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
           0 => 
           array (
-            'code' => '[\'name\', \'email\', \'password\']',
+            'code' => '[\'tenant_id\', \'name\', \'email\', \'password\', \'is_active\']',
             'attributes' => 
             array (
-              'startLine' => 13,
-              'endLine' => 13,
-              'startTokenPos' => 46,
-              'startFilePos' => 386,
-              'endTokenPos' => 54,
-              'endFilePos' => 414,
+              'startLine' => 14,
+              'endLine' => 14,
+              'startTokenPos' => 54,
+              'startFilePos' => 416,
+              'endTokenPos' => 68,
+              'endFilePos' => 470,
             ),
           ),
         ),
@@ -57,19 +57,19 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'code' => '[\'password\', \'remember_token\']',
             'attributes' => 
             array (
-              'startLine' => 14,
-              'endLine' => 14,
-              'startTokenPos' => 61,
-              'startFilePos' => 427,
-              'endTokenPos' => 66,
-              'endFilePos' => 456,
+              'startLine' => 15,
+              'endLine' => 15,
+              'startTokenPos' => 75,
+              'startFilePos' => 483,
+              'endTokenPos' => 80,
+              'endFilePos' => 512,
             ),
           ),
         ),
       ),
     ),
-    'startLine' => 13,
-    'endLine' => 32,
+    'startLine' => 14,
+    'endLine' => 38,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Foundation\\Auth\\User',
@@ -78,8 +78,10 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     'traitClassNames' => 
     array (
-      0 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
-      1 => 'Illuminate\\Notifications\\Notifiable',
+      0 => 'App\\Models\\Concerns\\BelongsToTenant',
+      1 => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
+      2 => 'Illuminate\\Notifications\\Notifiable',
+      3 => 'Spatie\\Permission\\Traits\\HasRoles',
     ),
     'immediateConstants' => 
     array (
@@ -113,8 +115,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  *
  * @return array<string, string>
  */',
-        'startLine' => 25,
-        'endLine' => 31,
+        'startLine' => 30,
+        'endLine' => 37,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

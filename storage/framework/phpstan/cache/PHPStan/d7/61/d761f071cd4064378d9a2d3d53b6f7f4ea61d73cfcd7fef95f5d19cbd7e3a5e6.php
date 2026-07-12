@@ -12,6 +12,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
          'className' => 'App\\Providers\\AppServiceProvider',
@@ -35,6 +36,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
          'className' => 'App\\Providers\\AppServiceProvider',
@@ -58,6 +60,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Providers',
          'uses' => 
         array (
+          'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
          'className' => 'App\\Providers\\AppServiceProvider',
@@ -79,7 +82,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => 'caf306ef6a25a547bbb7edd5508a39b51c365083eb6dd58378cf2242018e94c7',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => '3689488ec5d856e23d2f8a4f90d5c9c66ff687018f97c0f72ba56e688e510e21',
     ),
   ),
 ));

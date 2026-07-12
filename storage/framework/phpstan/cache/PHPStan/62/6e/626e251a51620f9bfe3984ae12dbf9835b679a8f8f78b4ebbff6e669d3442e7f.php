@@ -2,7 +2,7 @@
 
 // osfsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/database/factories/UserFactory.php-presentSymbols
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-50bdc543f1b09d1a57260be55ad0e1a68aee4b34f63e1109dc94d9bcd3080526-8.5.8',
+   'variableKey' => 'v2-23b9d57e6202bae6f685498c6772986227bf09b20baaa537180468769421f710-8.5.8',
    'data' => 
   array (
     'classes' => 

@@ -1195,5 +1195,21 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       array (
       ),
     ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/vendor/composer/../spatie/laravel-permission/src/helpers.php' => 
+    array (
+      0 => '95eaff1b51b8fd6b9d6ff753b549581ac03c763dcf9a19238b78e08b427138c3',
+      1 => 
+      array (
+      ),
+      2 => 
+      array (
+        0 => 'getmodelforguard',
+        1 => 'setpermissionsteamid',
+        2 => 'getpermissionsteamid',
+      ),
+      3 => 
+      array (
+      ),
+    ),
   ),
 ));

@@ -1,0 +1,47 @@
+<?php
+
+namespace App\Actions\Tenancy;
+
+use App\Enums\TenantRole;
+use App\Models\Tenant;
+use App\Support\Tenancy\TenantContext;
+use Spatie\Permission\Models\Permission;
+use Spatie\Permission\Models\Role;
+use Spatie\Permission\PermissionRegistrar;
+
+class SetupTenantRoles
+{
+    /**
+     * Permission => roles that hold it. Extend as milestones add abilities.
+     *
+     * @var array<string, array<int, string>>
+     */
+    public const PERMISSIONS = [
+        'members.manage' => ['owner', 'admin'],
+        'billing.manage' => ['owner'],
+    ];
+
+    /**
+     * Create (or sync) the standard roles and permissions for a tenant.
+     */
+    public function handle(Tenant $tenant): void
+    {
+        app(TenantContext::class)->runAs($tenant, function (): void {
+            $roles = [];
+
+            foreach (TenantRole::values() as $name) {
+                $roles[$name] = Role::findOrCreate($name, 'web');
+            }
+
+            foreach (self::PERMISSIONS as $permission => $holders) {
+                $permissionModel = Permission::findOrCreate($permission, 'web');
+
+                foreach ($holders as $holder) {
+                    $roles[$holder]->givePermissionTo($permissionModel);
+                }
+            }
+
+            app(PermissionRegistrar::class)->forgetCachedPermissions();
+        });
+    }
+}

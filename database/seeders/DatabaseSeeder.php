@@ -2,24 +2,47 @@
 
 namespace Database\Seeders;
 
+use App\Actions\Tenancy\CreateTenant;
+use App\Enums\TenantRole;
 use App\Models\User;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use App\Support\Tenancy\TenantContext;
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
 {
-    use WithoutModelEvents;
-
     /**
-     * Seed the application's database.
+     * Seed the application's database with two demo tenants.
      */
     public function run(): void
     {
-        // User::factory(10)->create();
+        $createTenant = app(CreateTenant::class);
+        $context = app(TenantContext::class);
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        $demoTenants = [
+            [
+                'tenant' => 'Dhaka Trends',
+                'owner' => ['name' => 'Ayesha Rahman', 'email' => 'owner@dhakatrends.test'],
+            ],
+            [
+                'tenant' => 'Chattogram Bazar',
+                'owner' => ['name' => 'Tanvir Ahmed', 'email' => 'owner@ctgbazar.test'],
+            ],
+        ];
+
+        foreach ($demoTenants as $demo) {
+            $owner = $createTenant->handle($demo['tenant'], [
+                ...$demo['owner'],
+                'password' => 'password',
+            ]);
+
+            $context->runAs($owner->tenant()->firstOrFail(), function () use ($owner): void {
+                User::factory()
+                    ->count(2)
+                    ->create(['tenant_id' => $owner->tenant_id])
+                    ->each(fn (User $user) => $user->assignRole(TenantRole::Staff->value));
+            });
+        }
+
+        $context->set(null);
     }
 }
