@@ -28,6 +28,7 @@ class CreateTenant
             $tenant = Tenant::create([
                 'name' => $tenantName,
                 'slug' => $this->uniqueSlug($tenantName),
+                'sms_credits' => (int) config('sms.initial_credits'),
             ]);
 
             $this->setupTenantRoles->handle($tenant);

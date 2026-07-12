@@ -15,6 +15,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
           'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
           'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
+          'smsgateway' => 'App\\Services\\Sms\\Contracts\\SmsGateway',
+          'httpsmsdriver' => 'App\\Services\\Sms\\HttpSmsDriver',
+          'logsmsdriver' => 'App\\Services\\Sms\\LogSmsDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
@@ -42,6 +45,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
           'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
           'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
+          'smsgateway' => 'App\\Services\\Sms\\Contracts\\SmsGateway',
+          'httpsmsdriver' => 'App\\Services\\Sms\\HttpSmsDriver',
+          'logsmsdriver' => 'App\\Services\\Sms\\LogSmsDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
@@ -69,6 +75,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'fraudcheckdriver' => 'App\\Services\\Fraud\\Contracts\\FraudCheckDriver',
           'httpfraudcheckdriver' => 'App\\Services\\Fraud\\HttpFraudCheckDriver',
           'nullfraudcheckdriver' => 'App\\Services\\Fraud\\NullFraudCheckDriver',
+          'smsgateway' => 'App\\Services\\Sms\\Contracts\\SmsGateway',
+          'httpsmsdriver' => 'App\\Services\\Sms\\HttpSmsDriver',
+          'logsmsdriver' => 'App\\Services\\Sms\\LogSmsDriver',
           'tenantcontext' => 'App\\Support\\Tenancy\\TenantContext',
           'serviceprovider' => 'Illuminate\\Support\\ServiceProvider',
         ),
@@ -91,7 +100,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => '3974f2301eaed2394d2336829c34373b8648becb1c6b1ffd63b63dad4171bca9',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => '030ace13652653e4d04024fe5bdaec8451b6d75f17fc77164ca40bf413ae9c4f',
     ),
   ),
 ));

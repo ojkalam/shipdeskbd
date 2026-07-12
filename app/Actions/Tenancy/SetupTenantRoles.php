@@ -32,6 +32,7 @@ class SetupTenantRoles
         'channels.manage' => ['owner', 'admin'],
         'fraud.manage' => ['owner', 'admin'],
         'accounting.manage' => ['owner', 'admin'],
+        'notifications.manage' => ['owner', 'admin'],
     ];
 
     /**

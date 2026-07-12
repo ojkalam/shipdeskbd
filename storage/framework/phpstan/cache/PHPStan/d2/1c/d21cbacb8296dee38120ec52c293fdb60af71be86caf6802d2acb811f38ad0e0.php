@@ -36,7 +36,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/AppServiceProvider.php' => 
     array (
-      0 => '3974f2301eaed2394d2336829c34373b8648becb1c6b1ffd63b63dad4171bca9',
+      0 => '030ace13652653e4d04024fe5bdaec8451b6d75f17fc77164ca40bf413ae9c4f',
       1 => 
       array (
         0 => 'app\\providers\\appserviceprovider',
@@ -83,7 +83,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php' => 
     array (
-      0 => '73969dd26a62f1652b7106625d7a068128b8b067f20f0148ef0277376c2dc4e4',
+      0 => '691d53d8742ca627bde2898b7ad498ca2adb88010d2d0f5f4bb78f83727acffe',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\createtenant',
@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => 'e39e5616e1b771cb754c879b56f234e9f02fb0e2c76856cd245389a5f9a96c52',
+      0 => '1eb1c4665cf0e73662e50d0d14c2bad9e58141f6a4f89f5a8388de3d41108a20',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -472,7 +472,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php' => 
     array (
-      0 => '58988897a506c4198376e237c09fe2ee6b9b802e9e7f5cb08a6059855e6db716',
+      0 => '4fa27d227e907d838df1e627dcb854c183a77cc9ce9b21e52cb6a3c3759dda60',
       1 => 
       array (
         0 => 'app\\models\\tenant',
@@ -485,6 +485,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         3 => 'app\\models\\subscriptions',
         4 => 'app\\models\\currentsubscription',
         5 => 'app\\models\\isactive',
+        6 => 'app\\models\\smssettingfor',
       ),
       3 => 
       array (
@@ -1724,7 +1725,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php' => 
     array (
-      0 => 'd9985a188a48a1bec6e598ed032c7635e02fb8f85dec2f577efb81aff60d7a48',
+      0 => '7985875c0b6089db2e1380b9d5aa8c226359cef937727a3cbc881997ed51f4ea',
       1 => 
       array (
         0 => 'app\\actions\\orders\\transitionorderstatus',
@@ -2096,7 +2097,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php' => 
     array (
-      0 => '8e9c7677d25039e6afacb4db9ea56c4018651a18ee65cd0a989feb87e86d24d8',
+      0 => 'fad7b2453cc303fecdbb4cfb8912fef4377ce7209de1a8a56f85fb19847fa076',
       1 => 
       array (
         0 => 'app\\jobs\\createconsignment',
@@ -2925,6 +2926,115 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       2 => 
       array (
         0 => 'app\\services\\accounting\\formonth',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Notifications/NotificationSettingsController.php' => 
+    array (
+      0 => '297870676d776590c5a3129f53051827f495a9195582949e0408124e3d4a41ed',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\notifications\\notificationsettingscontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\notifications\\index',
+        1 => 'app\\http\\controllers\\notifications\\update',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SendOrderSms.php' => 
+    array (
+      0 => 'a95f5d4baa71098dfc6f0ff8861716285a57d02df38d2c873b86504588e8c6db',
+      1 => 
+      array (
+        0 => 'app\\jobs\\sendordersms',
+      ),
+      2 => 
+      array (
+        0 => 'app\\jobs\\backoff',
+        1 => 'app\\jobs\\__construct',
+        2 => 'app\\jobs\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Sms/Contracts/SmsGateway.php' => 
+    array (
+      0 => 'cb3b08db58112e3ae6fd15e1a9086001c1b456856a7eff1ade874e8a2a36e5e8',
+      1 => 
+      array (
+        0 => 'app\\services\\sms\\contracts\\smsgateway',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\sms\\contracts\\send',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Sms/HttpSmsDriver.php' => 
+    array (
+      0 => '400b7fbf938d5935dafe8a61d8aa0935ca2b996fa861b0a863ff41c4b906e60a',
+      1 => 
+      array (
+        0 => 'app\\services\\sms\\httpsmsdriver',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\sms\\__construct',
+        1 => 'app\\services\\sms\\send',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Sms/LogSmsDriver.php' => 
+    array (
+      0 => 'ec6cf012aa5748963766f818348b6479f4da7c6678832e11b60fcd5cc10210c1',
+      1 => 
+      array (
+        0 => 'app\\services\\sms\\logsmsdriver',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\sms\\send',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Sms/SmsResult.php' => 
+    array (
+      0 => 'f76ad86776a5497fef3bca0df1c2e55bed0da60d3f26c87c6ef40c87f92c9c0e',
+      1 => 
+      array (
+        0 => 'app\\services\\sms\\smsresult',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\sms\\__construct',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Sms/SmsTemplateRenderer.php' => 
+    array (
+      0 => 'f677e34ee99e8fb7918aa927a1db0c873060262b2d8418e0c365f67de7a888d3',
+      1 => 
+      array (
+        0 => 'app\\services\\sms\\smstemplaterenderer',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\sms\\render',
       ),
       3 => 
       array (

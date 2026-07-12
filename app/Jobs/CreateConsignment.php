@@ -69,6 +69,8 @@ class CreateConsignment implements ShouldQueue
                 $order = $transitionOrder->handle($order, $step);
             }
         }
+
+        SendOrderSms::dispatch($order->id, 'order_shipped', $shipment->id);
     }
 
     /**

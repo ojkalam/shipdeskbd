@@ -5,6 +5,7 @@ namespace App\Actions\Orders;
 use App\Actions\Inventory\AdjustStock;
 use App\Enums\OrderStatus;
 use App\Enums\StockMovementType;
+use App\Jobs\SendOrderSms;
 use App\Models\Order;
 use App\Models\Warehouse;
 use App\Services\Inventory\InsufficientStockException;
@@ -61,6 +62,14 @@ class TransitionOrderStatus
                 ...($target === OrderStatus::Approved ? ['approved_at' => now()] : []),
                 ...($target === OrderStatus::Delivered ? ['delivered_at' => now()] : []),
             ]);
+
+            if ($target === OrderStatus::Approved) {
+                SendOrderSms::dispatch($order->id, 'order_confirmed')->afterCommit();
+            }
+
+            if ($target === OrderStatus::Delivered) {
+                SendOrderSms::dispatch($order->id, 'order_delivered')->afterCommit();
+            }
 
             return $order;
         });

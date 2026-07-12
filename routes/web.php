@@ -18,6 +18,7 @@ use App\Http\Controllers\Inventory\WarehouseController;
 use App\Http\Controllers\Members\AcceptInvitationController;
 use App\Http\Controllers\Members\InvitationController;
 use App\Http\Controllers\Members\MemberController;
+use App\Http\Controllers\Notifications\NotificationSettingsController;
 use App\Http\Controllers\Orders\OrderController;
 use App\Http\Controllers\Orders\OrderDocumentController;
 use App\Http\Controllers\Products\CategoryController;
@@ -91,6 +92,9 @@ Route::middleware('auth')->group(function () {
     Route::post('/expenses', [ExpenseController::class, 'store'])->name('expenses.store');
     Route::delete('/expenses/{expense}', [ExpenseController::class, 'destroy'])->name('expenses.destroy');
     Route::get('/reports/profitability', ProfitabilityController::class)->name('reports.profitability');
+
+    Route::get('/notifications', [NotificationSettingsController::class, 'index'])->name('notifications.index');
+    Route::patch('/notifications', [NotificationSettingsController::class, 'update'])->name('notifications.update');
 
     Route::get('/fraud', [IpBlockController::class, 'index'])->name('fraud.index');
     Route::post('/fraud/ip-blocks', [IpBlockController::class, 'store'])->name('fraud.ip-blocks.store');

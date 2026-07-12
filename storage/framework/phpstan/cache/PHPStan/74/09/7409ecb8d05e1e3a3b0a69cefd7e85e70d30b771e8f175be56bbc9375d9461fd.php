@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\Tenant
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-58988897a506c4198376e237c09fe2ee6b9b802e9e7f5cb08a6059855e6db716',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-4fa27d227e907d838df1e627dcb854c183a77cc9ce9b21e52cb6a3c3759dda60',
    'data' => 
   array (
     'locatedSource' => 
@@ -22,12 +22,15 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'isEnum' => false,
     'isBackedEnum' => false,
     'modifiers' => 0,
-    'docComment' => NULL,
+    'docComment' => '/**
+ * @property array<string, mixed>|null $settings
+ * @property int $sms_credits
+ */',
     'attributes' => 
     array (
     ),
-    'startLine' => 10,
-    'endLine' => 72,
+    'startLine' => 14,
+    'endLine' => 93,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Database\\Eloquent\\Model',
@@ -52,23 +55,23 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'type' => NULL,
         'default' => 
         array (
-          'code' => '[\'name\', \'slug\', \'status\', \'settings\']',
+          'code' => '[\'name\', \'slug\', \'status\', \'settings\', \'sms_credits\']',
           'attributes' => 
           array (
-            'startLine' => 15,
-            'endLine' => 20,
-            'startTokenPos' => 50,
-            'startFilePos' => 334,
-            'endTokenPos' => 64,
-            'endFilePos' => 410,
+            'startLine' => 19,
+            'endLine' => 25,
+            'startTokenPos' => 52,
+            'startFilePos' => 421,
+            'endTokenPos' => 69,
+            'endFilePos' => 520,
           ),
         ),
         'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 15,
-        'endLine' => 20,
+        'startLine' => 19,
+        'endLine' => 25,
         'startColumn' => 5,
         'endColumn' => 6,
         'isPromoted' => false,
@@ -103,8 +106,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return array<string, string>
  */',
-        'startLine' => 25,
-        'endLine' => 30,
+        'startLine' => 30,
+        'endLine' => 35,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -140,8 +143,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return HasMany<User, $this>
  */',
-        'startLine' => 35,
-        'endLine' => 38,
+        'startLine' => 40,
+        'endLine' => 43,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -177,8 +180,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return HasMany<TenantInvitation, $this>
  */',
-        'startLine' => 43,
-        'endLine' => 46,
+        'startLine' => 48,
+        'endLine' => 51,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -214,8 +217,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return HasMany<Subscription, $this>
  */',
-        'startLine' => 51,
-        'endLine' => 54,
+        'startLine' => 56,
+        'endLine' => 59,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -270,8 +273,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * The tenant\'s currently valid subscription (trialing or active), if any.
  */',
-        'startLine' => 59,
-        'endLine' => 66,
+        'startLine' => 64,
+        'endLine' => 71,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -305,8 +308,73 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 68,
-        'endLine' => 71,
+        'startLine' => 73,
+        'endLine' => 76,
+        'startColumn' => 5,
+        'endColumn' => 5,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'App\\Models',
+        'declaringClassName' => 'App\\Models\\Tenant',
+        'implementingClassName' => 'App\\Models\\Tenant',
+        'currentClassName' => 'App\\Models\\Tenant',
+        'aliasName' => NULL,
+      ),
+      'smsSettingFor' => 
+      array (
+        'name' => 'smsSettingFor',
+        'parameters' => 
+        array (
+          'event' => 
+          array (
+            'name' => 'event',
+            'default' => NULL,
+            'type' => 
+            array (
+              'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+              'data' => 
+              array (
+                'name' => 'string',
+                'isIdentifier' => true,
+              ),
+            ),
+            'isVariadic' => false,
+            'byRef' => false,
+            'isPromoted' => false,
+            'attributes' => 
+            array (
+            ),
+            'startLine' => 83,
+            'endLine' => 83,
+            'startColumn' => 35,
+            'endColumn' => 47,
+            'parameterIndex' => 0,
+            'isOptional' => false,
+          ),
+        ),
+        'returnsReference' => false,
+        'returnType' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'array',
+            'isIdentifier' => true,
+          ),
+        ),
+        'attributes' => 
+        array (
+        ),
+        'docComment' => '/**
+ * Per-event SMS notification setting, falling back to config defaults.
+ *
+ * @return array{enabled: bool, template: string}
+ */',
+        'startLine' => 83,
+        'endLine' => 92,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

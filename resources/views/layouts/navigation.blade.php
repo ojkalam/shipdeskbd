@@ -46,6 +46,11 @@
                             {{ __('Accounting') }}
                         </x-nav-link>
                     @endcan
+                    @can('notifications.manage')
+                        <x-nav-link :href="route('notifications.index')" :active="request()->routeIs('notifications.*')">
+                            {{ __('SMS') }}
+                        </x-nav-link>
+                    @endcan
                     @can('viewAny', \App\Models\User::class)
                         <x-nav-link :href="route('members.index')" :active="request()->routeIs('members.*')">
                             {{ __('Members') }}

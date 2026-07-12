@@ -15,6 +15,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'adjuststock' => 'App\\Actions\\Inventory\\AdjustStock',
           'orderstatus' => 'App\\Enums\\OrderStatus',
           'stockmovementtype' => 'App\\Enums\\StockMovementType',
+          'sendordersms' => 'App\\Jobs\\SendOrderSms',
           'order' => 'App\\Models\\Order',
           'warehouse' => 'App\\Models\\Warehouse',
           'insufficientstockexception' => 'App\\Services\\Inventory\\InsufficientStockException',
@@ -45,6 +46,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'adjuststock' => 'App\\Actions\\Inventory\\AdjustStock',
           'orderstatus' => 'App\\Enums\\OrderStatus',
           'stockmovementtype' => 'App\\Enums\\StockMovementType',
+          'sendordersms' => 'App\\Jobs\\SendOrderSms',
           'order' => 'App\\Models\\Order',
           'warehouse' => 'App\\Models\\Warehouse',
           'insufficientstockexception' => 'App\\Services\\Inventory\\InsufficientStockException',
@@ -75,6 +77,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'adjuststock' => 'App\\Actions\\Inventory\\AdjustStock',
           'orderstatus' => 'App\\Enums\\OrderStatus',
           'stockmovementtype' => 'App\\Enums\\StockMovementType',
+          'sendordersms' => 'App\\Jobs\\SendOrderSms',
           'order' => 'App\\Models\\Order',
           'warehouse' => 'App\\Models\\Warehouse',
           'insufficientstockexception' => 'App\\Services\\Inventory\\InsufficientStockException',
@@ -105,6 +108,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'adjuststock' => 'App\\Actions\\Inventory\\AdjustStock',
           'orderstatus' => 'App\\Enums\\OrderStatus',
           'stockmovementtype' => 'App\\Enums\\StockMovementType',
+          'sendordersms' => 'App\\Jobs\\SendOrderSms',
           'order' => 'App\\Models\\Order',
           'warehouse' => 'App\\Models\\Warehouse',
           'insufficientstockexception' => 'App\\Services\\Inventory\\InsufficientStockException',
@@ -130,7 +134,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php' => 'd9985a188a48a1bec6e598ed032c7635e02fb8f85dec2f577efb81aff60d7a48',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php' => '7985875c0b6089db2e1380b9d5aa8c226359cef937727a3cbc881997ed51f4ea',
     ),
   ),
 ));

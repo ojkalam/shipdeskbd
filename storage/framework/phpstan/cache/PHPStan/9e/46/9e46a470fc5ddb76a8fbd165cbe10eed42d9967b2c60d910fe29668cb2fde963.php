@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/CreateTenant.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Actions\Tenancy\CreateTenant
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-73969dd26a62f1652b7106625d7a068128b8b067f20f0148ef0277376c2dc4e4',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-691d53d8742ca627bde2898b7ad498ca2adb88010d2d0f5f4bb78f83727acffe',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 14,
-    'endLine' => 67,
+    'endLine' => 68,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -206,7 +206,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  * @param  array{name: string, email: string, password: string}  $owner
  */',
         'startLine' => 25,
-        'endLine' => 54,
+        'endLine' => 55,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -244,8 +244,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 56,
-            'endLine' => 56,
+            'startLine' => 57,
+            'endLine' => 57,
             'startColumn' => 35,
             'endColumn' => 46,
             'parameterIndex' => 0,
@@ -266,8 +266,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 56,
-        'endLine' => 66,
+        'startLine' => 57,
+        'endLine' => 67,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/CreateConsignment.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Jobs\CreateConsignment
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-8e9c7677d25039e6afacb4db9ea56c4018651a18ee65cd0a989feb87e86d24d8',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-fad7b2453cc303fecdbb4cfb8912fef4377ce7209de1a8a56f85fb19847fa076',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 15,
-    'endLine' => 87,
+    'endLine' => 89,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -284,7 +284,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         ),
         'docComment' => NULL,
         'startLine' => 31,
-        'endLine' => 72,
+        'endLine' => 74,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -341,8 +341,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 77,
-            'endLine' => 77,
+            'startLine' => 79,
+            'endLine' => 79,
             'startColumn' => 28,
             'endColumn' => 48,
             'parameterIndex' => 0,
@@ -365,8 +365,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * HTTP/transport errors exhaust retries and then surface on the shipment.
  */',
-        'startLine' => 77,
-        'endLine' => 86,
+        'startLine' => 79,
+        'endLine' => 88,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

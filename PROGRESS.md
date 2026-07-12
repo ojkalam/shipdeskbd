@@ -1,13 +1,18 @@
 # PROGRESS
 
-## Current milestone: M10 — Notifications (SMS + Email)
+## Current milestone: M11 — Dashboard & Reporting
 
-- [ ] M10.1 SmsGateway contract + config-driven HTTP driver + log driver
-- [ ] M10.2 Events: order confirmed/shipped/delivered; per-tenant toggle + template editor
-- [ ] M10.3 Queued sending with per-tenant SMS credit counter
-- [ ] M10.4 Tests: template rendering, toggle respected, queue dispatch assertions
+- [ ] M11.1 KPI dashboard (orders, revenue, success rate, pending approvals, low stock, courier performance)
+- [ ] M11.2 Charts (orders/revenue over time, channel split) via cached endpoints
+- [ ] M11.3 CSV export for orders/inventory/customers
+- [ ] M11.4 Tests: metric queries against fixtures, export contents
 
 ### Done
+
+- [x] M10.1 SmsGateway contract; log driver + provider-agnostic HTTP driver (config-driven)
+- [x] M10.2 order_confirmed/shipped/delivered events; per-tenant toggles + template editor w/ placeholders
+- [x] M10.3 Queued SendOrderSms (afterCommit) with atomic per-tenant credit decrement, zero-credit skip, guest-phone skip
+- [x] M10.4 Tests: rendering, toggles, queue assertions, http driver shape + failure, credits
 
 - [x] M9.1 cod_settlements + shipment pivot (settle-once unique), ReconcileCodSettlement with expected = Σ(cod − fee), variance = payout − expected
 - [x] M9.2 expenses CRUD (category, channel, month filter)

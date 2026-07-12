@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Orders/TransitionOrderStatus.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Actions\Orders\TransitionOrderStatus
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-d9985a188a48a1bec6e598ed032c7635e02fb8f85dec2f577efb81aff60d7a48',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-7985875c0b6089db2e1380b9d5aa8c226359cef937727a3cbc881997ed51f4ea',
    'data' => 
   array (
     'locatedSource' => 
@@ -26,8 +26,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 14,
-    'endLine' => 92,
+    'startLine' => 15,
+    'endLine' => 101,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -62,8 +62,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'attributes' => 
         array (
         ),
-        'startLine' => 16,
-        'endLine' => 16,
+        'startLine' => 17,
+        'endLine' => 17,
         'startColumn' => 33,
         'endColumn' => 66,
         'isPromoted' => true,
@@ -100,8 +100,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 16,
-            'endLine' => 16,
+            'startLine' => 17,
+            'endLine' => 17,
             'startColumn' => 33,
             'endColumn' => 66,
             'parameterIndex' => 0,
@@ -114,8 +114,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'docComment' => NULL,
-        'startLine' => 16,
-        'endLine' => 16,
+        'startLine' => 17,
+        'endLine' => 17,
         'startColumn' => 5,
         'endColumn' => 70,
         'couldThrow' => false,
@@ -153,8 +153,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 29,
-            'endLine' => 29,
+            'startLine' => 30,
+            'endLine' => 30,
             'startColumn' => 9,
             'endColumn' => 20,
             'parameterIndex' => 0,
@@ -179,8 +179,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 30,
-            'endLine' => 30,
+            'startLine' => 31,
+            'endLine' => 31,
             'startColumn' => 9,
             'endColumn' => 27,
             'parameterIndex' => 1,
@@ -194,12 +194,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
               'code' => 'null',
               'attributes' => 
               array (
-                'startLine' => 31,
-                'endLine' => 31,
-                'startTokenPos' => 95,
-                'startFilePos' => 976,
-                'endTokenPos' => 95,
-                'endFilePos' => 979,
+                'startLine' => 32,
+                'endLine' => 32,
+                'startTokenPos' => 100,
+                'startFilePos' => 1003,
+                'endTokenPos' => 100,
+                'endFilePos' => 1006,
               ),
             ),
             'type' => 
@@ -236,8 +236,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 31,
-            'endLine' => 31,
+            'startLine' => 32,
+            'endLine' => 32,
             'startColumn' => 9,
             'endColumn' => 43,
             'parameterIndex' => 2,
@@ -251,12 +251,12 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
               'code' => 'null',
               'attributes' => 
               array (
-                'startLine' => 32,
-                'endLine' => 32,
-                'startTokenPos' => 105,
-                'startFilePos' => 1005,
-                'endTokenPos' => 105,
-                'endFilePos' => 1008,
+                'startLine' => 33,
+                'endLine' => 33,
+                'startTokenPos' => 110,
+                'startFilePos' => 1032,
+                'endTokenPos' => 110,
+                'endFilePos' => 1035,
               ),
             ),
             'type' => 
@@ -293,8 +293,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 32,
-            'endLine' => 32,
+            'startLine' => 33,
+            'endLine' => 33,
             'startColumn' => 9,
             'endColumn' => 27,
             'parameterIndex' => 3,
@@ -324,8 +324,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  * @throws InvalidOrderTransitionException
  * @throws InsufficientStockException
  */',
-        'startLine' => 28,
-        'endLine' => 67,
+        'startLine' => 29,
+        'endLine' => 76,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => true,
@@ -363,8 +363,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 72,
-            'endLine' => 72,
+            'startLine' => 81,
+            'endLine' => 81,
             'startColumn' => 34,
             'endColumn' => 45,
             'parameterIndex' => 0,
@@ -389,8 +389,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 72,
-            'endLine' => 72,
+            'startLine' => 81,
+            'endLine' => 81,
             'startColumn' => 48,
             'endColumn' => 61,
             'parameterIndex' => 1,
@@ -415,8 +415,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 72,
-            'endLine' => 72,
+            'startLine' => 81,
+            'endLine' => 81,
             'startColumn' => 64,
             'endColumn' => 86,
             'parameterIndex' => 2,
@@ -441,8 +441,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 72,
-            'endLine' => 72,
+            'startLine' => 81,
+            'endLine' => 81,
             'startColumn' => 89,
             'endColumn' => 108,
             'parameterIndex' => 3,
@@ -486,8 +486,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 72,
-            'endLine' => 72,
+            'startLine' => 81,
+            'endLine' => 81,
             'startColumn' => 111,
             'endColumn' => 122,
             'parameterIndex' => 4,
@@ -510,8 +510,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * Apply a signed multiple of every stocked line item to a warehouse.
  */',
-        'startLine' => 72,
-        'endLine' => 91,
+        'startLine' => 81,
+        'endLine' => 100,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
