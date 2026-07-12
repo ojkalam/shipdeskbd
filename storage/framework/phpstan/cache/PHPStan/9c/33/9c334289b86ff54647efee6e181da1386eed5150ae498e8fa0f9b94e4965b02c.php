@@ -13,7 +13,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'uses' => 
         array (
           'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'stocklevelobserver' => 'App\\Observers\\StockLevelObserver',
           'stocklevelfactory' => 'Database\\Factories\\StockLevelFactory',
+          'observedby' => 'Illuminate\\Database\\Eloquent\\Attributes\\ObservedBy',
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
@@ -428,7 +430,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'uses' => 
         array (
           'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'stocklevelobserver' => 'App\\Observers\\StockLevelObserver',
           'stocklevelfactory' => 'Database\\Factories\\StockLevelFactory',
+          'observedby' => 'Illuminate\\Database\\Eloquent\\Attributes\\ObservedBy',
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
@@ -444,7 +448,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
            'uses' => 
           array (
             'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+            'stocklevelobserver' => 'App\\Observers\\StockLevelObserver',
             'stocklevelfactory' => 'Database\\Factories\\StockLevelFactory',
+            'observedby' => 'Illuminate\\Database\\Eloquent\\Attributes\\ObservedBy',
             'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
             'model' => 'Illuminate\\Database\\Eloquent\\Model',
             'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
@@ -481,7 +487,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'uses' => 
         array (
           'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'stocklevelobserver' => 'App\\Observers\\StockLevelObserver',
           'stocklevelfactory' => 'Database\\Factories\\StockLevelFactory',
+          'observedby' => 'Illuminate\\Database\\Eloquent\\Attributes\\ObservedBy',
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
@@ -497,7 +505,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
            'uses' => 
           array (
             'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+            'stocklevelobserver' => 'App\\Observers\\StockLevelObserver',
             'stocklevelfactory' => 'Database\\Factories\\StockLevelFactory',
+            'observedby' => 'Illuminate\\Database\\Eloquent\\Attributes\\ObservedBy',
             'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
             'model' => 'Illuminate\\Database\\Eloquent\\Model',
             'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
@@ -534,7 +544,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'uses' => 
         array (
           'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+          'stocklevelobserver' => 'App\\Observers\\StockLevelObserver',
           'stocklevelfactory' => 'Database\\Factories\\StockLevelFactory',
+          'observedby' => 'Illuminate\\Database\\Eloquent\\Attributes\\ObservedBy',
           'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
           'model' => 'Illuminate\\Database\\Eloquent\\Model',
           'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
@@ -550,7 +562,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
            'uses' => 
           array (
             'belongstotenant' => 'App\\Models\\Concerns\\BelongsToTenant',
+            'stocklevelobserver' => 'App\\Observers\\StockLevelObserver',
             'stocklevelfactory' => 'Database\\Factories\\StockLevelFactory',
+            'observedby' => 'Illuminate\\Database\\Eloquent\\Attributes\\ObservedBy',
             'hasfactory' => 'Illuminate\\Database\\Eloquent\\Factories\\HasFactory',
             'model' => 'Illuminate\\Database\\Eloquent\\Model',
             'belongsto' => 'Illuminate\\Database\\Eloquent\\Relations\\BelongsTo',
@@ -584,7 +598,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php' => '8fb617071cb40b74227deff670414311088e5228661a25e2226bfb56a1a7c815',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php' => 'c99107911f2843260918726b6ec2b42da51a7a78e9944cadf93d409726ed36c2',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Concerns/BelongsToTenant.php' => '1d8048002c2a5eda30eca550a0aadd4c6d15304fe3deb41523e094157056479a',
       '/Users/kalam/Allprojects/toloapps/shipdeskbd/vendor/composer/../laravel/framework/src/Illuminate/Database/Eloquent/Factories/HasFactory.php' => 'b6cb2b164e90168e80963a5549541f5f3188a3ec8cfd368bf3611bd94fbd46a7',
     ),

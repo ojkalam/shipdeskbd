@@ -1,14 +1,19 @@
 # PROGRESS
 
-## Current milestone: M7 — Store Connectors (WooCommerce, Shopify)
+## Current milestone: M8 — Fraud Prevention & Order Approval
 
-- [ ] M7.1 `channel_connections` (encrypted creds, webhook secrets, sync state)
-- [ ] M7.2 WooCommerce: connect, register webhooks, idempotent order ingestion, stock push
-- [ ] M7.3 Shopify: custom-app token, webhooks, idempotent ingestion, inventory push
-- [ ] M7.4 Sync dashboard: health, last sync, error log, manual re-sync
-- [ ] M7.5 Tests: signature verification, idempotent replay, mapping edge cases
+- [ ] M8.1 `ip_blocks` middleware on public ingest paths; per-order captured IP
+- [ ] M8.2 Delivery Success Meter: FraudScoreService + phone_risk_cache + badge
+- [ ] M8.3 Approval workflow: risk badge + duplicate-order warning on approval screen
+- [ ] M8.4 Tests: scoring math, cache TTL, blocked-IP rejection, approval gate
 
 ### Done
+
+- [x] M7.1 channel_connections (encrypted creds, webhook secrets, sync state)
+- [x] M7.2 WooCommerce connector: HMAC webhook verify, webhook registration, order map, stock push by SKU
+- [x] M7.3 Shopify connector: HMAC verify, webhook registration, order map, GraphQL SKU→inventory push w/ 429 retry
+- [x] M7.4 Channels dashboard: health, last sync, last error, re-sync, push-stock toggle, disconnect
+- [x] M7.5 Tests: signatures, idempotent replay (one order), guest checkout placeholder phone, patch-not-duplicate, cross-channel refs, stock push dispatch
 
 - [x] M6.1 courier_accounts (encrypted:array creds) + shipments + CourierAdapter/CourierManager
 - [x] M6.2 Steadfast adapter (create_order, status_by_cid, status map)

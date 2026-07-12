@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Actions\Tenancy\SetupTenantRoles
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-320a6b7aeda9122afe58975fba8688aba70d9b2b15dfc60debe0416a43685c92',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-4b8e19ae2a3e21bc4d0ab099fe9718705a360c22b3fd5112d7ce3db39ab6bcba',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,7 +27,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     array (
     ),
     'startLine' => 12,
-    'endLine' => 57,
+    'endLine' => 58,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -48,15 +48,15 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'type' => NULL,
         'value' => 
         array (
-          'code' => '[\'members.manage\' => [\'owner\', \'admin\'], \'billing.manage\' => [\'owner\'], \'products.manage\' => [\'owner\', \'admin\'], \'inventory.manage\' => [\'owner\', \'admin\', \'staff\'], \'purchase_orders.manage\' => [\'owner\', \'admin\'], \'customers.manage\' => [\'owner\', \'admin\', \'staff\'], \'customers.merge\' => [\'owner\', \'admin\'], \'orders.manage\' => [\'owner\', \'admin\', \'staff\'], \'orders.approve\' => [\'owner\', \'admin\'], \'orders.assign\' => [\'owner\', \'admin\'], \'couriers.manage\' => [\'owner\', \'admin\'], \'shipments.manage\' => [\'owner\', \'admin\', \'staff\']]',
+          'code' => '[\'members.manage\' => [\'owner\', \'admin\'], \'billing.manage\' => [\'owner\'], \'products.manage\' => [\'owner\', \'admin\'], \'inventory.manage\' => [\'owner\', \'admin\', \'staff\'], \'purchase_orders.manage\' => [\'owner\', \'admin\'], \'customers.manage\' => [\'owner\', \'admin\', \'staff\'], \'customers.merge\' => [\'owner\', \'admin\'], \'orders.manage\' => [\'owner\', \'admin\', \'staff\'], \'orders.approve\' => [\'owner\', \'admin\'], \'orders.assign\' => [\'owner\', \'admin\'], \'couriers.manage\' => [\'owner\', \'admin\'], \'shipments.manage\' => [\'owner\', \'admin\', \'staff\'], \'channels.manage\' => [\'owner\', \'admin\']]',
           'attributes' => 
           array (
             'startLine' => 19,
-            'endLine' => 32,
+            'endLine' => 33,
             'startTokenPos' => 53,
             'startFilePos' => 449,
-            'endTokenPos' => 208,
-            'endFilePos' => 1073,
+            'endTokenPos' => 220,
+            'endFilePos' => 1122,
           ),
         ),
         'docComment' => '/**
@@ -68,7 +68,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         array (
         ),
         'startLine' => 19,
-        'endLine' => 32,
+        'endLine' => 33,
         'startColumn' => 5,
         'endColumn' => 6,
       ),
@@ -102,8 +102,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 37,
-            'endLine' => 37,
+            'startLine' => 38,
+            'endLine' => 38,
             'startColumn' => 28,
             'endColumn' => 41,
             'parameterIndex' => 0,
@@ -126,8 +126,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * Create (or sync) the standard roles and permissions for a tenant.
  */',
-        'startLine' => 37,
-        'endLine' => 56,
+        'startLine' => 38,
+        'endLine' => 57,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

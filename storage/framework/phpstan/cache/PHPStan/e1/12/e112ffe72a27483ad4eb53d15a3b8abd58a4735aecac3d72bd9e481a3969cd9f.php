@@ -87,7 +87,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/database/factories/StockLevelFactory.php' => '13d08c91985b4eda2aaf784b7343680767b283b6ffb94978e8fb7922b316c0fb',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/database/factories/StockLevelFactory.php' => '7c5ffdc82df2ebb5194581dcc4fec894c1b2f6018e3c3c79c5010dba9722b366',
     ),
   ),
 ));

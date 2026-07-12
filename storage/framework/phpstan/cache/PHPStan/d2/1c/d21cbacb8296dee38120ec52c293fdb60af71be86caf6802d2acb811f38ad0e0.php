@@ -116,7 +116,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/SetupTenantRoles.php' => 
     array (
-      0 => '320a6b7aeda9122afe58975fba8688aba70d9b2b15dfc60debe0416a43685c92',
+      0 => '4b8e19ae2a3e21bc4d0ab099fe9718705a360c22b3fd5112d7ce3db39ab6bcba',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\setuptenantroles',
@@ -1430,7 +1430,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php' => 
     array (
-      0 => '8fb617071cb40b74227deff670414311088e5228661a25e2226bfb56a1a7c815',
+      0 => 'c99107911f2843260918726b6ec2b42da51a7a78e9944cadf93d409726ed36c2',
       1 => 
       array (
         0 => 'app\\models\\stocklevel',
@@ -2399,6 +2399,273 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         7 => 'app\\services\\couriers\\coverageareas',
         8 => 'app\\services\\couriers\\successrate',
         9 => 'app\\services\\couriers\\normalizestatus',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Channels/UpsertChannelOrder.php' => 
+    array (
+      0 => '59dd1edfc03e307d9a69d1f5593d324cde03f5a81035ae27f4c1d7f335703616',
+      1 => 
+      array (
+        0 => 'app\\actions\\channels\\upsertchannelorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\channels\\__construct',
+        1 => 'app\\actions\\channels\\handle',
+        2 => 'app\\actions\\channels\\resolvephone',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Channels/ChannelConnectionController.php' => 
+    array (
+      0 => 'a003aedaf81ad597854bd01f96c30ef64826b9aa3ea20ed1997e7936f8644e47',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\channels\\channelconnectioncontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\channels\\index',
+        1 => 'app\\http\\controllers\\channels\\store',
+        2 => 'app\\http\\controllers\\channels\\resync',
+        3 => 'app\\http\\controllers\\channels\\togglepushstock',
+        4 => 'app\\http\\controllers\\channels\\destroy',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Webhooks/ChannelWebhookController.php' => 
+    array (
+      0 => '52b44ec1434e185f6705971fd54178798a99d06d4aba11bf049e52622a4d64b5',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\webhooks\\channelwebhookcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\webhooks\\__invoke',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Channels/StoreChannelConnectionRequest.php' => 
+    array (
+      0 => '3e63408b12bec36128e5894f74dd632255a7244164de3572b22077fe024cba27',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\channels\\storechannelconnectionrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\channels\\authorize',
+        1 => 'app\\http\\requests\\channels\\rules',
+        2 => 'app\\http\\requests\\channels\\withvalidator',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/IngestChannelOrder.php' => 
+    array (
+      0 => '79c4cf43fb48b820a3c86d2a447d6fc3f4cc8ad5e59a19452686defeb3eaf525',
+      1 => 
+      array (
+        0 => 'app\\jobs\\ingestchannelorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\jobs\\backoff',
+        1 => 'app\\jobs\\__construct',
+        2 => 'app\\jobs\\handle',
+        3 => 'app\\jobs\\failed',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/PushStockLevel.php' => 
+    array (
+      0 => '8921f31886a41a3861590582729bb7a23e3445ec92499ead1379f7ef1be516eb',
+      1 => 
+      array (
+        0 => 'app\\jobs\\pushstocklevel',
+      ),
+      2 => 
+      array (
+        0 => 'app\\jobs\\backoff',
+        1 => 'app\\jobs\\__construct',
+        2 => 'app\\jobs\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Jobs/SyncChannelOrders.php' => 
+    array (
+      0 => '1aa3f905c2fde2a82f82cec8e0148ec9ec753951602a1b5ad39b9ce5195fcca2',
+      1 => 
+      array (
+        0 => 'app\\jobs\\syncchannelorders',
+      ),
+      2 => 
+      array (
+        0 => 'app\\jobs\\__construct',
+        1 => 'app\\jobs\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/ChannelConnection.php' => 
+    array (
+      0 => 'ef2d3cbc14e32d5de09c303b42e2fedcc303ab1173586a8755d7a12a75e0e32e',
+      1 => 
+      array (
+        0 => 'app\\models\\channelconnection',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\credential',
+        2 => 'app\\models\\setting',
+        3 => 'app\\models\\pushesstock',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Observers/StockLevelObserver.php' => 
+    array (
+      0 => '03355e8ba7fad3133cfb17996fcacc09af1706a8c5ab4ec86de48d8da32b748d',
+      1 => 
+      array (
+        0 => 'app\\observers\\stocklevelobserver',
+      ),
+      2 => 
+      array (
+        0 => 'app\\observers\\updated',
+        1 => 'app\\observers\\pushtochannels',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Policies/ChannelConnectionPolicy.php' => 
+    array (
+      0 => '3d40312158f0608c0ed7ad7d7e5eb5823809b0e339929db0ebdfd33bc27dfe4f',
+      1 => 
+      array (
+        0 => 'app\\policies\\channelconnectionpolicy',
+      ),
+      2 => 
+      array (
+        0 => 'app\\policies\\viewany',
+        1 => 'app\\policies\\create',
+        2 => 'app\\policies\\update',
+        3 => 'app\\policies\\delete',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/ChannelManager.php' => 
+    array (
+      0 => '99fa4615de67564d01d9ad7872c76abd55f20460e148c1b9decd06c6d1e78c44',
+      1 => 
+      array (
+        0 => 'app\\services\\channels\\channelmanager',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\channels\\available',
+        1 => 'app\\services\\channels\\credentialfields',
+        2 => 'app\\services\\channels\\connectorfor',
+        3 => 'app\\services\\channels\\connector',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/Contracts/ChannelConnector.php' => 
+    array (
+      0 => 'caacb986ae7d1afeaccfb913a036955f9e18fc1ac7100d2972f7f250ad20fd38',
+      1 => 
+      array (
+        0 => 'app\\services\\channels\\contracts\\channelconnector',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\channels\\contracts\\name',
+        1 => 'app\\services\\channels\\contracts\\verifywebhook',
+        2 => 'app\\services\\channels\\contracts\\maporder',
+        3 => 'app\\services\\channels\\contracts\\registerwebhooks',
+        4 => 'app\\services\\channels\\contracts\\fetchrecentorders',
+        5 => 'app\\services\\channels\\contracts\\pushstock',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/NormalizedOrder.php' => 
+    array (
+      0 => 'df7b3a4c2e5cb9ab0d27e7e89da096ae1d7edf5f6ffb19198f92b515edc4a08e',
+      1 => 
+      array (
+        0 => 'app\\services\\channels\\normalizedorder',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\channels\\__construct',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/ShopifyConnector.php' => 
+    array (
+      0 => 'a6434a60fda759b3b973d9b1f600c8b16287af5b3757178d112b01dc04f57b1f',
+      1 => 
+      array (
+        0 => 'app\\services\\channels\\shopifyconnector',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\channels\\name',
+        1 => 'app\\services\\channels\\baseurl',
+        2 => 'app\\services\\channels\\client',
+        3 => 'app\\services\\channels\\verifywebhook',
+        4 => 'app\\services\\channels\\maporder',
+        5 => 'app\\services\\channels\\registerwebhooks',
+        6 => 'app\\services\\channels\\fetchrecentorders',
+        7 => 'app\\services\\channels\\pushstock',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Channels/WooCommerceConnector.php' => 
+    array (
+      0 => 'a9bea9a5812ddd06384f74fb8ae576e5660c32bd8c1951875ac07968ca74c29f',
+      1 => 
+      array (
+        0 => 'app\\services\\channels\\woocommerceconnector',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\channels\\name',
+        1 => 'app\\services\\channels\\client',
+        2 => 'app\\services\\channels\\verifywebhook',
+        3 => 'app\\services\\channels\\maporder',
+        4 => 'app\\services\\channels\\registerwebhooks',
+        5 => 'app\\services\\channels\\fetchrecentorders',
+        6 => 'app\\services\\channels\\pushstock',
       ),
       3 => 
       array (

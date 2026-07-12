@@ -33,6 +33,9 @@
                     <x-nav-link :href="route('couriers.index')" :active="request()->routeIs('couriers.*')">
                         {{ __('Couriers') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('channels.index')" :active="request()->routeIs('channels.*')">
+                        {{ __('Channels') }}
+                    </x-nav-link>
                     @can('viewAny', \App\Models\User::class)
                         <x-nav-link :href="route('members.index')" :active="request()->routeIs('members.*')">
                             {{ __('Members') }}

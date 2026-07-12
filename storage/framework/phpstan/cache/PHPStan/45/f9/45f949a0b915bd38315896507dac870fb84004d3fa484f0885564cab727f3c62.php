@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/StockLevel.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Models\StockLevel
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-8fb617071cb40b74227deff670414311088e5228661a25e2226bfb56a1a7c815',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-c99107911f2843260918726b6ec2b42da51a7a78e9944cadf93d409726ed36c2',
    'data' => 
   array (
     'locatedSource' => 
@@ -27,9 +27,30 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
  */',
     'attributes' => 
     array (
+      0 => 
+      array (
+        'name' => 'Illuminate\\Database\\Eloquent\\Attributes\\ObservedBy',
+        'isRepeated' => false,
+        'arguments' => 
+        array (
+          0 => 
+          array (
+            'code' => '\\App\\Observers\\StockLevelObserver::class',
+            'attributes' => 
+            array (
+              'startLine' => 16,
+              'endLine' => 16,
+              'startTokenPos' => 47,
+              'startFilePos' => 405,
+              'endTokenPos' => 49,
+              'endFilePos' => 429,
+            ),
+          ),
+        ),
+      ),
     ),
-    'startLine' => 14,
-    'endLine' => 53,
+    'startLine' => 16,
+    'endLine' => 56,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'Illuminate\\Database\\Eloquent\\Model',
@@ -58,20 +79,20 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
           'code' => '[\'tenant_id\', \'warehouse_id\', \'product_variant_id\', \'quantity\']',
           'attributes' => 
           array (
-            'startLine' => 21,
-            'endLine' => 26,
-            'startTokenPos' => 62,
-            'startFilePos' => 450,
-            'endTokenPos' => 76,
-            'endFilePos' => 551,
+            'startLine' => 24,
+            'endLine' => 29,
+            'startTokenPos' => 81,
+            'startFilePos' => 585,
+            'endTokenPos' => 95,
+            'endFilePos' => 686,
           ),
         ),
         'docComment' => NULL,
         'attributes' => 
         array (
         ),
-        'startLine' => 21,
-        'endLine' => 26,
+        'startLine' => 24,
+        'endLine' => 29,
         'startColumn' => 5,
         'endColumn' => 6,
         'isPromoted' => false,
@@ -106,8 +127,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return array<string, string>
  */',
-        'startLine' => 31,
-        'endLine' => 36,
+        'startLine' => 34,
+        'endLine' => 39,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -143,8 +164,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return BelongsTo<Warehouse, $this>
  */',
-        'startLine' => 41,
-        'endLine' => 44,
+        'startLine' => 44,
+        'endLine' => 47,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -180,8 +201,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * @return BelongsTo<ProductVariant, $this>
  */',
-        'startLine' => 49,
-        'endLine' => 52,
+        'startLine' => 52,
+        'endLine' => 55,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

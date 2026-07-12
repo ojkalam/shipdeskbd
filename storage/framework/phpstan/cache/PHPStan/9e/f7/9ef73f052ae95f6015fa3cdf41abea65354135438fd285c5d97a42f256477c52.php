@@ -2,7 +2,7 @@
 
 // osfsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/database/factories/StockLevelFactory.php-PHPStan\BetterReflection\Reflection\ReflectionClass-Database\Factories\StockLevelFactory
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-13d08c91985b4eda2aaf784b7343680767b283b6ffb94978e8fb7922b316c0fb-8.5.8-6.70.0.3',
+   'variableKey' => 'v2-7c5ffdc82df2ebb5194581dcc4fec894c1b2f6018e3c3c79c5010dba9722b366-8.5.8-6.70.0.3',
    'data' => 
   array (
     'locatedSource' => 
