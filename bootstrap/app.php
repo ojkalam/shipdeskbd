@@ -23,6 +23,11 @@ return Application::configure(basePath: dirname(__DIR__))
             EnsureUserIsActive::class,
         ]);
 
+        // Gateway callbacks are cross-site POSTs from payment providers.
+        $middleware->validateCsrfTokens(except: [
+            'billing/callbacks/*',
+        ]);
+
         // The tenant context must be set before route model binding so that
         // tenant-scoped models resolve (or 404) under the current tenant.
         $middleware->priority([

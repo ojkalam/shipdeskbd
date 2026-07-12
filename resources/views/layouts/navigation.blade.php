@@ -20,6 +20,11 @@
                             {{ __('Members') }}
                         </x-nav-link>
                     @endcan
+                    @can('billing.manage')
+                        <x-nav-link :href="route('billing.index')" :active="request()->routeIs('billing.*')">
+                            {{ __('Billing') }}
+                        </x-nav-link>
+                    @endcan
                 </div>
             </div>
 

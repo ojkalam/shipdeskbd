@@ -100,14 +100,15 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php' => 
     array (
-      0 => '4b279356f2e98fcc1b00ea467ead76cb3e9a5581ec0ee1cb9612f8ab610635c0',
+      0 => '14a53844fd52b8d19dd0722bce2a650279c25ba49663295b45c3849089b73524',
       1 => 
       array (
         0 => 'app\\actions\\tenancy\\invitemember',
       ),
       2 => 
       array (
-        0 => 'app\\actions\\tenancy\\handle',
+        0 => 'app\\actions\\tenancy\\__construct',
+        1 => 'app\\actions\\tenancy\\handle',
       ),
       3 => 
       array (
@@ -226,7 +227,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php' => 
     array (
-      0 => '528ddb32969a6d2b7f14914f1af8ba7b8f9bf6de400b19ca8bbbf1057ce27b9e',
+      0 => 'a810525b412149ae1b6993233a644cea53778c36bb0eeb8fc4c70d0597d15d1c',
       1 => 
       array (
         0 => 'app\\http\\controllers\\auth\\registeredusercontroller',
@@ -471,7 +472,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Tenant.php' => 
     array (
-      0 => '5251d3b0ecd4a7d7edd20e2495865ba086d593370ef4e45c17d6ae11d7f383c6',
+      0 => '58988897a506c4198376e237c09fe2ee6b9b802e9e7f5cb08a6059855e6db716',
       1 => 
       array (
         0 => 'app\\models\\tenant',
@@ -481,7 +482,9 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         0 => 'app\\models\\casts',
         1 => 'app\\models\\users',
         2 => 'app\\models\\invitations',
-        3 => 'app\\models\\isactive',
+        3 => 'app\\models\\subscriptions',
+        4 => 'app\\models\\currentsubscription',
+        5 => 'app\\models\\isactive',
       ),
       3 => 
       array (
@@ -583,6 +586,434 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
       2 => 
       array (
         0 => 'app\\view\\components\\render',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/ActivateSubscription.php' => 
+    array (
+      0 => '4569cfbfb7e125db729d0171af921eea7226e7adc0f766a6d6ae12ef23236f60',
+      1 => 
+      array (
+        0 => 'app\\actions\\billing\\activatesubscription',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\billing\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/CompleteInvoicePayment.php' => 
+    array (
+      0 => 'f5d67bcace49c2e3172a1f2182b43cc6c3b4db9be9029309f382b1a5ec7938de',
+      1 => 
+      array (
+        0 => 'app\\actions\\billing\\completeinvoicepayment',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\billing\\__construct',
+        1 => 'app\\actions\\billing\\handle',
+        2 => 'app\\actions\\billing\\resolveinvoice',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/StartCheckout.php' => 
+    array (
+      0 => '3c4d9178c30e8efcd96f0478eef8e696ccce271a9ad4441b8a1c87c19cfebbcd',
+      1 => 
+      array (
+        0 => 'app\\actions\\billing\\startcheckout',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\billing\\__construct',
+        1 => 'app\\actions\\billing\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Billing/StartTrial.php' => 
+    array (
+      0 => 'c09aa9622a9aee2cd30541f37a5e02f00b75aa7182a355d9d093ba9d37cdb85b',
+      1 => 
+      array (
+        0 => 'app\\actions\\billing\\starttrial',
+      ),
+      2 => 
+      array (
+        0 => 'app\\actions\\billing\\handle',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/InvoiceStatus.php' => 
+    array (
+      0 => 'd7fea74484b5536d7bc0b6ab885bcf5915221bb4414895c965bcfc86cdd55796',
+      1 => 
+      array (
+        0 => 'app\\enums\\invoicestatus',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/PaymentStatus.php' => 
+    array (
+      0 => '8f069224b5305669fbb87eebb893be0a542432fd94c27c760c7f247020afa530',
+      1 => 
+      array (
+        0 => 'app\\enums\\paymentstatus',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Enums/SubscriptionStatus.php' => 
+    array (
+      0 => '364924d4cca07c9446f3611d793e31003704c4b697107ebc1bd2561c3364770a',
+      1 => 
+      array (
+        0 => 'app\\enums\\subscriptionstatus',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BillingController.php' => 
+    array (
+      0 => '6bfe203158228e9c024d529ac0e27357a27b5dbbb1e91d753effa3e2d386ad36',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\billing\\billingcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\billing\\index',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/BkashCallbackController.php' => 
+    array (
+      0 => '8f1a69a1fce636bd9c6d6b5eeda03f62f9be9ecaa918d6f074173d2ac2ef2128',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\billing\\bkashcallbackcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\billing\\__invoke',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/CheckoutController.php' => 
+    array (
+      0 => '0ab15d4e89b42233baec97857afa021dcba878d347a6f824f996000ceb43bdc0',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\billing\\checkoutcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\billing\\store',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Billing/SslcommerzCallbackController.php' => 
+    array (
+      0 => 'dfa46076d7a3e51a8166fff62579ce3d048ca9cafb6b05d4d166aa8448a53555',
+      1 => 
+      array (
+        0 => 'app\\http\\controllers\\billing\\sslcommerzcallbackcontroller',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\controllers\\billing\\__construct',
+        1 => 'app\\http\\controllers\\billing\\handle',
+        2 => 'app\\http\\controllers\\billing\\ipn',
+        3 => 'app\\http\\controllers\\billing\\markabandoned',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Requests/Billing/StartCheckoutRequest.php' => 
+    array (
+      0 => 'f1c2d255011cd6f7d2c755fa114c815741cd8dd8a26a858f059259ec98bc74de',
+      1 => 
+      array (
+        0 => 'app\\http\\requests\\billing\\startcheckoutrequest',
+      ),
+      2 => 
+      array (
+        0 => 'app\\http\\requests\\billing\\authorize',
+        1 => 'app\\http\\requests\\billing\\rules',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Payment.php' => 
+    array (
+      0 => '423b9bf4bd0f64fc3c06367af1be8fc9f375b037f7b2edd22445faa6026722c2',
+      1 => 
+      array (
+        0 => 'app\\models\\payment',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\invoice',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Plan.php' => 
+    array (
+      0 => 'e5d5a75078f26bed14d96894da1a28d1ba1d2f96e147523213e70cf2c15de799',
+      1 => 
+      array (
+        0 => 'app\\models\\plan',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\subscriptions',
+        2 => 'app\\models\\limitfor',
+        3 => 'app\\models\\priceinbdt',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/Subscription.php' => 
+    array (
+      0 => 'aa657786ca97c59bae11d342b50a6920cf8015ab0159a46b7fbb0cfe52d19726',
+      1 => 
+      array (
+        0 => 'app\\models\\subscription',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\plan',
+        2 => 'app\\models\\scopecurrent',
+        3 => 'app\\models\\iscurrent',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Models/SubscriptionInvoice.php' => 
+    array (
+      0 => '3505219476b27b6a7f6d048503db7a548db132515d7cae57a84e76b2685de691',
+      1 => 
+      array (
+        0 => 'app\\models\\subscriptioninvoice',
+      ),
+      2 => 
+      array (
+        0 => 'app\\models\\casts',
+        1 => 'app\\models\\plan',
+        2 => 'app\\models\\payments',
+        3 => 'app\\models\\ispaid',
+        4 => 'app\\models\\amountinbdt',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Providers/BillingServiceProvider.php' => 
+    array (
+      0 => 'a302c9775b29966d80a038ccf391d5c3344e74114f09e53d8981d6cca9c0e423',
+      1 => 
+      array (
+        0 => 'app\\providers\\billingserviceprovider',
+      ),
+      2 => 
+      array (
+        0 => 'app\\providers\\register',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/PlanLimitExceededException.php' => 
+    array (
+      0 => 'ab7d59f477ee29dd4504a9c09dc320d704f58f105978f1d2ff056872b9a09f3a',
+      1 => 
+      array (
+        0 => 'app\\services\\billing\\planlimitexceededexception',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\billing\\__construct',
+        1 => 'app\\services\\billing\\render',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Billing/UsageMeterService.php' => 
+    array (
+      0 => '58937e3473d8ade45197c2db0fd7110b33b99efb4d1e66e792eb7e030b61557b',
+      1 => 
+      array (
+        0 => 'app\\services\\billing\\usagemeterservice',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\billing\\register',
+        1 => 'app\\services\\billing\\has',
+        2 => 'app\\services\\billing\\metrics',
+        3 => 'app\\services\\billing\\usage',
+        4 => 'app\\services\\billing\\limit',
+        5 => 'app\\services\\billing\\wouldexceed',
+        6 => 'app\\services\\billing\\ensurecanadd',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/BkashGateway.php' => 
+    array (
+      0 => 'fa46e16c2a8e866840767eaed36fbef1ae708a5d7499099df54697f2ed187edb',
+      1 => 
+      array (
+        0 => 'app\\services\\payments\\bkashgateway',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\payments\\__construct',
+        1 => 'app\\services\\payments\\name',
+        2 => 'app\\services\\payments\\baseurl',
+        3 => 'app\\services\\payments\\token',
+        4 => 'app\\services\\payments\\client',
+        5 => 'app\\services\\payments\\initiate',
+        6 => 'app\\services\\payments\\verify',
+        7 => 'app\\services\\payments\\refund',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/Contracts/PaymentGateway.php' => 
+    array (
+      0 => '08099c1e8121c3910ff732da7ea91309b669c3b15da3eae0de0fcd5a75f1da1d',
+      1 => 
+      array (
+        0 => 'app\\services\\payments\\contracts\\paymentgateway',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\payments\\contracts\\name',
+        1 => 'app\\services\\payments\\contracts\\initiate',
+        2 => 'app\\services\\payments\\contracts\\verify',
+        3 => 'app\\services\\payments\\contracts\\refund',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/PaymentGatewayException.php' => 
+    array (
+      0 => 'f75a32a65819bf636d8bdd928be66e8b90cc31fae75acf2bfd530cec046dd497',
+      1 => 
+      array (
+        0 => 'app\\services\\payments\\paymentgatewayexception',
+      ),
+      2 => 
+      array (
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/PaymentManager.php' => 
+    array (
+      0 => '96cd6a9cc9ec1e14788c452b003fe24a3002c3e05d30ba298f777eb00d79c43a',
+      1 => 
+      array (
+        0 => 'app\\services\\payments\\paymentmanager',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\payments\\available',
+        1 => 'app\\services\\payments\\gateway',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/PaymentResult.php' => 
+    array (
+      0 => 'b08e4bfdacf871847a0a8fd511730e651b740261e067ac0b0a1e798418b9de3a',
+      1 => 
+      array (
+        0 => 'app\\services\\payments\\paymentresult',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\payments\\__construct',
+        1 => 'app\\services\\payments\\failed',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/RefundResult.php' => 
+    array (
+      0 => '1e77472aa2d84256110faa166e8a4a4d926ad35e8be251ae5aa11e88ef7deffe',
+      1 => 
+      array (
+        0 => 'app\\services\\payments\\refundresult',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\payments\\__construct',
+      ),
+      3 => 
+      array (
+      ),
+    ),
+    '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Services/Payments/SslcommerzGateway.php' => 
+    array (
+      0 => 'f05a554da8863c268f89af969a705bc9940b1e4b44fbf80c069ae027eea843e5',
+      1 => 
+      array (
+        0 => 'app\\services\\payments\\sslcommerzgateway',
+      ),
+      2 => 
+      array (
+        0 => 'app\\services\\payments\\__construct',
+        1 => 'app\\services\\payments\\name',
+        2 => 'app\\services\\payments\\baseurl',
+        3 => 'app\\services\\payments\\initiate',
+        4 => 'app\\services\\payments\\verify',
+        5 => 'app\\services\\payments\\refund',
       ),
       3 => 
       array (

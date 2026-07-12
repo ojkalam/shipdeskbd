@@ -22,6 +22,20 @@ PHPStan's parallel worker processes fail silently in the local sandboxed environ
 (exit 1, no output). `phpstan.neon` pins `parallel.maximumNumberOfProcesses: 1`.
 Analysis is identical, just single-process. CI runs the same config.
 
+## 2026-07-12 — Plan limits when no subscription exists
+
+Context: enforcement needs a rule for tenants with no current subscription (trial expired,
+plans not seeded in dev, or between subscriptions).
+Decision: **no current subscription ⇒ no limits enforced** (grace state). Every real tenant
+gets a 14-day trial at registration (`StartTrial`), so this only affects lapsed tenants;
+a hard subscription gate (block app access when lapsed) is deferred to M13 hardening.
+Consequences: M1 tests and bare environments work without seeding plans.
+
+## 2026-07-12 — Subscription periods are rows, not mutations
+
+Paying an invoice cancels any current subscription row and inserts a fresh `active` row
+with a 30-day period (`ActivateSubscription`). History is preserved; renewal == upgrade.
+
 ## 2026-07-12 — GitHub pushes
 
 `gh` CLI is not installed. Remote `origin` is configured

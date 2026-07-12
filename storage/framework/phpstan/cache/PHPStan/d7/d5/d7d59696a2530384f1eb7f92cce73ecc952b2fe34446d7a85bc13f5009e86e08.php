@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Actions/Tenancy/InviteMember.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Actions\Tenancy\InviteMember
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-4b279356f2e98fcc1b00ea467ead76cb3e9a5581ec0ee1cb9612f8ab610635c0',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-14a53844fd52b8d19dd0722bce2a650279c25ba49663295b45c3849089b73524',
    'data' => 
   array (
     'locatedSource' => 
@@ -26,8 +26,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 11,
-    'endLine' => 28,
+    'startLine' => 13,
+    'endLine' => 37,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => NULL,
@@ -42,9 +42,93 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     'immediateProperties' => 
     array (
+      'meters' => 
+      array (
+        'declaringClassName' => 'App\\Actions\\Tenancy\\InviteMember',
+        'implementingClassName' => 'App\\Actions\\Tenancy\\InviteMember',
+        'name' => 'meters',
+        'modifiers' => 2,
+        'type' => 
+        array (
+          'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+          'data' => 
+          array (
+            'name' => 'App\\Services\\Billing\\UsageMeterService',
+            'isIdentifier' => false,
+          ),
+        ),
+        'default' => NULL,
+        'docComment' => NULL,
+        'attributes' => 
+        array (
+        ),
+        'startLine' => 15,
+        'endLine' => 15,
+        'startColumn' => 33,
+        'endColumn' => 67,
+        'isPromoted' => true,
+        'declaredAtCompileTime' => true,
+        'immediateVirtual' => false,
+        'immediateHooks' => 
+        array (
+        ),
+      ),
     ),
     'immediateMethods' => 
     array (
+      '__construct' => 
+      array (
+        'name' => '__construct',
+        'parameters' => 
+        array (
+          'meters' => 
+          array (
+            'name' => 'meters',
+            'default' => NULL,
+            'type' => 
+            array (
+              'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+              'data' => 
+              array (
+                'name' => 'App\\Services\\Billing\\UsageMeterService',
+                'isIdentifier' => false,
+              ),
+            ),
+            'isVariadic' => false,
+            'byRef' => false,
+            'isPromoted' => true,
+            'attributes' => 
+            array (
+            ),
+            'startLine' => 15,
+            'endLine' => 15,
+            'startColumn' => 33,
+            'endColumn' => 67,
+            'parameterIndex' => 0,
+            'isOptional' => false,
+          ),
+        ),
+        'returnsReference' => false,
+        'returnType' => NULL,
+        'attributes' => 
+        array (
+        ),
+        'docComment' => NULL,
+        'startLine' => 15,
+        'endLine' => 15,
+        'startColumn' => 5,
+        'endColumn' => 71,
+        'couldThrow' => false,
+        'isClosure' => false,
+        'isGenerator' => false,
+        'isVariadic' => false,
+        'modifiers' => 1,
+        'namespace' => 'App\\Actions\\Tenancy',
+        'declaringClassName' => 'App\\Actions\\Tenancy\\InviteMember',
+        'implementingClassName' => 'App\\Actions\\Tenancy\\InviteMember',
+        'currentClassName' => 'App\\Actions\\Tenancy\\InviteMember',
+        'aliasName' => NULL,
+      ),
       'handle' => 
       array (
         'name' => 'handle',
@@ -69,8 +153,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 13,
-            'endLine' => 13,
+            'startLine' => 20,
+            'endLine' => 20,
             'startColumn' => 28,
             'endColumn' => 40,
             'parameterIndex' => 0,
@@ -95,8 +179,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 13,
-            'endLine' => 13,
+            'startLine' => 20,
+            'endLine' => 20,
             'startColumn' => 43,
             'endColumn' => 55,
             'parameterIndex' => 1,
@@ -121,8 +205,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 13,
-            'endLine' => 13,
+            'startLine' => 20,
+            'endLine' => 20,
             'startColumn' => 58,
             'endColumn' => 69,
             'parameterIndex' => 2,
@@ -142,9 +226,11 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'attributes' => 
         array (
         ),
-        'docComment' => NULL,
-        'startLine' => 13,
-        'endLine' => 27,
+        'docComment' => '/**
+ * @throws PlanLimitExceededException
+ */',
+        'startLine' => 20,
+        'endLine' => 36,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

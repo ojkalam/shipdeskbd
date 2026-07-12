@@ -2,7 +2,7 @@
 
 // odsl-/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php-PHPStan\BetterReflection\Reflection\ReflectionClass-App\Http\Controllers\Auth\RegisteredUserController
 return \PHPStan\Cache\CacheItem::__set_state(array(
-   'variableKey' => 'v2-6.70.0.3-8.5.8-528ddb32969a6d2b7f14914f1af8ba7b8f9bf6de400b19ca8bbbf1057ce27b9e',
+   'variableKey' => 'v2-6.70.0.3-8.5.8-a810525b412149ae1b6993233a644cea53778c36bb0eeb8fc4c70d0597d15d1c',
    'data' => 
   array (
     'locatedSource' => 
@@ -26,8 +26,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     'attributes' => 
     array (
     ),
-    'startLine' => 13,
-    'endLine' => 40,
+    'startLine' => 14,
+    'endLine' => 46,
     'startColumn' => 1,
     'endColumn' => 1,
     'parentClassName' => 'App\\Http\\Controllers\\Controller',
@@ -67,8 +67,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * Display the registration view.
  */',
-        'startLine' => 18,
-        'endLine' => 21,
+        'startLine' => 19,
+        'endLine' => 22,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,
@@ -106,10 +106,10 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 26,
-            'endLine' => 26,
-            'startColumn' => 27,
-            'endColumn' => 50,
+            'startLine' => 28,
+            'endLine' => 28,
+            'startColumn' => 9,
+            'endColumn' => 32,
             'parameterIndex' => 0,
             'isOptional' => false,
           ),
@@ -132,11 +132,37 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
             'attributes' => 
             array (
             ),
-            'startLine' => 26,
-            'endLine' => 26,
-            'startColumn' => 53,
-            'endColumn' => 78,
+            'startLine' => 29,
+            'endLine' => 29,
+            'startColumn' => 9,
+            'endColumn' => 34,
             'parameterIndex' => 1,
+            'isOptional' => false,
+          ),
+          'startTrial' => 
+          array (
+            'name' => 'startTrial',
+            'default' => NULL,
+            'type' => 
+            array (
+              'class' => 'PHPStan\\BetterReflection\\Reflection\\ReflectionNamedType',
+              'data' => 
+              array (
+                'name' => 'App\\Actions\\Billing\\StartTrial',
+                'isIdentifier' => false,
+              ),
+            ),
+            'isVariadic' => false,
+            'byRef' => false,
+            'isPromoted' => false,
+            'attributes' => 
+            array (
+            ),
+            'startLine' => 30,
+            'endLine' => 30,
+            'startColumn' => 9,
+            'endColumn' => 30,
+            'parameterIndex' => 2,
             'isOptional' => false,
           ),
         ),
@@ -156,8 +182,8 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
         'docComment' => '/**
  * Handle an incoming registration request: creates the tenant and its owner.
  */',
-        'startLine' => 26,
-        'endLine' => 39,
+        'startLine' => 27,
+        'endLine' => 45,
         'startColumn' => 5,
         'endColumn' => 5,
         'couldThrow' => false,

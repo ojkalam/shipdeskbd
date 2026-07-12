@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Actions\Billing\StartTrial;
 use App\Actions\Tenancy\CreateTenant;
 use App\Enums\TenantRole;
 use App\Models\User;
@@ -15,7 +16,10 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+        $this->call(PlanSeeder::class);
+
         $createTenant = app(CreateTenant::class);
+        $startTrial = app(StartTrial::class);
         $context = app(TenantContext::class);
 
         $demoTenants = [
@@ -34,6 +38,8 @@ class DatabaseSeeder extends Seeder
                 ...$demo['owner'],
                 'password' => 'password',
             ]);
+
+            $startTrial->handle($owner->tenant()->firstOrFail());
 
             $context->runAs($owner->tenant()->firstOrFail(), function () use ($owner): void {
                 User::factory()

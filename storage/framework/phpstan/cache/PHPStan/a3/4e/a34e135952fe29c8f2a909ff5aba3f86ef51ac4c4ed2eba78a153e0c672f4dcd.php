@@ -12,6 +12,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Http\\Controllers\\Auth',
          'uses' => 
         array (
+          'starttrial' => 'App\\Actions\\Billing\\StartTrial',
           'createtenant' => 'App\\Actions\\Tenancy\\CreateTenant',
           'controller' => 'App\\Http\\Controllers\\Controller',
           'registerrequest' => 'App\\Http\\Requests\\Auth\\RegisterRequest',
@@ -41,6 +42,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Http\\Controllers\\Auth',
          'uses' => 
         array (
+          'starttrial' => 'App\\Actions\\Billing\\StartTrial',
           'createtenant' => 'App\\Actions\\Tenancy\\CreateTenant',
           'controller' => 'App\\Http\\Controllers\\Controller',
           'registerrequest' => 'App\\Http\\Requests\\Auth\\RegisterRequest',
@@ -70,6 +72,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
          'namespace' => 'App\\Http\\Controllers\\Auth',
          'uses' => 
         array (
+          'starttrial' => 'App\\Actions\\Billing\\StartTrial',
           'createtenant' => 'App\\Actions\\Tenancy\\CreateTenant',
           'controller' => 'App\\Http\\Controllers\\Controller',
           'registerrequest' => 'App\\Http\\Requests\\Auth\\RegisterRequest',
@@ -97,7 +100,7 @@ return \PHPStan\Cache\CacheItem::__set_state(array(
     ),
     1 => 
     array (
-      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php' => '528ddb32969a6d2b7f14914f1af8ba7b8f9bf6de400b19ca8bbbf1057ce27b9e',
+      '/Users/kalam/Allprojects/toloapps/shipdeskbd/app/Http/Controllers/Auth/RegisteredUserController.php' => 'a810525b412149ae1b6993233a644cea53778c36bb0eeb8fc4c70d0597d15d1c',
     ),
   ),
 ));

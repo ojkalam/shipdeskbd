@@ -1,5 +1,9 @@
 <?php
 
+use App\Http\Controllers\Billing\BillingController;
+use App\Http\Controllers\Billing\BkashCallbackController;
+use App\Http\Controllers\Billing\CheckoutController;
+use App\Http\Controllers\Billing\SslcommerzCallbackController;
 use App\Http\Controllers\Members\AcceptInvitationController;
 use App\Http\Controllers\Members\InvitationController;
 use App\Http\Controllers\Members\MemberController;
@@ -24,7 +28,18 @@ Route::middleware('auth')->group(function () {
     Route::patch('/members/{member}/activate', [MemberController::class, 'activate'])->name('members.activate');
     Route::post('/members/invitations', [InvitationController::class, 'store'])->name('members.invitations.store');
     Route::delete('/members/invitations/{invitation}', [InvitationController::class, 'destroy'])->name('members.invitations.destroy');
+
+    Route::get('/billing', [BillingController::class, 'index'])->name('billing.index');
+    Route::post('/billing/checkout', [CheckoutController::class, 'store'])->name('billing.checkout');
 });
+
+// Payment gateway callbacks: hit by the gateways / user redirects, no session auth.
+Route::post('/billing/callbacks/sslcommerz/{outcome}', [SslcommerzCallbackController::class, 'handle'])
+    ->name('billing.callbacks.sslcommerz');
+Route::post('/billing/callbacks/sslcommerz-ipn', [SslcommerzCallbackController::class, 'ipn'])
+    ->name('billing.callbacks.sslcommerz-ipn');
+Route::get('/billing/callbacks/bkash', BkashCallbackController::class)
+    ->name('billing.callbacks.bkash');
 
 Route::middleware('guest')->group(function () {
     Route::get('/invitations/{token}', [AcceptInvitationController::class, 'show'])->name('invitations.accept.show');

@@ -1,18 +1,22 @@
 # PROGRESS
 
-## Current milestone: M1 — Multi-Tenant SaaS Foundation
+## Current milestone: M3 — Products, Warehouses & Inventory
 
-- [ ] M1.1 Migrations/models/factories: `tenants`, `users` (tenant_id), `tenant_invitations`
-- [ ] M1.2 Auth (Breeze), registration creates Tenant + owner User
-- [ ] M1.3 Global `TenantScope` + `BelongsToTenant` trait; middleware sets current tenant from authenticated user
-- [ ] M1.4 Roles/permissions (owner, admin, staff) with spatie/laravel-permission (teams = tenant)
-- [ ] M1.5 Team invitations (email link → join tenant), member list UI, deactivate member
-- [ ] M1.6 Tests: registration happy path, cross-tenant isolation test, permission denial test
+- [ ] M3.1 `products`, `product_variants` (SKU unique per tenant), `categories`; image upload
+- [ ] M3.2 `warehouses`, `stock_levels`, `stock_movements` append-only ledger
+- [ ] M3.3 Actions: AdjustStock, TransferStock (atomic); stock always ledger-derived
+- [ ] M3.4 Purchase orders + receive flow (counts toward PO meter)
+- [ ] M3.5 Product & inventory list UIs; low-stock badge
+- [ ] M3.6 Tests: transfer atomicity, negative-stock guard, SKU-limit enforcement
 
 ### Done
 
-- [x] M0.1 Laravel 13 + PostgreSQL + Asia/Dhaka tz + `.env.example` (commit 30de3c8)
-- [x] M0.2 Pest, PHPStan level 6, Pint, composer scripts (commit 30de3c8)
-- [x] M0.3 Redis (predis) + Horizon; database fallback in README (commit 30de3c8)
-- [x] M0.4 git + GitHub Actions CI (commit 3b24ce2)
-- [x] M0.5 Living docs (commit 77f9a92)
+- [x] M0.1–M0.5 Bootstrap & tooling (commits 30de3c8, 3b24ce2, 77f9a92)
+- [x] M1.1–M1.6 Multi-tenant foundation (commit a0faa68)
+- [x] M2.1 Plans + Nuport-tier seeder
+- [x] M2.2 subscriptions / subscription_invoices / payments + trial support
+- [x] M2.3 SSLCommerz hosted checkout w/ server-side validation
+- [x] M2.4 bKash tokenized checkout w/ execute→query fallback
+- [x] M2.5 UsageMeterService + plan-limit enforcement (users meter live; orders/POs/SKUs meters register in M3/M5)
+- [x] M2.6 Billing UI (plan cards, usage bars, invoices)
+- [x] M2.7 Tests: gateways faked, IPN idempotency, amount-mismatch rejection, user-limit enforcement

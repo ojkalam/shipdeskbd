@@ -8,6 +8,15 @@
     <div class="py-12">
         <div class="max-w-7xl mx-auto sm:px-6 lg:px-8 space-y-6">
 
+            @if ($errors->has('plan_limit'))
+                <div class="p-4 bg-red-100 text-red-800 rounded-md">
+                    {{ $errors->first('plan_limit') }}
+                    @can('billing.manage')
+                        <a href="{{ route('billing.index') }}" class="underline font-medium">{{ __('Upgrade plan') }}</a>
+                    @endcan
+                </div>
+            @endif
+
             @if (session('status') === 'invitation-sent')
                 <div class="p-4 bg-green-100 text-green-800 rounded-md">{{ __('Invitation sent.') }}</div>
             @elseif (session('status') === 'member-deactivated')
