@@ -8,7 +8,7 @@
 
 declare(strict_types=1);
 
-class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
+class Container_03b3f331b3 extends _PHPStan_02959ca10\Nette\DI\Container
 {
 	protected $tags = [
 		'phpstan.broker.allowedSubTypesClassReflectionExtension' => ['017' => true, '018' => true],
@@ -5263,7 +5263,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 
 	public function createService0370(): PHPStan\Parallel\Scheduler
 	{
-		return new PHPStan\Parallel\Scheduler(20, 8, 2);
+		return new PHPStan\Parallel\Scheduler(20, 1, 2);
 	}
 
 
@@ -5922,7 +5922,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_58b8583600 $container)
+			public function __construct(Container_03b3f331b3 $container)
 			{
 				$this->container = $container;
 			}
@@ -5970,7 +5970,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_58b8583600 $container)
+			public function __construct(Container_03b3f331b3 $container)
 			{
 				$this->container = $container;
 			}
@@ -6028,7 +6028,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_58b8583600 $container)
+			public function __construct(Container_03b3f331b3 $container)
 			{
 				$this->container = $container;
 			}
@@ -6095,7 +6095,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_58b8583600 $container)
+			public function __construct(Container_03b3f331b3 $container)
 			{
 				$this->container = $container;
 			}
@@ -6115,7 +6115,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_58b8583600 $container)
+			public function __construct(Container_03b3f331b3 $container)
 			{
 				$this->container = $container;
 			}
@@ -6140,7 +6140,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_58b8583600 $container)
+			public function __construct(Container_03b3f331b3 $container)
 			{
 				$this->container = $container;
 			}
@@ -6160,7 +6160,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_58b8583600 $container)
+			public function __construct(Container_03b3f331b3 $container)
 			{
 				$this->container = $container;
 			}
@@ -6180,7 +6180,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			private $container;
 
 
-			public function __construct(Container_58b8583600 $container)
+			public function __construct(Container_03b3f331b3 $container)
 			{
 				$this->container = $container;
 			}
@@ -9701,7 +9701,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 	}
 
 
-	public function createServiceContainer(): Container_58b8583600
+	public function createServiceContainer(): Container_03b3f331b3
 	{
 		return $this;
 	}
@@ -10150,7 +10150,7 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			'parallel' => [
 				'jobSize' => 20,
 				'processTimeout' => 600.0,
-				'maximumNumberOfProcesses' => 8,
+				'maximumNumberOfProcesses' => 1,
 				'minimumNumberOfJobsPerProcess' => 2,
 				'buffer' => 134217728,
 				'loadLimit' => 1.0,
@@ -10320,7 +10320,6 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			'parseModelCastsMethod' => false,
 			'enableMigrationCache' => false,
 			'tmpDir' => '/Users/kalam/Allprojects/toloapps/shipdeskbd/storage/framework/phpstan',
-			'checkMissingIterableValueType' => false,
 			'debugMode' => true,
 			'productionMode' => false,
 			'tempDir' => '/Users/kalam/Allprojects/toloapps/shipdeskbd/storage/framework/phpstan',
@@ -10348,61 +10347,115 @@ class Container_58b8583600 extends _PHPStan_02959ca10\Nette\DI\Container
 			'usedLevel' => '6',
 			'cliAutoloadFile' => null,
 			'env' => [
-				'BUN_INSTALL' => '/Users/kalam/.bun',
-				'CLICOLOR' => '1',
-				'COMMAND_MODE' => 'unix2003',
-				'FPATH' => '/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions',
-				'HOME' => '/Users/kalam',
-				'HOMEBREW_CELLAR' => '/opt/homebrew/Cellar',
-				'HOMEBREW_PREFIX' => '/opt/homebrew',
-				'HOMEBREW_REPOSITORY' => '/opt/homebrew',
-				'INFOPATH' => '/opt/homebrew/share/info:',
-				'LANG' => 'C.UTF-8',
-				'LOGNAME' => 'kalam',
-				'MACH_PORT_RENDEZVOUS_PEER_VALDATION' => '1',
-				'MallocNanoZone' => '0',
-				'OLDPWD' => '/Users/kalam/Allprojects/toloapps/shipdeskbd',
-				'OSLogRateLimit' => '64',
-				'PATH' => '/Users/kalam/.bun/bin:/Users/kalam/.local/bin:/opt/homebrew/opt/postgresql@16/bin:/usr/local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Users/kalam/.bun/bin:/Users/kalam/.local/bin:/opt/homebrew/opt/postgresql@16/bin:/Users/kalam/Library/pnpm',
-				'PNPM_HOME' => '/Users/kalam/Library/pnpm',
-				'PWD' => '/Users/kalam/Allprojects/toloapps/shipdeskbd',
+				'APP_FAKER_LOCALE' => 'en_US',
+				'ANTIGRAVITY_AGENT' => '1',
+				'MAIL_FROM_ADDRESS' => 'hello@shipdeskbd.test',
+				'MAIL_PORT' => '2525',
+				'BKASH_APP_KEY' => '',
+				'SSLCOMMERZ_STORE_ID' => '',
+				'DB_HOST' => '127.0.0.1',
+				'LOG_STACK' => 'single',
+				'ANTIGRAVITY_CONVERSATION_ID' => 'a98ea2ed-0752-436d-a831-b4c822e5d123',
 				'SHELL' => '/bin/zsh',
-				'SHLVL' => '1',
-				'SSH_AUTH_SOCK' => '/var/run/com.apple.launchd.OGE6xKNjDu/Listeners',
+				'BKASH_SANDBOX' => 'true',
+				'SESSION_DOMAIN' => 'null',
+				'CLICOLOR' => '1',
+				'CACHE_STORE' => 'redis',
+				'DB_PORT' => '5432',
+				'HOMEBREW_REPOSITORY' => '/opt/homebrew',
 				'TMPDIR' => '/var/folders/p5/rptt1v612f159crcjx2qw8rr0000gn/T/',
+				'SESSION_DRIVER' => 'database',
+				'REDX_SANDBOX' => 'true',
+				'APP_FALLBACK_LOCALE' => 'en',
+				'FPATH' => '/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions',
+				'LOG_DEPRECATIONS_CHANNEL' => 'null',
+				'PATHAO_SANDBOX' => 'true',
+				'APP_NAME' => 'ShipDeskBD',
+				'SSLCOMMERZ_SANDBOX' => 'true',
+				'PNPM_HOME' => '/Users/kalam/Library/pnpm',
+				'PATHAO_USERNAME' => '',
+				'MAIL_USERNAME' => 'null',
 				'USER' => 'kalam',
-				'VSCODE_CODE_CACHE_PATH' => '/Users/kalam/Library/Application Support/Code/CachedData/fc3def6774c76082adf699d366f31a557ce5573f',
-				'VSCODE_CRASH_REPORTER_PROCESS_TYPE' => 'extensionHost',
-				'VSCODE_CWD' => '/',
-				'VSCODE_ESM_ENTRYPOINT' => 'vs/workbench/api/node/extensionHostProcess',
-				'VSCODE_HANDLES_UNCAUGHT_ERRORS' => 'true',
-				'VSCODE_IPC_HOOK' => '/Users/kalam/Library/Application Support/Code/1.12-main.sock',
-				'VSCODE_NLS_CONFIG' => '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/Applications/Visual Studio Code.app/Contents/Resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}',
-				'VSCODE_PID' => '65921',
-				'XPC_FLAGS' => '0x0',
-				'XPC_SERVICE_NAME' => '0',
-				'__CFBundleIdentifier' => 'com.microsoft.VSCode',
+				'COMMAND_MODE' => 'unix2003',
+				'SSH_AUTH_SOCK' => '/var/run/com.apple.launchd.Mn01avvC5m/Listeners',
+				'PATHAO_CLIENT_ID' => '',
+				'FILESYSTEM_DISK' => 'local',
+				'APP_URL' => 'http://localhost',
 				'__CF_USER_TEXT_ENCODING' => '0x1F5:0x0:0x0',
-				'ELECTRON_RUN_AS_NODE' => '1',
-				'NoDefaultCurrentDirectoryInExePath' => '1',
-				'MCP_CONNECTION_NONBLOCKING' => 'true',
-				'CLAUDE_CODE_ENABLE_TASKS' => '0',
-				'CLAUDE_CODE_ENTRYPOINT' => 'claude-vscode',
-				'CLAUDE_AGENT_SDK_VERSION' => '0.3.207',
-				'CLAUDE_CODE_ENABLE_SDK_FILE_CHECKPOINTING' => 'true',
-				'COREPACK_ENABLE_AUTO_PIN' => '0',
-				'AI_AGENT' => 'claude-code_2-1-207_agent',
-				'GIT_EDITOR' => 'true',
-				'CLAUDE_CODE_EXECPATH' => '/Users/kalam/.vscode/extensions/anthropic.claude-code-2.1.207-darwin-arm64/resources/native-binary/claude',
-				'CLAUDECODE' => '1',
-				'CLAUDE_CODE_SESSION_ID' => '9b738579-8050-44dc-afc5-cc5d51fc6706',
-				'CLAUDE_CODE_CHILD_SESSION' => '1',
-				'CLAUDE_EFFORT' => 'high',
-				'_' => '/usr/bin/script',
-				'SCRIPT' => '/dev/null',
-				'LINES' => '50',
+				'SMS_DRIVER' => 'log',
+				'SMS_ENDPOINT' => '',
+				'REDIS_CLIENT' => 'predis',
 				'COLUMNS' => '80',
+				'STEADFAST_API_KEY' => '',
+				'REDIS_HOST' => '127.0.0.1',
+				'PATHAO_PASSWORD' => '',
+				'MAIL_PASSWORD' => 'null',
+				'ANTIGRAVITY_LS_VERSION' => 'ide-2.4.5',
+				'PATHAO_CLIENT_SECRET' => '',
+				'MAIL_MAILER' => 'log',
+				'BKASH_PASSWORD' => '',
+				'DB_CONNECTION' => 'pgsql',
+				'PATH' => '/Users/kalam/.gemini/antigravity-ide/bin:/Users/kalam/.antigravity-ide/antigravity-ide/bin:/Users/kalam/.local/bin:/Users/kalam/.bun/bin:/Users/kalam/.local/bin:/opt/homebrew/opt/postgresql@16/bin:/Users/kalam/Library/pnpm:/usr/local/bin:/Users/kalam/.local/bin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin',
+				'ANTIGRAVITY_SAFECLIS_SOURCE' => '/Users/kalam/.gemini/antigravity-ide/bin/safeclis/src',
+				'REDX_ACCESS_TOKEN' => '',
+				'DB_DATABASE' => 'shipdeskbd',
+				'REDIS_PASSWORD' => 'null',
+				'_' => '/opt/homebrew/Cellar/php/8.5.8/bin/php',
+				'__CFBundleIdentifier' => 'com.google.antigravity-ide',
+				'PWD' => '/Users/kalam/Allprojects/toloapps/shipdeskbd',
+				'MAIL_FROM_NAME' => 'ShipDeskBD',
+				'SESSION_ENCRYPT' => 'false',
+				'DB_PASSWORD' => '',
+				'APP_LOCALE' => 'en',
+				'ANTIGRAVITY_SOURCE_METADATA' => '{"tool":{"conversationId":"a98ea2ed-0752-436d-a831-b4c822e5d123","stepIndex":134,"toolCall":{"id":"call_6170409","name":"run_command","argumentsJson":"{\"CommandLine\":\"vendor/bin/phpstan analyse --memory-limit=512M\",\"Cwd\":\"/Users/kalam/Allprojects/toloapps/shipdeskbd\",\"WaitMsBeforeAsync\":10000,\"toolAction\":\"Running PHPStan with memory limit\",\"toolSummary\":\"Run PHPStan with 512M limit\"}","thinkingSignature":"Ep0BCpoBARFNMg9ZkdGuDpiFPxy2OyL6DHmafv3TJIiJPnVoJ/CbhL1Lx5T00i/TSZXWB/FsrObhhfqKEGAfbhSj6sphvSSzg0C6deYKRow2ztwP2NuMtWZQl2NZLV+MVUfSY2yruLvTNa0fxRoZoV8D45wmZFaRvseE8U+2/WuHu7QHw0XL7qmzu8QUVHhoYTyFtcAvvAd0jjCLOlpPqA==","originalName":"run_command"}}}',
+				'BROADCAST_CONNECTION' => 'log',
+				'LANG' => 'C.UTF-8',
+				'ANTIGRAVITY_EDITOR_APP_ROOT' => '/Applications/Antigravity IDE.app/Contents/Resources/app',
+				'SESSION_PATH' => '/',
+				'XPC_FLAGS' => '0x0',
+				'APP_DEBUG' => 'true',
+				'APP_KEY' => 'base64:8abP6LP2YR9GyrSZsQZYs6NGrRwvhvgS/RQQChSyt/o=',
+				'LINES' => '50',
+				'ANTIGRAVITY_CSRF_TOKEN' => '7ad26492-1b8a-4aba-8dec-dd92aab6bde0',
+				'SMS_API_KEY' => '',
+				'XPC_SERVICE_NAME' => 'application.com.google.antigravity-ide.39513945.39514643',
 				'SHELL_VERBOSITY' => '0',
+				'REDIS_PORT' => '6379',
+				'DB_USERNAME' => 'kalam',
+				'LOG_LEVEL' => 'debug',
+				'SHLVL' => '1',
+				'HOME' => '/Users/kalam',
+				'STEADFAST_SECRET_KEY' => '',
+				'ANTIGRAVITY_TRAJECTORY_ID' => 'd8884cb5-2c7c-40af-a5bd-4b6c96a6e254',
+				'ANTIGRAVITY_LS_ADDRESS' => 'localhost:49286',
+				'VSCODE_NLS_CONFIG' => '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/Applications/Antigravity IDE.app/Contents/Resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}',
+				'VITE_APP_NAME' => 'ShipDeskBD',
+				'HOMEBREW_PREFIX' => '/opt/homebrew',
+				'LOG_CHANNEL' => 'stack',
+				'LOGNAME' => 'kalam',
+				'FRAUD_CHECK_DRIVER' => 'null',
+				'MAIL_SCHEME' => 'null',
+				'APP_TIMEZONE' => 'Asia/Dhaka',
+				'ANTIGRAVITY_AGENTAPI_EXE' => '/Applications/Antigravity IDE.app/Contents/Resources/app/extensions/antigravity/bin/language_server_macos_arm',
+				'VSCODE_IPC_HOOK' => '/Users/kalam/Library/Application Support/Antigravity IDE/1.10-main.sock',
+				'VSCODE_CODE_CACHE_PATH' => '/Users/kalam/Library/Application Support/Antigravity IDE/CachedData/ecfbad74d93962fc8ca485d93ab9b4f3d4cb6cf8',
+				'FRAUD_CHECK_API_KEY' => '',
+				'BKASH_APP_SECRET' => '',
+				'SESSION_LIFETIME' => '120',
+				'SSLCOMMERZ_STORE_PASSWORD' => '',
+				'BUN_INSTALL' => '/Users/kalam/.bun',
+				'QUEUE_CONNECTION' => 'redis',
+				'VSCODE_PID' => '734',
+				'APP_ENV' => 'local',
+				'INFOPATH' => '/opt/homebrew/share/info:',
+				'HOMEBREW_CELLAR' => '/opt/homebrew/Cellar',
+				'BKASH_USERNAME' => '',
+				'BCRYPT_ROUNDS' => '12',
+				'SMS_SENDER_ID' => '',
+				'OSLogRateLimit' => '64',
+				'VSCODE_CWD' => '/',
+				'MAIL_HOST' => '127.0.0.1',
+				'APP_MAINTENANCE_DRIVER' => 'file',
 			],
 		];
 	}
